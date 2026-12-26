@@ -1,0 +1,11 @@
+channel,family,length,source
+Cav1.1,L-type,1809,v5_modeled_chainB:T002__Cav1.1
+Cav1.2,L-type,1693,v5_modeled_chainB:T001__Cav1.2__onetemplate
+Cav1.3,L-type,1589,v5_modeled_chainB:T001__Cav1.3
+Cav1.4,L-type,1977,NCBI_RefSeq:NP_005174.2
+Cav2.1,P/Q-type,1817,v5_modeled_chainB:T016__Cav2.1__cav21_1817
+Cav2.2,N-type,1947,v5_modeled_chainB:T014__Cav2.2__onetemplate
+Cav2.3,R-type,1892,v5_modeled_chainB:T059__Cav2.3__noBeta
+Cav3.1,T-type,1960,v5_modeled_chainB:37_bp1a_beta_omega_trtx_bp1a_bumba_pulcherrimaklaasi_protx_i_sequence__cav3.1
+Cav3.2,T-type,1886,v5_modeled_chainB:T064__Cav3.2
+Cav3.3,T-type,1758,v5_modeled_chainB:T064__Cav3.3

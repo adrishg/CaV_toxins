@@ -1,0 +1,535 @@
+complex_id,toxin_id,toxin_name,channel,triage_outcome,stage3_region,resolved_region,detailed_region,geometric_opm_region,medoid_opm_x_A,medoid_opm_y_A,medoid_opm_z_A,n_contacts_4A,domain_contact_breakdown
+T001__Cav1.1,T001,Calciseptine,Cav1.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-III, Pore-IV)",Pore,-2.09,18.0,46.14,14,Pore-IV:7; Pore-III:4; Pore-I:3
+T001__Cav1.1__tmCore__fullA2D,T001,Calciseptine,Cav1.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,Pore (Pore-I),Pore,10.46,1.54,60.66,3,Pore-I:3
+T001__Cav1.2__onetemplate,T001,Calciseptine,Cav1.2,DOMINANT_POSE,Pore,Pore-shoulder,Pore-shoulder/VSD-III,Pore-shoulder/VSD-III,-16.9,23.0,31.52,17,Pore-IV:9; Pore-III:8
+T001__Cav1.2__tmCore__fullA2D,T001,Calciseptine,Cav1.2,DOMINANT_POSE_LOCAL,VSD-II,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-34.85,-3.22,33.99,13,Pore-III:8; VSD-II:5
+T001__Cav1.3,T001,Calciseptine,Cav1.3,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-I,15.1,-26.55,28.77,18,Pore-III:8; Pore-IV:5; VSD-II:5
+T001__Cav1.3__tmCore__fullA2D,T001,Calciseptine,Cav1.3,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-II,-29.96,-18.76,25.2,19,Pore-IV:7; Pore-I:7; VSD-IV:4; VSD-III:1
+T001__Cav1.4,T001,Calciseptine,Cav1.4,BIMODAL_2_CLUSTERS,Other/Linker,Pore,"Pore (Pore-III, Pore-IV)",Pore,-10.31,21.35,36.57,20,Pore-III:12; Pore-IV:8
+T001__Cav1.4__tmCore__fullA2D,T001,Calciseptine,Cav1.4,SITE_CONVERGED_FLEXIBLE,Other/Linker,Pore,"Pore (Pore-I, Pore-III)",Pore,4.39,15.14,51.96,7,Pore-III:4; Pore-I:3
+T001__Cav1.4__tmCore__fullA2D__rec12,T001,Calciseptine,Cav1.4,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-III,-16.99,22.42,30.55,23,Pore-III:13; Pore-IV:8; VSD-II:2
+T001__Cav2.2,T001,Calciseptine,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,29.91,-11.01,34.64,20,Pore-I:14; VSD-IV:4; Pore-II:2
+T002__Cav1.1,T002,FS2 (FS-2),Cav1.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-III, Pore-IV)",Pore,-7.24,20.34,41.01,22,Pore-IV:8; Pore-I:7; Pore-III:7
+T002__Cav1.1__tmCore__fullA2D,T002,FS2 (FS-2),Cav1.1,SITE_CONVERGED_FLEXIBLE,Pore,Pore,"Pore (Pore-I, Pore-III)",Pore,5.63,9.12,56.06,10,Pore-III:6; Pore-I:4
+T002__Cav1.1__tmCore__fullA2D__rec12,T002,FS2 (FS-2),Cav1.1,SITE_CONVERGED_FLEXIBLE,Pore,Pore,"Pore (Pore-I, Pore-III)",Pore,7.08,8.96,55.6,10,Pore-III:6; Pore-I:4
+T002__Cav1.2__onetemplate,T002,FS2 (FS-2),Cav1.2,ALL_FILTERED_OUT,Pore,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV (filtered/no rep),Pore-shoulder/VSD-IV,19.86,-19.25,35.47,0,
+T002__Cav1.2__tmCore__fullA2D,T002,FS2 (FS-2),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,Pore (Pore-III),VSD-II,-39.02,2.71,34.39,9,Pore-III:8; VSD-II:1
+T003__Cav1.2,T003,S4C8,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-III, Pore-IV)",Pore,9.16,19.22,44.01,17,Pore-IV:12; Pore-I:4; Pore-III:1
+T003__Cav1.2__noD,T003,S4C8,Cav1.2,ALL_FILTERED_OUT,Other/Linker,Intracellular,Intracellular (filtered/no rep),Intracellular,-35.36,-9.01,-48.97,0,
+T003__Cav1.2__onetemplate,T003,S4C8,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-III,18.55,20.12,35.68,17,Pore-IV:9; Pore-I:6; VSD-III:2
+T003__Cav1.2__tmCore__fullA2D,T003,S4C8,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-III, Pore-IV)",Pore,4.35,12.42,40.97,20,Pore-IV:11; Pore-III:6; Pore-I:3
+T003__Cav1.3,T003,S4C8,Cav1.3,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-I,13.79,-26.48,24.18,20,Pore-IV:8; Pore-III:8; VSD-II:3; VSD-III:1
+T003__Cav1.3__tmCore__fullA2D,T003,S4C8,Cav1.3,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore,"Pore (Pore-III, Pore-IV)",Pore,-7.08,-12.65,47.37,14,Pore-III:7; Pore-IV:7
+T004__Cav1.1__tmCore__fullA2D,T004,C10S2C2,Cav1.1,SITE_CONVERGED_FLEXIBLE,Pore,Pore,Pore (Pore-III),Pore,3.68,14.78,54.16,6,Pore-III:6
+T004__Cav1.1__tmCore__fullA2D__rec12,T004,C10S2C2,Cav1.1,SITE_CONVERGED_FLEXIBLE,Pore,Pore,"Pore (Pore-I, Pore-III)",Pore,2.38,15.69,52.61,7,Pore-III:6; Pore-I:1
+T004__Cav1.2,T004,C10S2C2,Cav1.2,ALL_FILTERED_OUT,VSD-II,Intracellular,Intracellular (filtered/no rep),Intracellular,-34.2,-1.65,-45.37,0,
+T004__Cav1.2__onetemplate,T004,C10S2C2,Cav1.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,-28.73,-3.97,-44.17,0,
+T004__Cav1.2__tmCore,T004,C10S2C2,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,32.2,16.81,27.22,21,Pore-I:12; VSD-IV:9
+T004__Cav1.2__tmCore__fullA2D,T004,C10S2C2,Cav1.2,DOMINANT_POSE,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-35.29,-2.05,33.68,11,Pore-III:7; VSD-II:4
+T004__Cav1.3,T004,C10S2C2,Cav1.3,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-I,11.19,-26.45,26.52,22,Pore-IV:11; Pore-III:10; VSD-III:1
+T004__Cav1.3__tmCore__fullA2D,T004,C10S2C2,Cav1.3,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore,Pore (Pore-III),Pore,-9.38,-5.34,58.06,5,Pore-III:5
+T004__Cav1.4__tmCore__fullA2D,T004,C10S2C2,Cav1.4,DOMINANT_POSE,Other/Linker,Pore,"Pore (Pore-III, Pore-IV)",Pore,-10.74,20.41,36.02,12,Pore-III:7; Pore-IV:5
+T005__Cav1.2__onetemplate,T005,Calcicludine,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-19.62,19.45,31.59,14,Pore-III:6; Pore-IV:6; VSD-II:1; VSD-III:1
+T005__Cav1.2__tmCore,T005,Calcicludine,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-IV)",Pore,14.66,18.95,34.55,14,Pore-IV:8; Pore-I:6
+T005__Cav1.2__tmCore__fullA2D,T005,Calcicludine,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,21.64,-18.97,30.78,24,Pore-I:7; VSD-IV:6; Pore-II:6; VSD-I:5
+T005__Cav2.1__fixedD,T005,Calcicludine,Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-I),Pore-shoulder/VSD-I,17.37,-18.09,35.94,18,Pore-II:11; Pore-I:5; VSD-I:2
+T005__Cav2.1__noD,T005,Calcicludine,Cav2.1,ALL_FILTERED_OUT,Pore,Pore,Pore (filtered/no rep),Pore,-14.15,-18.37,34.19,0,
+T005__Cav2.1__tmCore__fullA2D,T005,Calcicludine,Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-IV)",Pore,7.95,8.69,52.9,6,Pore-I:5; Pore-IV:1
+T005__Cav2.1__tmCore__fullA2D__rec12,T005,Calcicludine,Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,Pore (Pore-I),Pore,13.19,6.65,63.45,1,Pore-I:1
+T006_T007__Cav1.2__tmCore__fullA2D_trim122,T006,Taicatoxin neurotoxin-like subunit (P0CJ35; complex component),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore-shoulder,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II,-33.83,3.85,49.14,3,Pore-III:3
+T006__Cav1.2__tmCore,T006,Taicatoxin neurotoxin-like subunit (P0CJ35; complex component),Cav1.2,ALL_FILTERED_OUT,VSD-II,VSD-II,VSD-II (filtered/no rep),VSD-II,-36.62,5.77,47.89,0,
+T006__Cav1.2__tmCore__fullA2D,T006,Taicatoxin neurotoxin-like subunit (P0CJ35; complex component),Cav1.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,-6.11,-0.43,-32.42,0,
+T006__Cav1.2__tmCore__fullA2D_trim122,T006,Taicatoxin neurotoxin-like subunit (P0CJ35; complex component),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV,VSD-IV,36.19,14.87,23.21,19,VSD-IV:14; Pore-I:5
+T007__Cav1.2,T007,Taicatoxin Kunitz-type subunit (B7S4N9; complex component),Cav1.2,ALL_FILTERED_OUT,Other/Linker,VSD-II,VSD-II (filtered/no rep),VSD-II,-40.26,21.1,51.52,0,
+T007__Cav1.2__noD,T007,Taicatoxin Kunitz-type subunit (B7S4N9; complex component),Cav1.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,-18.62,0.01,-44.06,0,
+T007__Cav1.2__tmCore__fullA2D,T007,Taicatoxin Kunitz-type subunit (B7S4N9; complex component),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-I),Pore-shoulder/VSD-IV,18.6,-17.64,38.32,13,Pore-II:6; Pore-I:5; VSD-I:2
+T009__Cav1.1,T009,Poecitoxin-1a (PecTx-1a),Cav1.1,DOMINANT_POSE,VSD-IV,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-IV,24.75,-18.72,21.31,17,VSD-IV:7; Pore-I:5; VSD-I:3; Pore-II:2
+T009__Cav1.2,T009,Poecitoxin-1a (PecTx-1a),Cav1.2,DOMINANT_POSE,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-22.0,21.53,19.13,14,Pore-III:8; VSD-II:4; Pore-IV:2
+T009__Cav1.3,T009,Poecitoxin-1a (PecTx-1a),Cav1.3,DOMINANT_POSE,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-III,-18.89,25.42,22.14,19,VSD-IV:7; Pore-I:7; Pore-II:4; VSD-I:1
+T009__Cav1.4,T009,Poecitoxin-1a (PecTx-1a),Cav1.4,DOMINANT_POSE,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,23.24,-20.8,23.55,18,Pore-I:8; VSD-IV:5; Pore-II:5
+T009__Cav2.2,T009,Poecitoxin-1a (PecTx-1a),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,24.43,-18.91,24.98,18,VSD-IV:8; Pore-I:7; Pore-II:3
+T010__Cav2.2,T010,alpha-Conotoxin Vt1.27,Cav2.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,-1.65,-9.75,-32.78,0,
+T010__Cav2.2__tmCore,T010,alpha-Conotoxin Vt1.27,Cav2.2,ALL_FILTERED_OUT,Pore,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II (filtered/no rep),Pore-shoulder/VSD-II,-30.22,-12.9,48.39,0,
+T010__Cav2.2__tmCore__fullA2D,T010,alpha-Conotoxin Vt1.27,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II,-34.97,-6.19,42.22,3,Pore-III:3
+T011__Cav1.2,T011,U1-poneritoxin-Ae1a (Ae1a; sometimes mislabelled poneratoxin),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-IV)",Pore,9.35,16.12,28.89,15,Pore-IV:10; Pore-I:5
+T011__Cav1.2__tmCore,T011,U1-poneritoxin-Ae1a (Ae1a; sometimes mislabelled poneratoxin),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-IV)",Pore,10.79,15.76,31.68,13,Pore-IV:7; Pore-I:5; VSD-III:1
+T011__Cav1.3,T011,U1-poneritoxin-Ae1a (Ae1a; sometimes mislabelled poneratoxin),Cav1.3,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,3.29,1.05,23.42,23,Pore-II:8; Pore-I:6; Pore-III:5; Pore-IV:4
+T014__Cav2.1__fixedD,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,DOMINANT_POSE_LOCAL,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,33.57,2.57,21.52,25,Pore-I:9
+T014__Cav2.2__onetemplate,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-2.78,-0.27,26.1,28,Pore-II:11; Pore-III:10; Pore-IV:5; Pore-I:2
+T014__Cav2.3__tmCore__fullA2D,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.3,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-IV)",Pore,5.77,-0.11,24.92,27,Pore-II:11; Pore-IV:8; Pore-I:3
+T015__Cav2.2,T015,omega-conotoxin MVIIB,Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-2.11,0.7,25.97,30,Pore-I:9; Pore-III:9; Pore-IV:7; Pore-II:5
+T016__Cav1.2,T016,omega-conotoxin MVIIC (SNX-230),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,10.15,-18.71,32.41,14,Pore-II:7; Pore-I:4; Pore-III:2; VSD-IV:1
+T016__Cav2.1__fixedD,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-IV)",Pore,-4.06,-0.26,26.44,37,Pore-IV:14; Pore-II:11; Pore-I:6
+T016__Cav2.2,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-3.22,-0.47,26.01,33,Pore-II:12; Pore-III:10; Pore-I:7; Pore-IV:4
+T016__Cav2.3__tmCore__fullA2D,T016,omega-conotoxin MVIIC (SNX-230),Cav2.3,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,Pore (Pore-IV),VSD-IV,37.4,4.76,44.22,1,Pore-IV:1
+T016__Cav2.3__tmCore__fullA2D__rec12,T016,omega-conotoxin MVIIC (SNX-230),Cav2.3,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,Pore (Pore-IV),VSD-IV,37.35,4.33,40.89,2,Pore-IV:2
+T017__Cav2.1__fixedD,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-IV)",Pore,-2.87,0.54,25.39,33,Pore-II:10; Pore-IV:7; Pore-I:7
+T017__Cav2.2,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-2.64,0.32,25.31,33,Pore-II:11; Pore-III:9; Pore-I:7; Pore-IV:6
+T018__Cav2.1__fixedD,T018,omega-conotoxin GVIA,Cav2.1,DOMINANT_POSE_LOCAL,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,33.64,5.99,21.52,23,Pore-I:10
+T018__Cav2.2,T018,omega-conotoxin GVIA,Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,0.68,1.39,27.1,29,Pore-I:8; Pore-IV:7; Pore-II:7; Pore-III:7
+T018__Cav2.3__tmCore__fullA2D,T018,omega-conotoxin GVIA,Cav2.3,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-IV)",Pore,6.11,0.22,25.14,35,Pore-IV:14; Pore-II:10; Pore-I:4
+T019__Cav2.2,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,BIMODAL_2_CLUSTERS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-0.95,-0.81,25.11,35,Pore-IV:11; Pore-III:10; Pore-I:9; Pore-II:5
+T020__Cav2.2,T020,omega-conotoxin SVIA,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-2.23,0.98,23.35,30,Pore-I:9; Pore-IV:9; Pore-III:6; Pore-II:6
+T020__Cav2.2__ptm,T020,omega-conotoxin SVIA,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,0.48,0.52,24.03,26,Pore-II:10; Pore-I:8; Pore-IV:6; Pore-III:2
+T020__Cav2.2__ptm__rec12,T020,omega-conotoxin SVIA,Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-2.85,0.63,23.8,32,Pore-III:9; Pore-IV:8; Pore-I:8; Pore-II:7
+T021__Cav2.2,T021,omega-conotoxin SVIB,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,0.83,-0.7,26.38,22,Pore-I:8; Pore-II:6; Pore-IV:4; Pore-III:4
+T021__Cav2.2__rec12,T021,omega-conotoxin SVIB,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-0.29,-0.64,24.76,35,Pore-II:11; Pore-IV:10; Pore-I:9; Pore-III:5
+T022__Cav1.2,T022,omega-conotoxin CVID (leconotide),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II)",Pore,12.07,-18.7,33.91,10,Pore-II:7; VSD-I:2; Pore-I:1
+T022__Cav2.1__fixedD,T022,omega-conotoxin CVID (leconotide),Cav2.1,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-IV)",Pore,-3.62,-0.15,25.66,29,Pore-IV:11; Pore-II:9; Pore-I:3
+T022__Cav2.2,T022,omega-conotoxin CVID (leconotide),Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-2.6,-0.56,25.93,28,Pore-II:12; Pore-III:9; Pore-I:5; Pore-IV:2
+T022__Cav2.3__tmCore__fullA2D,T022,omega-conotoxin CVID (leconotide),Cav2.3,DOMINANT_POSE_LOCAL,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,35.96,5.86,40.8,3,Pore-IV:3
+T023__Cav2.2,T023,omega-conotoxin CVIA,Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-1.23,-0.24,25.32,28,Pore-II:11; Pore-I:6; Pore-IV:6; Pore-III:5
+T024__Cav2.2,T024,omega-conotoxin CVIB,Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-2.93,-0.35,25.35,30,Pore-II:11; Pore-III:7; Pore-I:7; Pore-IV:5
+T025__Cav2.2,T025,omega-conotoxin CVIC,Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-3.13,0.57,26.26,33,Pore-II:12; Pore-III:10; Pore-IV:6; Pore-I:5
+T026__Cav2.2,T026,omega-conotoxin CVIF,Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-2.74,-0.1,24.46,34,Pore-II:12; Pore-III:8; Pore-IV:8; Pore-I:6
+T027__Cav2.2,T027,omega-conotoxin TVIA,Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-3.45,0.04,24.48,32,Pore-III:9; Pore-II:9; Pore-IV:8; Pore-I:6
+T028__Cav2.1__fixedD,T028,omega-conotoxin RVIA,Cav2.1,SITE_CONVERGED_FLEXIBLE,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,33.71,4.38,23.53,17,Pore-I:6
+T028__Cav2.1__fixedD__rec12,T028,omega-conotoxin RVIA,Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,32.73,4.89,26.11,23,Pore-I:10
+T028__Cav2.2,T028,omega-conotoxin RVIA,Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-3.14,0.09,24.69,36,Pore-III:11; Pore-II:10; Pore-IV:8; Pore-I:7
+T029__Cav2.2,T029,omega-conotoxin PnVIA,Cav2.2,ALL_FILTERED_OUT,Pore,Pore,Pore (filtered/no rep),Pore,0.4,-20.84,67.2,0,
+T029__Cav2.2__noD,T029,omega-conotoxin PnVIA,Cav2.2,ALL_FILTERED_OUT,VSD-I,Intracellular,Intracellular (filtered/no rep),Intracellular,27.77,-14.18,-63.24,0,
+T029__Cav2.2__tmCore__fullA2D,T029,omega-conotoxin PnVIA,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II,-33.12,-7.06,43.26,3,Pore-III:3
+T030__Cav2.2,T030,omega-conotoxin PnVIB,Cav2.2,ALL_FILTERED_OUT,VSD-I,Intracellular,Intracellular (filtered/no rep),Intracellular,7.5,-28.43,-17.69,0,
+T030__Cav2.2__tmCore,T030,omega-conotoxin PnVIB,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-IV,28.8,-21.45,18.58,11,VSD-IV:8; Pore-I:3
+T031__Cav2.1__fixedD,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,DOMINANT_POSE_LOCAL,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,34.02,4.92,22.58,23,Pore-I:8
+T031__Cav2.2,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-0.22,0.16,24.93,37,Pore-II:11; Pore-I:10; Pore-III:8; Pore-IV:8
+T032__Cav2.2,T032,omega-conotoxin SO-3,Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-2.61,-0.37,25.86,24,Pore-III:10; Pore-II:6; Pore-I:4; Pore-IV:4
+T033__Cav2.2,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,BIMODAL_2_CLUSTERS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-2.24,-0.43,25.48,50,Pore-III:19; Pore-II:13; Pore-IV:11; Pore-I:7
+T034__Cav2.1__fixedD,T034,omega-conotoxin Bu8,Cav2.1,DOMINANT_POSE,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,33.66,6.67,22.66,21,Pore-I:5
+T034__Cav2.2,T034,omega-conotoxin Bu8,Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-2.91,-0.59,24.99,30,Pore-II:11; Pore-III:11; Pore-IV:5; Pore-I:3
+T035__Cav2.2,T035,omega-conotoxin Eu1.6,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-III, Pore-IV)",Pore,-7.54,11.78,30.01,11,Pore-III:6; Pore-IV:5
+T035__Cav2.2__glob,T035,omega-conotoxin Eu1.6,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-III, Pore-IV)",Pore,-9.26,14.95,35.56,5,Pore-III:4; Pore-IV:1
+T035__Cav2.2__tmCore,T035,omega-conotoxin Eu1.6,Cav2.2,ALL_FILTERED_OUT,Other/Linker,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II (filtered/no rep),Pore-shoulder/VSD-II,-32.85,-15.69,46.83,0,
+T035__Cav2.2__tmCore__fullA2D,T035,omega-conotoxin Eu1.6,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,Pore (Pore-III),Pore-shoulder/VSD-II,-31.44,-4.51,46.63,1,Pore-III:1
+T036__Cav2.2,T036,omega-conotoxin Cl16a,Cav2.2,ALL_FILTERED_OUT,Other/Linker,VSD-II,VSD-II (filtered/no rep),VSD-II,-31.2,-20.73,41.45,0,
+T036__Cav2.2__noD,T036,omega-conotoxin Cl16a,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,1.3,2.23,21.24,28,Pore-I:13; Pore-IV:8; Pore-II:4; Pore-III:3
+T036__Cav2.2__tmCore,T036,omega-conotoxin Cl16a,Cav2.2,ALL_FILTERED_OUT,Other/Linker,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II (filtered/no rep),Pore-shoulder/VSD-II,-31.74,-17.4,43.42,0,
+T036__Cav2.2__tmCore__fullA2D,T036,omega-conotoxin Cl16a,Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-2.47,-3.09,23.88,17,Pore-III:7; Pore-II:6; Pore-I:3; Pore-IV:1
+T037__Cav2.1__fixedD,T037,conotoxin FVIA,Cav2.1,DOMINANT_POSE_LOCAL,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,32.36,0.36,25.08,17,Pore-I:6
+T037__Cav2.2,T037,conotoxin FVIA,Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-3.46,-0.43,25.0,30,Pore-II:12; Pore-III:11; Pore-IV:4; Pore-I:3
+T038__Cav2.2,T038,gamma-conotoxin PiVIIA,Cav2.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,10.32,-20.0,-29.87,0,
+T038__Cav2.2__tmCore,T038,gamma-conotoxin PiVIIA,Cav2.2,ALL_FILTERED_OUT,Pore,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II (filtered/no rep),Pore-shoulder/VSD-II,-32.55,-10.9,43.04,0,
+T038__Cav2.2__tmCore__fullA2D,T038,gamma-conotoxin PiVIIA,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-III,19.15,24.45,16.9,12,VSD-III:6; Pore-I:3; Pore-IV:3
+T038__Cav2.2__tmCore__ptm,T038,gamma-conotoxin PiVIIA,Cav2.2,ALL_FILTERED_OUT,Pore,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II (filtered/no rep),Pore-shoulder/VSD-II,-33.6,-11.45,45.7,0,
+T040__Cav1.2,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-IV,22.52,22.34,25.14,16,VSD-III:7; Pore-IV:5; Pore-I:4
+T040__Cav2.1__fixedD,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,DOMINANT_POSE_LOCAL,Pore,Pore,Pore (Pore-I),VSD-IV,40.09,2.75,24.51,22,Pore-I:6
+T040__Cav2.2,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,DOMINANT_POSE,VSD-IV,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-IV,34.14,-2.33,27.07,27,VSD-IV:16; Pore-I:10; Pore-II:1
+T040__Cav2.3__tmCore__fullA2D,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.3,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-II, Pore-IV)",VSD-IV,36.29,11.97,19.55,20,Pore-IV:10; Pore-II:5; VSD-II:5
+T040__Cav2.3__tmCore__fullA2D__rec12,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.3,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-I,VSD-I,VSD-I/Pore-shoulder,Pore-shoulder/VSD-III,-6.12,30.97,26.58,20,VSD-I:11; Pore-II:9
+T041__Cav2.1__fixedD,T041,"omega-agatoxin IVB (omega-Aga-IVB, Aa4b; D-Ser form = IVC)",Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-II,VSD-II,VSD-II,VSD-II,-38.59,-4.73,23.59,19,VSD-II:12; Pore-IV:7
+T041__Cav2.2,T041,"omega-agatoxin IVB (omega-Aga-IVB, Aa4b; D-Ser form = IVC)",Cav2.2,SITE_CONVERGED_FLEXIBLE,VSD-IV,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-IV,34.07,-3.45,28.05,27,VSD-IV:17; Pore-I:10
+T041__Cav2.2__rec12,T041,"omega-agatoxin IVB (omega-Aga-IVB, Aa4b; D-Ser form = IVC)",Cav2.2,DOMINANT_POSE,VSD-IV,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-IV,35.26,-4.91,28.01,25,VSD-IV:18; Pore-I:7
+T041__Cav2.3__tmCore__fullA2D,T041,"omega-agatoxin IVB (omega-Aga-IVB, Aa4b; D-Ser form = IVC)",Cav2.3,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-IV,30.43,15.21,20.84,24,Pore-IV:16; Pore-II:6; VSD-II:2
+T042__Cav1.2,T042,omega-agatoxin IIIA (omega-agatoxin-Aa3a),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-III,VSD-III,VSD-III/Pore-shoulder,Pore-shoulder/VSD-III,-7.91,35.74,31.3,18,VSD-III:10; Pore-IV:8
+T042__Cav2.1__fixedD,T042,omega-agatoxin IIIA (omega-agatoxin-Aa3a),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,26.66,20.21,31.35,19,Pore-I:14
+T042__Cav2.2__noBeta,T042,omega-agatoxin IIIA (omega-agatoxin-Aa3a),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-IV,33.51,-10.65,30.11,19,VSD-IV:10; Pore-I:6; Pore-II:3
+T042__Cav2.2__noD,T042,omega-agatoxin IIIA (omega-agatoxin-Aa3a),Cav2.2,ALL_FILTERED_OUT,Pore,Pore,Pore (filtered/no rep),Pore,-13.13,-17.02,35.82,0,
+T042__Cav2.2__tmCore__fullA2D,T042,omega-agatoxin IIIA (omega-agatoxin-Aa3a),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-II,VSD-II,VSD-II,VSD-II,-39.3,-9.41,34.41,17,VSD-II:10; Pore-III:7
+T042_omega_agatoxin_IIIA__Cav2.2__noBeta,T042,omega-agatoxin IIIA (omega-agatoxin-Aa3a),Cav2.2,ALL_FILTERED_OUT,Pore,VSD-II,VSD-II (filtered/no rep),VSD-II,-38.02,-6.73,40.48,0,
+T043__Cav1.1__tmCore__fullA2D,T043,omega-agatoxin IIIB (omega-agatoxin-Aa3b),Cav1.1,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-II,VSD-II,VSD-II,VSD-II,-39.59,-8.08,34.12,12,VSD-II:9; Pore-III:3
+T043__Cav1.2,T043,omega-agatoxin IIIB (omega-agatoxin-Aa3b),Cav1.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,4.33,-11.34,-41.73,0,
+T043__Cav1.3__tmCore__fullA2D,T043,omega-agatoxin IIIB (omega-agatoxin-Aa3b),Cav1.3,ALL_FILTERED_OUT,Other/Linker,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV (filtered/no rep),Pore-shoulder/VSD-IV,19.74,18.29,36.34,0,
+T043__Cav1.3__tmCore__fullA2D__fixedD,T043,omega-agatoxin IIIB (omega-agatoxin-Aa3b),Cav1.3,SITE_CONVERGED_FLEXIBLE,Other/Linker,VSD-II,VSD-II,VSD-IV,42.07,-5.23,30.29,17,VSD-II:13; Pore-III:4
+T043__Cav1.4__tmCore__fullA2D,T043,omega-agatoxin IIIB (omega-agatoxin-Aa3b),Cav1.4,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore-shoulder,Pore-shoulder/VSD-III,Pore-shoulder/VSD-III,-16.09,24.02,30.87,16,Pore-IV:9; Pore-III:7
+T043__Cav2.2__noBeta,T043,omega-agatoxin IIIB (omega-agatoxin-Aa3b),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-III,Pore-shoulder/VSD-III,-12.97,22.75,36.32,15,Pore-IV:8; Pore-III:7
+T043__Cav2.2__tmCore__fullA2D,T043,omega-agatoxin IIIB (omega-agatoxin-Aa3b),Cav2.2,DOMINANT_POSE_LOCAL,VSD-II,VSD-II,VSD-II,VSD-II,-40.93,-4.89,37.59,8,VSD-II:5; Pore-III:3
+T044__Cav1.2,T044,omega-agatoxin IIIC (Aa3c; sequence partly unresolved),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-I,VSD-I,VSD-I,VSD-I,11.39,-36.78,35.0,13,VSD-I:8; Pore-II:5
+T044__Cav2.2,T044,omega-agatoxin IIIC (Aa3c; sequence partly unresolved),Cav2.2,ALL_FILTERED_OUT,VSD-II,VSD-II,VSD-II (filtered/no rep),VSD-II,-38.64,-8.95,31.04,0,
+T044__Cav2.2__tmCore__fullA2D,T044,omega-agatoxin IIIC (Aa3c; sequence partly unresolved),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-II,VSD-II,VSD-II,VSD-II,-38.58,-4.22,32.18,10,VSD-II:6; Pore-III:4
+T045__Cav1.2__tmCore,T045,omega-agatoxin IIID (Aa3d; sequence partly unresolved),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-19.68,19.17,22.11,24,Pore-III:12; Pore-IV:8; VSD-II:3; VSD-III:1
+T045__Cav2.2,T045,omega-agatoxin IIID (Aa3d; sequence partly unresolved),Cav2.2,ALL_FILTERED_OUT,VSD-I,Intracellular,Intracellular (filtered/no rep),Intracellular,-3.68,-27.36,-24.61,0,
+T045__Cav2.2__tmCore,T045,omega-agatoxin IIID (Aa3d; sequence partly unresolved),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-II,VSD-II,VSD-II,VSD-II,-38.12,-4.71,25.81,20,VSD-II:11; Pore-III:9
+T045__Cav2.2__tmCore__fullA2D,T045,omega-agatoxin IIID (Aa3d; sequence partly unresolved),Cav2.2,ALL_FILTERED_OUT,Pore,VSD-I,VSD-I (filtered/no rep),VSD-I,-18.17,-32.47,70.31,0,
+T046__Cav1.2,T046,omega-agatoxin IA (Aa1a; P15969),Cav1.2,ALL_FILTERED_OUT,VSD-I,VSD-I,VSD-I (filtered/no rep),VSD-I,15.45,-34.03,49.5,0,
+T046__Cav1.2__tmCore__fullA2D,T046,omega-agatoxin IA (Aa1a; P15969),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV,VSD-IV,37.51,11.39,33.56,19,VSD-IV:13; Pore-I:6
+T046__Cav2.2,T046,omega-agatoxin IA (Aa1a; P15969),Cav2.2,SITE_CONVERGED_FLEXIBLE,VSD-IV,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,32.53,-3.29,31.55,25,VSD-IV:12; Pore-I:11; Pore-II:2
+T046__Cav2.2__rec12,T046,omega-agatoxin IA (Aa1a; P15969),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-I,VSD-I,VSD-I/Pore-shoulder,Pore-shoulder/VSD-I,23.2,-23.33,31.67,10,VSD-I:4; Pore-I:3; VSD-IV:2; Pore-II:1
+T047__Cav1.2__tmCore,T047,omega-agatoxin IB (Aa1b; P15970),Cav1.2,ALL_FILTERED_OUT,Pore,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II (filtered/no rep),Pore-shoulder/VSD-II,-31.31,-11.63,42.69,0,
+T047__Cav1.2__tmCore__fullA2D,T047,omega-agatoxin IB (Aa1b; P15970),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-III,17.27,20.47,22.58,27,Pore-IV:16; Pore-I:6; VSD-III:5
+T048__Cav1.2__tmCore,T048,omega-agatoxin IIA (Aa2a; P15971),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-III,Pore-shoulder/VSD-III,17.71,17.89,22.23,21,Pore-I:11; Pore-IV:10
+T048__Cav1.2__tmCore__fullA2D,T048,omega-agatoxin IIA (Aa2a; P15971),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-IV,34.37,7.29,23.9,26,VSD-IV:15; Pore-I:11
+T048__Cav2.2,T048,omega-agatoxin IIA (Aa2a; P15971),Cav2.2,ALL_FILTERED_OUT,Pore,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II (filtered/no rep),Pore-shoulder/VSD-II,-32.69,-8.1,45.43,0,
+T048__Cav2.2__noD,T048,omega-agatoxin IIA (Aa2a; P15971),Cav2.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,1.04,-19.63,-26.64,0,
+T048__Cav2.2__tmCore__tmpl,T048,omega-agatoxin IIA (Aa2a; P15971),Cav2.2,ALL_FILTERED_OUT,Pore,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II (filtered/no rep),Pore-shoulder/VSD-II,-32.84,-7.74,46.26,0,
+T049__Cav2.1__tmCore__fixedD,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II)",Pore-shoulder/VSD-IV,28.83,-20.23,27.17,8,Pore-II:1; Pore-I:1
+T049__Cav2.2,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.2,ALL_FILTERED_OUT,VSD-I,Intracellular,Intracellular (filtered/no rep),Intracellular,8.24,-28.05,-20.29,0,
+T049__Cav2.2__tmCore,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-III,-20.5,25.36,16.25,17,Pore-IV:8; VSD-III:3; VSD-II:3; Pore-III:3
+T049__Cav2.3,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.3,ALL_FILTERED_OUT,VSD-I,Intracellular,Intracellular (filtered/no rep),Intracellular,-6.77,23.24,-23.11,0,
+T049__Cav2.3__tmCore,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.3,SITE_CONVERGED_FLEXIBLE,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-I,18.04,-28.08,21.09,12,Pore-IV:3; VSD-IV:1
+T049__Cav2.3__tmCore__rec12,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.3,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-IV,24.02,-22.64,19.42,18,Pore-IV:6; VSD-II:5; VSD-IV:1
+T050__Cav2.1__fixedD,T050,"omega-grammotoxin SIA (GrTx SIA, omega-theraphotoxin-Gr1a)",Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,VSD-I,VSD-I,VSD-I,11.28,-35.69,25.75,8,VSD-I:5; Pore-II:3
+T050__Cav2.2,T050,"omega-grammotoxin SIA (GrTx SIA, omega-theraphotoxin-Gr1a)",Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-IV,28.38,-16.27,30.84,9,VSD-IV:6; Pore-I:2; Pore-II:1
+T052__Cav2.2,T052,omega-hexatoxin-Hv2a (omega-atracotoxin-Hv2a),Cav2.2,SITE_CONVERGED_FLEXIBLE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-3.25,-1.4,20.05,67,Pore-III:26; Pore-II:16; Pore-IV:14; Pore-I:11
+T052__Cav2.2__rec12,T052,omega-hexatoxin-Hv2a (omega-atracotoxin-Hv2a),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-4.9,-5.25,22.63,55,Pore-II:19; Pore-III:16; Pore-I:10; Pore-IV:10
+T053__Cav3.1,T053,omega-hexatoxin-Ar1a (P83580),Cav3.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II)",Pore,7.41,-20.3,34.78,15,Pore-I:7; Pore-II:6; VSD-I:2
+T054__Cav1.2__tmCore__fullA2D,T054,omega-hexatoxin-Hv1b (P81595),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-III, Pore-IV)",Pore,3.79,10.62,38.29,14,Pore-IV:5; Pore-I:5; Pore-III:4
+T054__Cav2.2__tmCore__fullA2D,T054,omega-hexatoxin-Hv1b (P81595),Cav2.2,DOMINANT_POSE,VSD-IV,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-IV,32.74,-1.43,25.87,24,VSD-IV:13; Pore-I:11
+T054__Cav3.1,T054,omega-hexatoxin-Hv1b (P81595),Cav3.1,DOMINANT_POSE,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,27.02,-4.06,54.12,11,Pore-I:11
+T054__Cav3.2,T054,omega-hexatoxin-Hv1b (P81595),Cav3.2,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore,Pore (Pore-I),Pore,4.91,-3.31,52.17,17,Pore-I:17
+T054__Cav3.2__rec12,T054,omega-hexatoxin-Hv1b (P81595),Cav3.2,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore,"Pore (Pore-I, Pore-II)",Pore,4.03,-4.82,49.47,18,Pore-I:14; Pore-II:4
+T054__Cav3.3,T054,omega-hexatoxin-Hv1b (P81595),Cav3.3,DOMINANT_POSE_LOCAL,Other/Linker,Pore,Pore (Pore-I),Pore,-0.25,16.62,56.34,14,Pore-I:14
+T055__Cav1.2__tmCore__fullA2D,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav1.2,SITE_CONVERGED_FLEXIBLE,Pore,Pore,"Pore (Pore-I, Pore-III)",Pore,-0.47,9.75,42.27,12,Pore-III:10; Pore-I:2
+T055__Cav2.2__tmCore__fullA2D,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-33.88,-3.7,32.01,15,Pore-III:9; VSD-II:6
+T055__Cav3.1,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav3.1,BIMODAL_2_CLUSTERS,Pore,Pore,"Pore (Pore-I, Pore-II)",Pore,2.02,-20.22,37.66,10,Pore-II:8; Pore-I:2
+T055__Cav3.2,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav3.2,DOMINANT_POSE_LOCAL,Other/Linker,Pore,Pore (Pore-I),Pore,3.15,-8.28,49.5,19,Pore-I:19
+T055__Cav3.3,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav3.3,SITE_CONVERGED_FLEXIBLE,Other/Linker,Pore-shoulder,Pore-shoulder/VSD-I,Pore-shoulder/VSD-I,-5.84,-23.97,35.0,10,Pore-II:8; Pore-III:2
+T055__Cav3.3__rec12,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav3.3,DOMINANT_POSE_LOCAL,Other/Linker,Pore,Pore (Pore-I),Pore,12.29,19.63,54.26,11,Pore-I:11
+T056__Cav2.2,T056,omega-plectoxin Pt1a (PLTX-II),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,28.37,-10.57,35.93,9,Pore-I:5; VSD-IV:2; Pore-II:2
+T057__Cav2.1__tmCore__fullA2D,T057,delta/omega-plectoxin-Pt1a,Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-35.74,-7.15,34.34,5,Pore-IV:4; VSD-II:1
+T057__Cav2.1__tmCore__fullA2D__rec12,T057,delta/omega-plectoxin-Pt1a,Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-II,VSD-II,VSD-II,VSD-II,-37.6,-1.64,26.83,15,VSD-II:9; Pore-IV:6
+T057__Cav2.2,T057,delta/omega-plectoxin-Pt1a,Cav2.2,DOMINANT_POSE_LOCAL,Pore,Pore-shoulder,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II,-18.89,15.96,31.1,15,Pore-III:13; Pore-IV:2
+T057__Cav2.3__tmCore__fullA2D,T057,delta/omega-plectoxin-Pt1a,Cav2.3,DOMINANT_POSE_LOCAL,Pore,Pore,Pore (Pore-IV),VSD-IV,37.66,3.15,35.18,7,Pore-IV:5; VSD-II:2
+T058__Cav2.1__noD,T058,omega-ctenitoxin-Pn3a / PnTx3-4 / omega-phonetoxin-IIA (P81790; historical relationship disputed),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,29.22,-14.03,31.69,20,Pore-I:12; Pore-II:2
+T058__Cav2.1__tmCore__fixedD,T058,omega-ctenitoxin-Pn3a / PnTx3-4 / omega-phonetoxin-IIA (P81790; historical relationship disputed),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,35.45,-7.15,30.09,22,Pore-I:10
+T058__Cav2.1__tmCore__fullA2D,T058,omega-ctenitoxin-Pn3a / PnTx3-4 / omega-phonetoxin-IIA (P81790; historical relationship disputed),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-34.94,-9.25,31.29,22,VSD-II:10; Pore-IV:10; Pore-II:2
+T058__Cav2.2__noBeta,T058,omega-ctenitoxin-Pn3a / PnTx3-4 / omega-phonetoxin-IIA (P81790; historical relationship disputed),Cav2.2,ALL_FILTERED_OUT,Pore,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II (filtered/no rep),Pore-shoulder/VSD-II,-35.91,6.49,42.19,0,
+T058__Cav2.2__noD,T058,omega-ctenitoxin-Pn3a / PnTx3-4 / omega-phonetoxin-IIA (P81790; historical relationship disputed),Cav2.2,ALL_FILTERED_OUT,Pore,Pore-shoulder/VSD-I,Pore-shoulder/VSD-I (filtered/no rep),Pore-shoulder/VSD-I,-6.39,-23.28,4.58,0,
+T058__Cav2.3__noBeta,T058,omega-ctenitoxin-Pn3a / PnTx3-4 / omega-phonetoxin-IIA (P81790; historical relationship disputed),Cav2.3,ALL_FILTERED_OUT,Pore,VSD-IV,VSD-IV (filtered/no rep),VSD-IV,40.22,-8.7,39.86,0,
+T058__Cav2.3__noD,T058,omega-ctenitoxin-Pn3a / PnTx3-4 / omega-phonetoxin-IIA (P81790; historical relationship disputed),Cav2.3,ALL_FILTERED_OUT,VSD-I,Intracellular,Intracellular (filtered/no rep),Intracellular,13.88,18.03,-35.31,0,
+T059__Cav1.1__tmCore__fullA2D,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II,-20.65,19.01,31.78,18,Pore-III:9; Pore-IV:8; Pore-I:1
+T059__Cav1.1__tmCore__fullA2D__rec12,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.1,DOMINANT_POSE_LOCAL,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-22.95,17.91,28.25,20,Pore-IV:10; Pore-III:8; Pore-I:1; VSD-II:1
+T059__Cav1.2__6ss,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.2,DOMINANT_POSE,VSD-IV,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,25.93,-20.32,24.54,19,VSD-IV:8; Pore-II:6; Pore-I:5
+T059__Cav1.3,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.3,DOMINANT_POSE,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-III,-14.45,21.1,29.65,26,Pore-II:12; Pore-I:9; VSD-IV:4; VSD-I:1
+T059__Cav1.4__tmCore__fullA2D,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.4,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,22.11,-19.49,32.37,14,Pore-II:5; VSD-IV:4; Pore-I:3; VSD-I:2
+T059__Cav2.1__fixedD__6ss,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.1,DOMINANT_POSE_LOCAL,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,25.29,-19.87,25.36,19,Pore-II:7; Pore-I:5
+T059__Cav2.2__noBeta,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,29.24,-19.28,28.99,12,VSD-IV:6; Pore-II:4; Pore-I:2
+T059__Cav2.2__tmCore__6ss,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-III,Pore-shoulder/VSD-III,-15.62,21.88,29.21,10,Pore-IV:6; Pore-III:4
+T059__Cav2.3__noBeta,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.3,DOMINANT_POSE,Pore,Pore-shoulder,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II,-25.5,19.2,28.0,16,Pore-II:5; Pore-I:3
+T059_Pn4a_PnTx3-6__Cav3.1,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav3.1,ALL_FILTERED_OUT,VSD-I,Pore-shoulder/VSD-I,Pore-shoulder/VSD-I (filtered/no rep),Pore-shoulder/VSD-I,-12.41,-32.4,30.27,0,
+T059__Cav3.1,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav3.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-III,4.93,26.61,32.29,20,Pore-IV:10; VSD-III:7; Pore-I:3
+T059__Cav3.1__wave12,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav3.1,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-I,VSD-I,VSD-I/Pore-shoulder,Pore-shoulder/VSD-I,-14.24,-32.79,31.27,14,VSD-I:8; Pore-II:6
+T060__Cav1.1__tmCore__fullA2D,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav1.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,Pore (Pore-III),VSD-II,-36.66,-10.9,42.18,5,Pore-III:5
+T060__Cav1.2__tmCore__fullA2D,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II,-33.59,-4.22,39.6,6,Pore-III:6
+T060__Cav1.3__tmCore__fullA2D,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav1.3,ALL_FILTERED_OUT,Other/Linker,Pore,Pore (filtered/no rep),Pore,13.46,16.23,36.36,0,
+T060__Cav1.3__tmCore__fullA2D__fixedD,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav1.3,DOMINANT_POSE,Other/Linker,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,34.77,-1.92,41.28,5,Pore-III:5
+T060__Cav1.4__tmCore__fullA2D,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav1.4,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore-shoulder,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II,-33.74,-5.3,41.94,5,Pore-III:5
+T060__Cav2.1__fixedD,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,Pore (Pore-I),Pore-shoulder/VSD-IV,32.31,-8.29,28.73,15,Pore-I:2
+T060__Cav2.2,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-1.27,-0.64,25.96,41,Pore-III:16; Pore-II:10; Pore-I:9; Pore-IV:6
+T060__Cav2.3,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav2.3,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-IV)",Pore,-1.96,-13.8,36.65,22,Pore-I:13; Pore-IV:2
+T062__Cav2.2,T062,omega-theraphotoxin-Ba1a (P85497),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-III, Pore-IV)",Pore,-2.08,15.94,37.14,16,Pore-IV:10; Pore-III:5; Pore-I:1
+T062__Cav2.2__noD,T062,omega-theraphotoxin-Ba1a (P85497),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-III, Pore-IV)",Pore,0.7,14.98,36.37,19,Pore-IV:7; Pore-III:7; Pore-I:5
+T063__Cav2.2,T063,omega-theraphotoxin-Ba1b (P85504),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-III, Pore-IV)",Pore,0.83,14.6,36.49,16,Pore-IV:7; Pore-III:6; Pore-I:3
+T063__Cav2.2__noD,T063,omega-theraphotoxin-Ba1b (P85504),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-III, Pore-IV)",Pore,-7.15,15.91,37.28,15,Pore-IV:8; Pore-III:6; Pore-I:1
+T063__Cav2.2__tmCore__fullA2D,T063,omega-theraphotoxin-Ba1b (P85504),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-III,-20.11,24.09,13.03,20,Pore-IV:6; VSD-III:5; VSD-II:5; Pore-III:4
+T064__Cav2.2,T064,omega-theraphotoxin-Avsp1a,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-I,16.19,-20.37,34.07,12,Pore-I:6; Pore-II:5; VSD-IV:1
+T064__Cav3.1,T064,omega-theraphotoxin-Avsp1a,Cav3.1,SITE_CONVERGED_FLEXIBLE,VSD-IV,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,21.23,19.62,25.11,19,Pore-I:15; Pore-IV:2; VSD-IV:2
+T064__Cav3.1__rec12,T064,omega-theraphotoxin-Avsp1a,Cav3.1,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,26.06,19.95,25.5,13,Pore-I:8; VSD-IV:5
+T064__Cav3.2,T064,omega-theraphotoxin-Avsp1a,Cav3.2,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,27.21,20.29,23.24,10,Pore-I:7; VSD-IV:3
+T064__Cav3.3,T064,omega-theraphotoxin-Avsp1a,Cav3.3,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-III,17.31,24.43,22.46,18,Pore-I:7; Pore-IV:7; VSD-III:4
+T065__Cav2.2,T065,"omega-theraphotoxin-Hs2a (Hs2a, 'Huwentoxin-V' related)",Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II)",VSD-IV,27.31,-26.49,23.03,7,Pore-I:4; Pore-II:2; VSD-IV:1
+T066_T067__Cav1.2,T066,Ectatomin component P49343 (Et1a; chain assignment unresolved),Cav1.2,ALL_FILTERED_OUT,Other/Linker,Pore,Pore (filtered/no rep),Pore,4.15,-9.21,73.05,0,
+T066_T067__Cav1.2__tmCore__fullA2D_trim122,T066,Ectatomin component P49343 (Et1a; chain assignment unresolved),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,26.51,22.13,35.98,7,Pore-I:7
+T066__Cav1.2,T066,Ectatomin component P49343 (Et1a; chain assignment unresolved),Cav1.2,ALL_FILTERED_OUT,Other/Linker,Intracellular,Intracellular (filtered/no rep),Intracellular,15.72,-3.67,-63.7,0,
+T067__Cav1.2,T067,Ectatomin component P49344 (Et1a; chain assignment unresolved),Cav1.2,ALL_FILTERED_OUT,Other/Linker,Intracellular,Intracellular (filtered/no rep),Intracellular,40.88,-0.55,-62.23,0,
+T067__Cav1.2__extHemisphere,T067,Ectatomin component P49344 (Et1a; chain assignment unresolved),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-20.49,19.78,21.99,18,Pore-III:7; Pore-IV:7; VSD-II:4
+T068__Cav2.2,T068,omega-actinopoditoxin-Mb1a,Cav2.2,ALL_FILTERED_OUT,Pore,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II (filtered/no rep),Pore-shoulder/VSD-II,-36.78,-0.19,43.96,0,
+T068__Cav2.2__noD,T068,omega-actinopoditoxin-Mb1a,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-III, Pore-IV)",Pore,0.34,17.51,37.55,15,Pore-IV:7; Pore-I:6; Pore-III:2
+T068__Cav2.2__tmCore__fullA2D,T068,omega-actinopoditoxin-Mb1a,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,25.45,-6.73,49.31,6,Pore-I:6
+T069__Cav1.2,T069,omega-filistatoxin-Kh1a (DW13.3),Cav1.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,-3.14,-14.34,-35.44,0,
+T069__Cav1.2__tmCore,T069,omega-filistatoxin-Kh1a (DW13.3),Cav1.2,ALL_FILTERED_OUT,Pore,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II (filtered/no rep),Pore-shoulder/VSD-II,-34.75,-11.17,44.87,0,
+T069__Cav2.1__tmCore__fixedD,T069,omega-filistatoxin-Kh1a (DW13.3),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,35.78,0.55,27.34,38,Pore-I:19
+T069__Cav2.1__tmCore__fullA2D,T069,omega-filistatoxin-Kh1a (DW13.3),Cav2.1,SITE_CONVERGED_FLEXIBLE,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-36.24,-3.11,33.97,33,VSD-II:16; Pore-IV:15; Pore-II:2
+T069__Cav2.1__tmCore__fullA2D__rec12,T069,omega-filistatoxin-Kh1a (DW13.3),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-36.25,-4.59,35.62,23,Pore-IV:15; VSD-II:8
+T069__Cav2.2__tmCore,T069,omega-filistatoxin-Kh1a (DW13.3),Cav2.2,ALL_FILTERED_OUT,Pore,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II (filtered/no rep),Pore-shoulder/VSD-II,-33.92,-10.01,44.47,0,
+T069__Cav2.3__tmCore,T069,omega-filistatoxin-Kh1a (DW13.3),Cav2.3,ALL_FILTERED_OUT,Pore,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV (filtered/no rep),Pore-shoulder/VSD-IV,36.5,5.59,41.86,0,
+T070__Cav1.2,T070,omega-segestritoxin-Sf1a (SNX-325),Cav1.2,ALL_FILTERED_OUT,Pore,Pore,Pore (filtered/no rep),Pore,-18.06,-7.06,44.65,0,
+T070__Cav1.2__noD,T070,omega-segestritoxin-Sf1a (SNX-325),Cav1.2,ALL_FILTERED_OUT,Pore,Pore,Pore (filtered/no rep),Pore,-11.18,-14.07,-4.64,0,
+T070__Cav2.1__fixedD,T070,omega-segestritoxin-Sf1a (SNX-325),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-IV)",Pore,2.3,6.79,36.92,47,Pore-IV:10; Pore-I:10; Pore-II:8
+T070__Cav2.1__noD,T070,omega-segestritoxin-Sf1a (SNX-325),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-IV)",Pore,3.08,8.64,33.05,50,Pore-IV:12; Pore-I:11; Pore-II:5
+T070__Cav2.2__noBeta,T070,omega-segestritoxin-Sf1a (SNX-325),Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-4.93,7.84,32.58,40,Pore-III:13; Pore-IV:11; Pore-II:10; Pore-I:6
+T071__Cav1.2__tmCore,T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Cav1.2,ALL_FILTERED_OUT,Pore,Pore,Pore (filtered/no rep),Pore,-5.63,-9.88,30.75,0,
+T071__Cav1.2__tmCore__fullA2D,T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-I),Pore-shoulder/VSD-I,19.05,-20.71,31.24,18,Pore-I:11; VSD-I:2; VSD-IV:2; Pore-II:2; Pore-III:1
+T071__Cav2.2,T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Cav2.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,-32.03,-3.03,-55.58,0,
+T071__Cav2.2__tmCore,T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Cav2.2,DOMINANT_POSE,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-III,-14.74,20.41,31.45,25,Pore-III:15; Pore-IV:5; VSD-II:4; VSD-III:1
+T072__Cav2.1__tmCore__fullA2D,T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-IV)",Pore,3.16,6.93,32.53,27,Pore-I:7; Pore-IV:6
+T072__Cav2.2,T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-1.93,-0.41,26.76,41,Pore-III:12; Pore-II:12; Pore-IV:9; Pore-I:8
+T072__Cav2.3__tmCore__fullA2D,T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Cav2.3,SITE_CONVERGED_FLEXIBLE,Pore,Pore,Pore (Pore-IV),VSD-IV,39.09,3.11,39.22,4,Pore-IV:4
+T072__Cav2.3__tmCore__fullA2D__rec12,T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Cav2.3,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,Pore (Pore-IV),VSD-IV,36.94,3.33,41.08,4,Pore-IV:4
+T073__Cav2.2,T073,Ptu1 (Peirates turpis),Cav2.2,ALL_FILTERED_OUT,Other/Linker,Pore-shoulder/VSD-I,Pore-shoulder/VSD-I (filtered/no rep),Pore-shoulder/VSD-I,-12.6,-25.31,74.92,0,
+T073__Cav2.2__noD,T073,Ptu1 (Peirates turpis),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-III, Pore-IV)",Pore,-8.1,13.31,33.39,18,Pore-IV:9; Pore-III:9
+T073__Cav2.2__tmCore__fullA2D,T073,Ptu1 (Peirates turpis),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,Pore (Pore-III),VSD-II,-38.79,-7.37,38.68,2,Pore-III:2
+T074__Cav2.1__tmCore__fixedD,T074,Ado1 (P58608),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,30.12,2.51,27.78,27,Pore-I:14
+T074__Cav2.2__noBeta,T074,Ado1 (P58608),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,26.62,-12.83,33.18,10,VSD-IV:5; Pore-I:5
+T074__Cav2.2__noD,T074,Ado1 (P58608),Cav2.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,2.78,-21.14,-38.06,0,
+T075__Cav2.1__tmCore__fixedD,T075,Iob1 (P58609),Cav2.1,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,-29.89,-1.01,-25.18,0,
+T075__Cav2.2,T075,Iob1 (P58609),Cav2.2,ALL_FILTERED_OUT,Pore,Pore,Pore (filtered/no rep),Pore,-16.87,-5.46,56.01,0,
+T075__Cav2.2__noD,T075,Iob1 (P58609),Cav2.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,-30.56,-11.59,-47.09,0,
+T075__Cav2.2__tmCore__fullA2D,T075,Iob1 (P58609),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-II,VSD-II,VSD-II,VSD-II,-39.99,1.41,27.26,13,VSD-II:8; Pore-III:5
+T075__Cav2.2__wave4,T075,Iob1 (P58609),Cav2.2,ALL_FILTERED_OUT,Pore,VSD-II,VSD-II (filtered/no rep),VSD-II,-37.8,-3.15,50.2,0,
+T076__Cav2.1__tmCore__fullA2D,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.1,SITE_CONVERGED_FLEXIBLE,Pore,Pore-shoulder,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II,-34.49,-5.94,46.68,3,Pore-IV:3
+T076__Cav2.1__tmCore__fullA2D__rec12,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.1,DOMINANT_POSE_LOCAL,Pore,Pore,Pore (Pore-IV),VSD-II,-37.2,-6.23,44.41,3,Pore-IV:3
+T076__Cav2.2,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-IV,33.15,0.05,22.56,30,VSD-IV:20; Pore-I:10
+T076__Cav2.2__tmCore,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.2,DOMINANT_POSE,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-III,-18.99,19.21,22.46,14,Pore-III:6; Pore-IV:5; VSD-II:3
+T076__Cav2.3__tmCore__fullA2D,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.3,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-IV,34.98,11.83,20.17,13,Pore-IV:7; VSD-II:4; Pore-II:2
+T077__Cav2.2,T077,omega-sparatoxin-Hv1b (AU5B; P61790),Cav2.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,7.13,-22.73,-31.69,0,
+T077__Cav2.2__tmCore,T077,omega-sparatoxin-Hv1b (AU5B; P61790),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-III,-18.43,19.81,27.05,20,Pore-IV:11; Pore-III:7; VSD-II:1; VSD-III:1
+T077__Cav3.1,T077,omega-sparatoxin-Hv1b (AU5B; P61790),Cav3.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-III,14.84,23.83,23.26,23,Pore-I:10; Pore-IV:8; VSD-III:5
+T080__Cav1.2__tmCore,T080,omega-lycotoxin-Am1a (Lsp-IA),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-IV,28.12,18.23,21.26,31,VSD-IV:11; Pore-I:9; Pore-IV:6; VSD-III:5
+T080__Cav2.2__tmCore,T080,omega-lycotoxin-Am1a (Lsp-IA),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-III,-17.15,22.88,27.08,13,Pore-IV:7; VSD-II:3; Pore-III:2; VSD-III:1
+T080__Cav2.2__tmCore__rec12,T080,omega-lycotoxin-Am1a (Lsp-IA),Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-III, Pore-IV)",Pore,14.62,17.98,29.07,29,Pore-I:12; Pore-IV:10; Pore-III:6; VSD-III:1
+T080__Cav3.1,T080,omega-lycotoxin-Am1a (Lsp-IA),Cav3.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-I),Pore-shoulder/VSD-I,-10.78,-23.77,32.25,12,Pore-II:6; Pore-III:4; VSD-I:2
+T081__Cav2.2,T081,omega-theraphotoxin-Hh1a / Huwentoxin-X (HWTX-X),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-1.58,-0.87,25.96,38,Pore-III:12; Pore-IV:10; Pore-II:8; Pore-I:8
+T081__Cav2.2__noBeta,T081,omega-theraphotoxin-Hh1a / Huwentoxin-X (HWTX-X),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-3.76,0.12,25.01,34,Pore-III:13; Pore-II:11; Pore-I:6; Pore-IV:4
+T082__Cav1.2,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-IV,23.42,21.06,19.0,16,Pore-IV:6; Pore-I:5; VSD-III:5
+T082__Cav2.2,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,DOMINANT_POSE_LOCAL,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,25.18,-23.32,17.74,17,VSD-IV:8; Pore-II:5; Pore-I:4
+T082__Cav2.3__tmCore,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.3,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II,-20.61,18.03,25.67,15,Pore-I:6
+37_bp1a_beta_omega_trtx_bp1a_bumba_pulcherrimaklaasi_protx_i_sequence__cav3.1,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,DOMINANT_POSE,VSD-I,VSD-I,VSD-I,VSD-I,8.17,-50.63,16.38,12,VSD-I:12
+T082__Cav3.2,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,ALL_FILTERED_OUT,Other/Linker,Intracellular,Intracellular (filtered/no rep),Intracellular,8.97,-22.98,-30.61,0,
+T082__Cav3.2__tmCore,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,DOMINANT_POSE,Other/Linker,VSD-I,VSD-I,VSD-I,8.43,-48.37,18.61,8,VSD-I:8
+T082__Cav3.3,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,DOMINANT_POSE,Other/Linker,VSD-I,VSD-I,VSD-I,7.11,-51.32,15.63,9,VSD-I:9
+T083__Cav1.2__noBeta,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-IV)",Pore,7.03,18.84,39.0,13,Pore-IV:9; Pore-I:4
+T083__Cav1.2__tmCore,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav1.2,SITE_CONVERGED_FLEXIBLE,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-III,19.94,22.77,20.53,20,Pore-IV:9; VSD-III:7; Pore-I:4
+T083__Cav1.2__tmCore__rec12,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,24.99,-22.37,21.36,16,Pore-I:7; VSD-IV:5; Pore-II:4
+T083__Cav3.1,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,DOMINANT_POSE,VSD-III,VSD-III,VSD-III,VSD-III,-5.59,51.57,22.2,10,VSD-III:10
+T083__Cav3.2,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,DOMINANT_POSE,Other/Linker,VSD-I,VSD-I,VSD-I,2.03,-51.64,14.34,8,VSD-I:8
+T083__Cav3.3,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,DOMINANT_POSE,Other/Linker,VSD-I,VSD-I,VSD-I,4.23,-52.84,15.56,7,VSD-I:7
+T084__Cav1.2,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav1.2,ALL_FILTERED_OUT,Other/Linker,Intracellular,Intracellular (filtered/no rep),Intracellular,37.06,5.51,-58.8,0,
+T084__Cav1.2__tmCore,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-III,-19.68,19.98,22.44,25,Pore-III:12; Pore-IV:7; VSD-II:5; VSD-III:1
+T084__Cav1.2__tmCore__fullA2D,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav1.2,SITE_CONVERGED_FLEXIBLE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,11.97,-18.91,32.64,24,Pore-II:9; Pore-I:9; VSD-I:5; Pore-III:1
+T084__Cav1.2__tmCore__fullA2D__rec12,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav1.2,SITE_CONVERGED_FLEXIBLE,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-III,-17.81,18.87,23.51,23,Pore-III:12; Pore-IV:8; VSD-II:2; VSD-III:1
+T084__Cav2.1__tmCore__fixedD,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav2.1,SITE_CONVERGED_FLEXIBLE,VSD-II,VSD-II,VSD-II,VSD-II,-40.3,-1.45,27.59,15,VSD-II:9; Pore-IV:6
+T084__Cav2.1__tmCore__fixedD__rec12,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-20.78,19.56,23.95,23,Pore-IV:11; VSD-II:3
+T084__Cav3.1,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II)",Pore,8.02,-18.02,33.8,17,Pore-II:9; Pore-I:8
+T084__Cav3.2,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.2,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,35.54,2.54,32.53,12,Pore-I:6; VSD-IV:6
+T085__Cav3.1,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.1,SITE_CONVERGED_FLEXIBLE,VSD-IV,VSD-IV,VSD-IV,VSD-IV,31.36,22.23,22.2,9,VSD-IV:6; Pore-I:3
+T085__Cav3.1__rec12,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.1,DOMINANT_POSE,VSD-IV,Pore,Pore (Pore-I),VSD-IV,29.67,22.76,23.68,8,Pore-I:5; VSD-IV:3
+T085__Cav3.2,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,DOMINANT_POSE_LOCAL,Other/Linker,VSD-IV,VSD-IV,VSD-IV,33.39,20.12,24.4,8,VSD-IV:5; Pore-I:3
+T085__Cav3.3,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,DOMINANT_POSE,Other/Linker,VSD-I,VSD-I,VSD-I,5.88,-49.08,16.32,11,VSD-I:11
+T086__Cav3.1,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,DOMINANT_POSE,VSD-I,VSD-I,VSD-I,VSD-I,5.39,-50.52,15.9,11,VSD-I:11
+T086__Cav3.2,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,DOMINANT_POSE,Other/Linker,VSD-I,VSD-I,VSD-I,8.0,-52.35,13.53,7,VSD-I:7
+T086__Cav3.3,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,DOMINANT_POSE,Other/Linker,VSD-I,VSD-I,VSD-I,4.46,-50.24,17.05,9,VSD-I:9
+T087__Cav3.1,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,DOMINANT_POSE,VSD-I,VSD-I,VSD-I,VSD-I,3.12,-51.21,16.07,10,VSD-I:10
+T087__Cav3.2,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,DOMINANT_POSE_LOCAL,Other/Linker,VSD-I,VSD-I,VSD-I,3.34,-52.61,13.54,9,VSD-I:9
+T087__Cav3.3,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,DOMINANT_POSE_LOCAL,Other/Linker,VSD-I,VSD-I,VSD-I,4.1,-50.98,17.46,12,VSD-I:12
+T088__Cav3.1,T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Cav3.1,DOMINANT_POSE,VSD-I,VSD-I,VSD-I,VSD-I,6.3,-51.61,15.14,11,VSD-I:11
+T088__Cav3.2,T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Cav3.2,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,VSD-I,VSD-I,VSD-I,1.41,-53.74,8.65,6,VSD-I:6
+T088__Cav3.3,T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Cav3.3,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,VSD-I,VSD-I,VSD-I,1.72,-53.9,10.59,7,VSD-I:7
+T089__Cav3.1,T089,mu/omega-TRTX-Mb1a (P0DUC1),Cav3.1,DOMINANT_POSE,VSD-IV,VSD-IV,VSD-IV,VSD-IV,31.64,19.76,26.34,8,VSD-IV:5; Pore-I:3
+T089__Cav3.2,T089,mu/omega-TRTX-Mb1a (P0DUC1),Cav3.2,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-I),Pore-shoulder/VSD-II,-22.38,-19.3,26.99,9,Pore-III:7; VSD-I:1; Pore-II:1
+T089__Cav3.3,T089,mu/omega-TRTX-Mb1a (P0DUC1),Cav3.3,SITE_CONVERGED_FLEXIBLE,Other/Linker,VSD-I,VSD-I,VSD-I,4.34,-53.19,12.81,9,VSD-I:9
+T089__Cav3.3__rec12,T089,mu/omega-TRTX-Mb1a (P0DUC1),Cav3.3,DOMINANT_POSE_LOCAL,Other/Linker,VSD-I,VSD-I,VSD-I,3.03,-54.09,10.05,8,VSD-I:8
+T090__Cav3.1,T090,mu/omega-TRTX-Mb1b (P0DUC2),Cav3.1,DOMINANT_POSE,VSD-I,VSD-I,VSD-I,VSD-I,2.72,-51.68,15.25,12,VSD-I:12
+T090__Cav3.2,T090,mu/omega-TRTX-Mb1b (P0DUC2),Cav3.2,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,VSD-I,VSD-I (geometry),VSD-I,-22.74,-58.8,42.74,0,
+T090__Cav3.3,T090,mu/omega-TRTX-Mb1b (P0DUC2),Cav3.3,DOMINANT_POSE_LOCAL,Other/Linker,VSD-I,VSD-I,VSD-I,5.26,-52.7,14.06,12,VSD-I:12
+T091__Cav1.3,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav1.3,ALL_FILTERED_OUT,Other/Linker,Intracellular,Intracellular (filtered/no rep),Intracellular,-23.88,6.94,-58.17,0,
+T091__Cav2.2,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav2.2,DOMINANT_POSE,VSD-IV,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-IV,31.27,-16.91,29.22,12,VSD-IV:7; Pore-I:5
+T091__Cav3.1,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.1,DOMINANT_POSE,VSD-I,VSD-I,VSD-I,VSD-I,3.56,-49.69,16.84,11,VSD-I:11
+T091__Cav3.2,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.2,DOMINANT_POSE_LOCAL,Other/Linker,VSD-I,VSD-I,VSD-I,4.96,-49.23,16.93,11,VSD-I:11
+T091__Cav3.3,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.3,DOMINANT_POSE,Other/Linker,VSD-I,VSD-I,VSD-I,4.57,-50.69,16.84,10,VSD-I:10
+T092__Cav2.2,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-IV,32.9,-8.55,32.97,8,VSD-IV:5; Pore-I:3
+T092__Cav3.1,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.1,DOMINANT_POSE,Pore,Pore-shoulder,Pore-shoulder (VSD-I),Pore-shoulder/VSD-II,-23.2,-22.58,25.01,13,Pore-III:6; Pore-II:4; VSD-I:3
+T092__Cav3.2,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.2,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-4.94,-2.82,33.76,33,Pore-I:13; Pore-III:9; Pore-II:8; Pore-IV:3
+T092__Cav3.3,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.3,DOMINANT_POSE_LOCAL,Other/Linker,Pore,"Pore (Pore-I, Pore-II)",Pore,1.91,-6.1,50.73,20,Pore-I:19; Pore-II:1
+T093__Cav2.2,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav2.2,DOMINANT_POSE_LOCAL,VSD-IV,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-IV,32.14,-14.58,31.23,10,VSD-IV:9; Pore-I:1
+T093__Cav3.1,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.1,DOMINANT_POSE,VSD-I,VSD-I,VSD-I,VSD-I,3.9,-51.96,16.9,9,VSD-I:9
+T093__Cav3.2,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.2,DOMINANT_POSE,Other/Linker,VSD-I,VSD-I,VSD-I,4.78,-51.55,15.35,8,VSD-I:8
+T093__Cav3.3,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.3,DOMINANT_POSE,Other/Linker,VSD-I,VSD-I,VSD-I,4.4,-50.71,15.88,13,VSD-I:13
+T094__Cav2.2,T094,"Hs1a (huwentoxin-I, HWTX-I; mu/omega-TRTX-Hs1a)",Cav2.2,SITE_CONVERGED_FLEXIBLE,Pore,Pore,"Pore (Pore-III, Pore-IV)",Pore,-5.61,16.4,36.78,14,Pore-III:7; Pore-IV:7
+T094__Cav2.2__rec12,T094,"Hs1a (huwentoxin-I, HWTX-I; mu/omega-TRTX-Hs1a)",Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-I,VSD-I,VSD-I,VSD-I,-16.7,-51.96,33.78,1,VSD-I:1
+T094__Cav3.1,T094,"Hs1a (huwentoxin-I, HWTX-I; mu/omega-TRTX-Hs1a)",Cav3.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-III,15.77,22.42,26.04,13,Pore-I:8; Pore-IV:3; VSD-III:2
+T094__Cav3.1__rec12,T094,"Hs1a (huwentoxin-I, HWTX-I; mu/omega-TRTX-Hs1a)",Cav3.1,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-I,VSD-I,VSD-I,VSD-I,4.68,-51.55,14.9,11,VSD-I:11
+T095__Cav1.1__tmCore__fullA2D,T095,Kurtoxin (Parabuthus transvaalicus),Cav1.1,BIMODAL_2_CLUSTERS,Pore,Pore,"Pore (Pore-I, Pore-III)",Pore,6.62,8.84,54.12,11,Pore-I:8; Pore-III:3
+T095__Cav1.2,T095,Kurtoxin (Parabuthus transvaalicus),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-III,19.76,26.96,27.36,17,Pore-IV:7; Pore-I:4; VSD-III:4; VSD-IV:2
+T095__Cav1.3__tmCore__fullA2D,T095,Kurtoxin (Parabuthus transvaalicus),Cav1.3,ALL_FILTERED_OUT,Other/Linker,Pore-shoulder/VSD-I,Pore-shoulder/VSD-I (filtered/no rep),Pore-shoulder/VSD-I,19.52,-26.69,22.77,0,
+T095__Cav1.3__tmCore__fullA2D__fixedD,T095,Kurtoxin (Parabuthus transvaalicus),Cav1.3,DOMINANT_POSE,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-I,17.66,-24.22,26.0,25,Pore-III:14; VSD-II:6; Pore-IV:5
+T095__Cav1.4__tmCore__fullA2D,T095,Kurtoxin (Parabuthus transvaalicus),Cav1.4,DOMINANT_POSE,Other/Linker,Pore,"Pore (Pore-I, Pore-III, Pore-IV)",Pore,1.79,12.55,40.49,30,Pore-I:11; Pore-III:10; Pore-IV:9
+T095__Cav2.2,T095,Kurtoxin (Parabuthus transvaalicus),Cav2.2,DOMINANT_POSE,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-III,17.59,29.97,28.68,13,Pore-IV:7; VSD-III:3; Pore-I:3
+T095__Cav3.1,T095,Kurtoxin (Parabuthus transvaalicus),Cav3.1,DOMINANT_POSE,VSD-IV,VSD-IV,VSD-IV,VSD-IV,40.05,5.02,29.7,28,VSD-IV:18; Pore-I:10
+T095__Cav3.1__tmCore,T095,Kurtoxin (Parabuthus transvaalicus),Cav3.1,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV,VSD-IV,45.38,-5.81,26.35,25,VSD-IV:18; Pore-I:7
+T095__Cav3.2,T095,Kurtoxin (Parabuthus transvaalicus),Cav3.2,ALL_FILTERED_OUT,Other/Linker,Intracellular,Intracellular (filtered/no rep),Intracellular,-15.05,25.4,-33.0,0,
+T095__Cav3.2__tmCore,T095,Kurtoxin (Parabuthus transvaalicus),Cav3.2,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-4.65,4.43,40.52,43,Pore-I:21; Pore-IV:11; Pore-III:6; Pore-II:5
+T095__Cav3.3,T095,Kurtoxin (Parabuthus transvaalicus),Cav3.3,BIMODAL_2_CLUSTERS,Other/Linker,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-2.52,-4.7,46.89,38,Pore-I:25; Pore-III:7; Pore-II:3; Pore-IV:3
+T096__Cav3.1,T096,Kurtoxin-like peptide (P0C5F0; I/II assignment unresolved),Cav3.1,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-III,VSD-III,VSD-III/Pore-shoulder,Pore-shoulder/VSD-III,-9.95,33.41,27.76,28,VSD-III:16; Pore-IV:12
+T096__Cav3.3,T096,Kurtoxin-like peptide (P0C5F0; I/II assignment unresolved),Cav3.3,DOMINANT_POSE,Other/Linker,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-3.51,-5.61,47.18,44,Pore-I:29; Pore-III:8; Pore-IV:4; Pore-II:3
+T097__Cav1.2,T097,BmCa-1 (Mesobuthus martensii),Cav1.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,4.61,-11.69,-43.76,0,
+T097__Cav2.2,T097,BmCa-1 (Mesobuthus martensii),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-1.0,-0.3,25.64,39,Pore-IV:11; Pore-I:10; Pore-II:10; Pore-III:8
+T097__Cav2.2__tmCore__fullA2D,T097,BmCa-1 (Mesobuthus martensii),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-4.3,-0.21,27.27,37,Pore-III:17; Pore-II:10; Pore-IV:5; Pore-I:5
+T098__Cav1.2,T098,Maurocalcin (Scorpio palmatus),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II)",Pore,11.86,-17.76,32.18,17,Pore-II:9; Pore-I:4; VSD-I:4
+T098__Cav1.2__tmCore__fullA2D,T098,Maurocalcin (Scorpio palmatus),Cav1.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,12.46,-17.63,33.33,17,Pore-I:8; Pore-II:6; Pore-III:2; VSD-I:1
+T098__Cav1.3__tmCore__fullA2D,T098,Maurocalcin (Scorpio palmatus),Cav1.3,ALL_FILTERED_OUT,Other/Linker,Pore,Pore (filtered/no rep),Pore,-5.0,17.88,33.92,0,
+T098__Cav1.3__tmCore__fullA2D__fixedD,T098,Maurocalcin (Scorpio palmatus),Cav1.3,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-IV,35.21,-1.51,35.54,8,Pore-III:5; VSD-II:3
+T098__Cav2.2,T098,Maurocalcin (Scorpio palmatus),Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-III, Pore-IV)",Pore,3.61,12.02,37.28,14,Pore-IV:9; Pore-I:4; Pore-III:1
+T099__Cav1.2,T099,Imperacalcin (imperatoxin A; Pandinus imperator),Cav1.2,ALL_FILTERED_OUT,Pore,Pore,Pore (filtered/no rep),Pore,11.59,-15.94,35.22,0,
+T099__Cav1.2__tmCore__fullA2D,T099,Imperacalcin (imperatoxin A; Pandinus imperator),Cav1.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,9.67,-19.28,35.73,14,Pore-II:7; Pore-III:3; Pore-I:3; VSD-I:1
+T099__Cav1.3__tmCore__fullA2D,T099,Imperacalcin (imperatoxin A; Pandinus imperator),Cav1.3,ALL_FILTERED_OUT,Other/Linker,Pore,Pore (filtered/no rep),Pore,0.0,22.46,34.03,0,
+T099__Cav1.3__tmCore__fullA2D__fixedD,T099,Imperacalcin (imperatoxin A; Pandinus imperator),Cav1.3,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,VSD-II,VSD-II,VSD-IV,37.61,1.18,34.81,7,VSD-II:4; Pore-III:3
+T099__Cav2.2,T099,Imperacalcin (imperatoxin A; Pandinus imperator),Cav2.2,BIMODAL_2_CLUSTERS,Pore,Pore,"Pore (Pore-I, Pore-III, Pore-IV)",Pore,3.59,11.48,36.95,18,Pore-IV:7; Pore-III:6; Pore-I:5
+T100__Cav1.2,T100,Hadrucalcin (Hoffmannihadrurus gertschi),Cav1.2,ALL_FILTERED_OUT,Pore,Pore,Pore (filtered/no rep),Pore,9.86,-15.13,39.75,0,
+T100__Cav1.2__tmCore__fullA2D,T100,Hadrucalcin (Hoffmannihadrurus gertschi),Cav1.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,10.96,-18.64,36.05,12,Pore-II:7; Pore-I:2; Pore-III:2; VSD-I:1
+T100__Cav1.3__tmCore__fullA2D,T100,Hadrucalcin (Hoffmannihadrurus gertschi),Cav1.3,ALL_FILTERED_OUT,Other/Linker,Pore,Pore (filtered/no rep),Pore,3.8,16.51,33.28,0,
+T100__Cav1.3__tmCore__fullA2D__fixedD,T100,Hadrucalcin (Hoffmannihadrurus gertschi),Cav1.3,DOMINANT_POSE_LOCAL,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-IV,35.56,-0.93,36.02,8,VSD-II:4; Pore-III:4
+T100__Cav2.2,T100,Hadrucalcin (Hoffmannihadrurus gertschi),Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-III, Pore-IV)",Pore,2.2,10.95,38.04,20,Pore-IV:8; Pore-I:7; Pore-III:5
+T101__Cav2.2,T101,Omega-scoloptoxin(13)-Ssm2a (Scolopendra mutilans),Cav2.2,ALL_FILTERED_OUT,Pore,VSD-II,VSD-II (filtered/no rep),VSD-II,-37.74,0.26,39.6,0,
+T101__Cav2.2__noD,T101,Omega-scoloptoxin(13)-Ssm2a (Scolopendra mutilans),Cav2.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,-18.37,-11.44,-40.52,0,
+T101__Cav3.1,T101,Omega-scoloptoxin(13)-Ssm2a (Scolopendra mutilans),Cav3.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II)",Pore,9.83,-18.08,36.37,19,Pore-I:9; Pore-II:8; VSD-I:2
+T102__Cav1.2,T102,Omega-scoloptoxin(05)-Ssm1a (Scolopendra mutilans) - ACTIVATOR,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV,VSD-IV,37.2,10.73,26.93,21,VSD-IV:18; Pore-I:2; Pore-IV:1
+T102__Cav2.2,T102,Omega-scoloptoxin(05)-Ssm1a (Scolopendra mutilans) - ACTIVATOR,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-III,-7.86,29.96,32.28,7,VSD-III:3; Pore-IV:3; Pore-III:1
+T103__Cav2.2,T103,Omega-scoloptoxin(15)-Ssd3c (P0DPT6),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV,VSD-IV,41.42,2.24,31.97,11,VSD-IV:8; Pore-I:3
+T103__Cav3.1,T103,Omega-scoloptoxin(15)-Ssd3c (P0DPT6),Cav3.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-I),Pore-shoulder/VSD-I,0.8,-26.12,40.72,11,Pore-II:8; VSD-I:3
+T104__Cav2.2,T104,Omega-scoloptoxin(10)-Ssd1b (P0DPV0),Cav2.2,ALL_FILTERED_OUT,VSD-I,Intracellular,Intracellular (filtered/no rep),Intracellular,-8.67,-28.59,-43.78,0,
+T104__Cav2.2__tmCore,T104,Omega-scoloptoxin(10)-Ssd1b (P0DPV0),Cav2.2,ALL_FILTERED_OUT,Pore,VSD-II,VSD-II (filtered/no rep),VSD-II,-37.62,-6.84,48.8,0,
+T104__Cav2.2__tmCore__fullA2D,T104,Omega-scoloptoxin(10)-Ssd1b (P0DPV0),Cav2.2,ALL_FILTERED_OUT,Other/Linker,Pore-shoulder/VSD-III,Pore-shoulder/VSD-III (filtered/no rep),Pore-shoulder/VSD-III,0.34,25.12,104.45,0,
+T104__Cav2.2__tmCore__noD,T104,Omega-scoloptoxin(10)-Ssd1b (P0DPV0),Cav2.2,ALL_FILTERED_OUT,Pore,Pore,Pore (filtered/no rep),Pore,-18.11,2.88,53.62,0,
+T104__Cav3.1,T104,Omega-scoloptoxin(10)-Ssd1b (P0DPV0),Cav3.1,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,4.57,-19.94,-48.61,0,
+T104__Cav3.1__extHemisphere,T104,Omega-scoloptoxin(10)-Ssd1b (P0DPV0),Cav3.1,DOMINANT_POSE_LOCAL,Pore,Pore,"Pore (Pore-I, Pore-II)",Pore,8.0,-15.14,44.84,18,Pore-I:13; Pore-II:5
+T105__Cav2.2__noD,T105,Scoloptoxin SSD976 (P0DPU1; CRISP/CAP venom protein),Cav2.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,-6.1,-11.46,-59.31,0,
+T106__Cav1.1__tmCore__fullA2D,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.1,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-II,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-29.33,19.57,20.66,14,VSD-II:5; Pore-III:4; Pore-IV:4; VSD-III:1
+T106__Cav1.2,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-IV,25.06,-21.59,23.33,14,VSD-IV:6; Pore-I:4; VSD-I:2; Pore-II:2
+T106__Cav1.3,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,DOMINANT_POSE,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-II,-24.35,-20.21,22.0,17,Pore-IV:9; VSD-III:6; Pore-I:2
+T106__Cav1.4__tmCore__fullA2D,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.4,DOMINANT_POSE,Other/Linker,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-IV,25.76,-21.95,24.08,10,VSD-IV:6; Pore-I:2; Pore-II:2
+T106__Cav3.1,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,DOMINANT_POSE,VSD-I,VSD-I,VSD-I,VSD-I,7.29,-50.08,15.99,13,VSD-I:13
+T106__Cav3.2,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.2,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,VSD-I,VSD-I,VSD-I,4.33,-51.84,14.91,8,VSD-I:8
+T106__Cav3.3,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,DOMINANT_POSE,Other/Linker,VSD-I,VSD-I,VSD-I,6.84,-51.39,16.25,12,VSD-I:12
+T107__Cav3.1,T107,omega-buthitoxin-Hf1a (Hf1a; Hottentotta franzwerneri),Cav3.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-6.3,-2.71,27.83,17,Pore-III:7; Pore-II:6; Pore-I:2; Pore-IV:2
+T107__Cav3.2,T107,omega-buthitoxin-Hf1a (Hf1a; Hottentotta franzwerneri),Cav3.2,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-7.14,-4.4,27.85,16,Pore-II:7; Pore-III:4; Pore-IV:4; Pore-I:1
+T107__Cav3.3,T107,omega-buthitoxin-Hf1a (Hf1a; Hottentotta franzwerneri),Cav3.3,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-6.05,-3.65,26.37,17,Pore-II:7; Pore-III:7; Pore-IV:2; Pore-I:1
+T108__Cav3.1,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,DOMINANT_POSE,VSD-I,VSD-I,VSD-I,VSD-I,1.31,-52.36,16.07,9,VSD-I:9
+T108__Cav3.2,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,DOMINANT_POSE_LOCAL,Other/Linker,VSD-I,VSD-I,VSD-I,1.15,-52.39,16.13,8,VSD-I:8
+T108__Cav3.3,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,DOMINANT_POSE,Other/Linker,VSD-I,VSD-I,VSD-I,3.49,-52.48,14.7,10,VSD-I:10
+T110__Cav1.1,T110,omega-theraphotoxin-Cc1a (omega-TRTX-Cc1a; Cc1a),Cav1.1,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,VSD-I,VSD-I (geometry),VSD-I,13.75,-57.75,49.64,0,
+T110__Cav1.2,T110,omega-theraphotoxin-Cc1a (omega-TRTX-Cc1a; Cc1a),Cav1.2,BIMODAL_2_CLUSTERS,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-III,22.15,25.25,21.29,14,Pore-I:7; VSD-III:4; Pore-IV:3
+T110__Cav1.3,T110,omega-theraphotoxin-Cc1a (omega-TRTX-Cc1a; Cc1a),Cav1.3,ALL_FILTERED_OUT,Other/Linker,Intracellular,Intracellular (filtered/no rep),Intracellular,-22.75,6.17,-55.45,0,
+T110__Cav1.3__tmCore,T110,omega-theraphotoxin-Cc1a (omega-TRTX-Cc1a; Cc1a),Cav1.3,DOMINANT_POSE,Other/Linker,VSD-II,VSD-II/Pore-shoulder,Pore-shoulder/VSD-I,21.59,-25.43,23.43,9,VSD-II:4; Pore-IV:2; Pore-III:2; VSD-III:1
+T110__Cav1.4,T110,omega-theraphotoxin-Cc1a (omega-TRTX-Cc1a; Cc1a),Cav1.4,DOMINANT_POSE_LOCAL,Other/Linker,VSD-IV,VSD-IV,VSD-IV,39.44,13.02,19.15,13,VSD-IV:11; Pore-I:2
+T111__Cav1.2,T111,Glacontryphan-M (contryphan-M),Cav1.2,ALL_FILTERED_OUT,Other/Linker,Intracellular,Intracellular (filtered/no rep),Intracellular,17.94,-17.62,-57.91,0,
+T111__Cav1.2__tmCore,T111,Glacontryphan-M (contryphan-M),Cav1.2,ALL_FILTERED_OUT,Other/Linker,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II (filtered/no rep),Pore-shoulder/VSD-II,-32.8,-15.58,42.33,0,
+T111__Cav1.2__tmCore__fullA2D,T111,Glacontryphan-M (contryphan-M),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,6.9,-17.41,31.46,14,Pore-II:8; Pore-III:2; Pore-I:2; VSD-I:2
+T112__Cav3.1,T112,pi-AnmTX Hcr 1b-2 (Hcr 1b-2),Cav3.1,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-2.77,-2.19,37.14,33,Pore-I:15; Pore-III:11; Pore-II:4; Pore-IV:3
+T112__Cav3.2,T112,pi-AnmTX Hcr 1b-2 (Hcr 1b-2),Cav3.2,BIMODAL_2_CLUSTERS,Other/Linker,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-4.78,-3.74,30.73,34,Pore-III:11; Pore-II:11; Pore-I:9; Pore-IV:3
+T112__Cav3.3,T112,pi-AnmTX Hcr 1b-2 (Hcr 1b-2),Cav3.3,BIMODAL_2_CLUSTERS,Other/Linker,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-5.64,-2.23,33.46,39,Pore-III:16; Pore-I:13; Pore-II:7; Pore-IV:3
+T113__Cav2.1__tmCore__fullA2D,T113,omega-conotoxin CVIE (CVIE),Cav2.1,DOMINANT_POSE_LOCAL,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-IV)",Pore,-1.66,-0.49,26.01,33,Pore-I:8; Pore-IV:8; Pore-II:5
+T113__Cav2.2,T113,omega-conotoxin CVIE (CVIE),Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-2.75,0.0,24.87,33,Pore-II:12; Pore-I:8; Pore-III:7; Pore-IV:6
+T113__Cav2.3__tmCore__fullA2D,T113,omega-conotoxin CVIE (CVIE),Cav2.3,SITE_CONVERGED_FLEXIBLE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-IV)",Pore,5.06,0.58,24.15,27,Pore-II:9; Pore-IV:9; Pore-I:4
+T113__Cav2.3__tmCore__fullA2D__rec12,T113,omega-conotoxin CVIE (CVIE),Cav2.3,SITE_CONVERGED_FLEXIBLE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-IV)",Pore,5.83,-0.17,24.71,29,Pore-IV:11; Pore-II:7; Pore-I:4
+T114__Cav1.2,T114,conotoxin Vr3a (Vr3a),Cav1.2,ALL_FILTERED_OUT,Other/Linker,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II (filtered/no rep),Pore-shoulder/VSD-II,-32.2,-6.34,40.17,0,
+T114__Cav2.2,T114,conotoxin Vr3a (Vr3a),Cav2.2,ALL_FILTERED_OUT,Pore,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II (filtered/no rep),Pore-shoulder/VSD-II,-32.41,-17.2,41.91,0,
+T114__Cav2.2__noD,T114,conotoxin Vr3a (Vr3a),Cav2.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,-21.16,-0.51,-37.89,0,
+T114__Cav2.2__tmCore__fullA2D,T114,conotoxin Vr3a (Vr3a),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,25.88,-9.53,35.77,8,Pore-I:7; VSD-IV:1
+T115__Cav1.2,T115,omega-ctenitoxin-Pr1a (PRTx3-7; Tx3-7; PRTx17C3),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-III,17.77,24.66,23.76,20,VSD-III:9; Pore-IV:5; Pore-I:5; VSD-IV:1
+T115__Cav2.1__fixedD,T115,omega-ctenitoxin-Pr1a (PRTx3-7; Tx3-7; PRTx17C3),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,30.0,-7.35,30.92,14,Pore-I:8; Pore-II:2
+T115__Cav2.2,T115,omega-ctenitoxin-Pr1a (PRTx3-7; Tx3-7; PRTx17C3),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,23.04,-12.76,31.94,12,Pore-I:6; VSD-IV:3; Pore-II:3
+T115__Cav2.3,T115,omega-ctenitoxin-Pr1a (PRTx3-7; Tx3-7; PRTx17C3),Cav2.3,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II,-24.0,13.26,29.4,9,Pore-I:4; Pore-II:2
+T115__Cav2.3__tmCore,T115,omega-ctenitoxin-Pr1a (PRTx3-7; Tx3-7; PRTx17C3),Cav2.3,ALL_FILTERED_OUT,Pore,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV (filtered/no rep),Pore-shoulder/VSD-IV,18.91,16.7,30.37,0,
+T116__Cav1.2,T116,omega-ctenitoxin-Pn1a (legacy synonym: Tx3-2; PnTx3-2),Cav1.2,SITE_CONVERGED_FLEXIBLE,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-IV,21.82,19.95,24.01,16,Pore-I:8; Pore-IV:5; VSD-III:3
+T116__Cav1.2__rec12,T116,omega-ctenitoxin-Pn1a (legacy synonym: Tx3-2; PnTx3-2),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-IV,22.44,20.08,22.8,17,Pore-I:8; Pore-IV:4; VSD-III:4; VSD-IV:1
+T116__Cav1.3,T116,omega-ctenitoxin-Pn1a (legacy synonym: Tx3-2; PnTx3-2),Cav1.3,ALL_FILTERED_OUT,Other/Linker,Intracellular,Intracellular (filtered/no rep),Intracellular,3.42,-8.08,-54.23,0,
+T117__Cav2.1__tmCore__fullA2D,T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),Cav2.1,DOMINANT_POSE_LOCAL,VSD-II,VSD-II,VSD-II,VSD-II,-38.51,-2.38,28.22,15,VSD-II:8; Pore-IV:7
+T117__Cav2.2,T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),Cav2.2,DOMINANT_POSE,VSD-II,VSD-II,VSD-II,VSD-II,-39.22,-4.15,25.88,13,VSD-II:8; Pore-III:5
+T117__Cav2.3__tmCore__fullA2D,T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),Cav2.3,DOMINANT_POSE,VSD-II,VSD-II,VSD-II,VSD-IV,41.49,-1.64,26.68,13,VSD-II:8; Pore-IV:5
+T118__Cav2.2,T118,omega-conotoxin RsXXVIA (original literature name: RsXXIVA),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,1.05,-0.98,27.59,36,Pore-I:12; Pore-II:9; Pore-IV:9; Pore-III:6
+T118__Cav2.2__tmCore__fullA2D,T118,omega-conotoxin RsXXVIA (original literature name: RsXXIVA),Cav2.2,DOMINANT_POSE,Pore,Pore-shoulder,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II,-35.79,-5.44,40.48,4,Pore-III:4
+T119__Cav1.2,T119,CSTX-1 (omega-ctenitoxin-Cs1a),Cav1.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,-10.49,-21.26,-44.66,0,
+T119__Cav1.2__tmCore,T119,CSTX-1 (omega-ctenitoxin-Cs1a),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV,VSD-IV,38.93,-12.74,34.98,13,VSD-IV:8; Pore-I:5
+T119__Cav1.2__tmCore__fullA2D,T119,CSTX-1 (omega-ctenitoxin-Cs1a),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-I,VSD-I,VSD-I/Pore-shoulder,Pore-shoulder/VSD-I,19.88,-28.73,35.72,11,VSD-I:9; Pore-I:2
+T119__Cav1.3,T119,CSTX-1 (omega-ctenitoxin-Cs1a),Cav1.3,ALL_FILTERED_OUT,Other/Linker,VSD-IV,VSD-IV (filtered/no rep),VSD-IV,39.92,0.58,38.59,0,
+T120__Cav1.2,T120,kappa-LhTx-1 (k-LhTx-1),Cav1.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,38.11,-1.54,-58.24,0,
+T120__Cav1.2__tmCore,T120,kappa-LhTx-1 (k-LhTx-1),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-III,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-IV,22.02,21.7,18.92,16,Pore-I:6; VSD-III:4; Pore-IV:3; VSD-IV:3
+T120__Cav1.3,T120,kappa-LhTx-1 (k-LhTx-1),Cav1.3,ALL_FILTERED_OUT,Other/Linker,Intracellular,Intracellular (filtered/no rep),Intracellular,-1.9,-10.3,-44.44,0,
+T120__Cav1.3__tmCore__fullA2D,T120,kappa-LhTx-1 (k-LhTx-1),Cav1.3,ALL_FILTERED_OUT,Other/Linker,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II (filtered/no rep),Pore-shoulder/VSD-II,-22.91,-17.13,19.83,0,
+T121__Cav1.2,T121,helothermine (HLTx; CRVP),Cav1.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,-13.79,14.72,-51.34,0,
+T123__Cav2.3__noBeta,T123,macroconotoxin Mu8.1 (Conus mucronatus),Cav2.3,ALL_FILTERED_OUT,VSD-II,Intracellular,Intracellular (filtered/no rep),Intracellular,42.81,10.87,-38.33,0,
+T123__Cav2.3__tmCore,T123,macroconotoxin Mu8.1 (Conus mucronatus),Cav2.3,ALL_FILTERED_OUT,Pore,Pore,Pore (filtered/no rep),Pore,8.21,14.0,41.81,0,
+T123__Cav2.3__tmCore__fullA2D,T123,macroconotoxin Mu8.1 (Conus mucronatus),Cav2.3,ALL_FILTERED_OUT,Pore,Pore,Pore (filtered/no rep),Pore,1.95,-2.75,48.79,0,
+T123__Cav2.3__tmCore__noD,T123,macroconotoxin Mu8.1 (Conus mucronatus),Cav2.3,ALL_FILTERED_OUT,Pore,Pore,Pore (filtered/no rep),Pore,10.49,9.14,45.78,0,
+T124__Cav2.2,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-III, Pore-IV)",Pore,-6.96,16.98,36.68,14,Pore-IV:8; Pore-III:6
+T124__Cav2.2__noD,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-III, Pore-IV)",Pore,-4.23,15.56,38.71,17,Pore-III:9; Pore-IV:8
+T124__Cav3.1,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav3.1,DOMINANT_POSE,VSD-I,VSD-I,VSD-I,VSD-I,3.69,-52.03,14.16,12,VSD-I:12
+T124__Cav3.2,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav3.2,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,VSD-I,VSD-I,VSD-I,3.46,-53.75,13.8,5,VSD-I:5
+T124__Cav3.3,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav3.3,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-6.09,3.93,42.55,20,Pore-I:7; Pore-III:7; Pore-IV:3; Pore-II:3
+T125__Cav2.2__tmCore,T125,HN-O38 (Haplopelma hainanum screen peptide; sequence pending),Cav2.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,13.82,0.39,-31.44,0,
+T125__Cav2.2__tmCore__extHemisphere,T125,HN-O38 (Haplopelma hainanum screen peptide; sequence pending),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-9.02,6.6,21.67,49,Pore-IV:16; Pore-II:13; Pore-III:11; Pore-I:8; VSD-II:1
+T125__Cav3.1,T125,HN-O38 (Haplopelma hainanum screen peptide; sequence pending),Cav3.1,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,-3.75,-7.39,-46.12,0,
+T125__Cav3.1__extHemisphere,T125,HN-O38 (Haplopelma hainanum screen peptide; sequence pending),Cav3.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-0.76,-9.89,30.67,31,Pore-III:13; Pore-II:13; Pore-I:4; Pore-IV:1
+T127__Cav2.2__tmCore__fullA2D,T127,nan,Cav2.2,SITE_CONVERGED_FLEXIBLE,Pore,Pore,Pore (Pore-III),VSD-II,-37.13,-4.76,40.8,3,Pore-III:3
+T127__Cav2.2__tmCore__fullA2D__rec12,T127,nan,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,Pore (Pore-III),VSD-II,-37.5,-5.49,38.9,4,Pore-III:4
+T129__Cav1.2__tmCore,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-III,VSD-III,VSD-III,VSD-III,2.17,49.59,18.42,11,VSD-III:11
+T129__Cav3.1,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,DOMINANT_POSE,VSD-III,VSD-III,VSD-III,VSD-III,-5.61,50.53,22.62,10,VSD-III:10
+T130__Cav3.1,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,DOMINANT_POSE,VSD-I,VSD-I,VSD-I,VSD-I,0.08,-51.34,14.2,10,VSD-I:10
+T130__Cav3.2,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,DOMINANT_POSE_LOCAL,Other/Linker,VSD-II,VSD-II,VSD-II,-53.14,-4.03,18.47,8,VSD-II:8
+T130__Cav3.3,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,DOMINANT_POSE,Other/Linker,VSD-I,VSD-I,VSD-I,3.1,-51.17,17.01,9,VSD-I:9
+T131__Cav2.1__fixedD,T131,Hanatoxin-1 (kappa-TRTX-Gr1a; HaTx1; Grammostola rosea),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,VSD-IV,VSD-IV (geometry),VSD-IV,53.56,-2.98,13.22,4,
+T132__Cav2.2,T132,Diapause-specific peptide (DSP; diapausin; Gastrophysa atrocyanea) - non-venom,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-IV,32.65,-11.8,32.87,7,VSD-IV:4; Pore-I:3
+T132__Cav2.2__noD,T132,Diapause-specific peptide (DSP; diapausin; Gastrophysa atrocyanea) - non-venom,Cav2.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,4.92,-22.62,-40.78,0,
+T134__Cav2.1__fixedD,T134,omega-TRTX-Ap2 (Acanthoscurria paulensis),Cav2.1,SITE_CONVERGED_FLEXIBLE,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,27.64,-16.68,33.15,10,Pore-I:4
+T134__Cav2.1__fixedD__rec12,T134,omega-TRTX-Ap2 (Acanthoscurria paulensis),Cav2.1,DOMINANT_POSE_LOCAL,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,26.72,-16.07,33.0,11,Pore-I:4; Pore-II:1
+T135__Cav2.1__fixedD,T135,omega-TRTX-Ap3 (Acanthoscurria paulensis),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-IV,Pore-shoulder/VSD-IV,24.14,-16.29,27.81,20,Pore-I:8; Pore-II:4
+T135__Cav2.1__tmCore__fixedD__tmpl,T135,omega-TRTX-Ap3 (Acanthoscurria paulensis),Cav2.1,ALL_FILTERED_OUT,VSD-II,VSD-II,VSD-II (filtered/no rep),VSD-II,-39.04,1.22,48.61,0,
+T135__Cav2.1__tmCore__fullA2D,T135,omega-TRTX-Ap3 (Acanthoscurria paulensis),Cav2.1,DOMINANT_POSE,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-36.32,-4.98,27.8,27,Pore-IV:13; VSD-II:11; Pore-II:3
+T136__Cav2.1__tmCore__fixedD,T136,omega-TRTX-Ap5 (Acanthoscurria paulensis),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-III,-19.09,19.64,25.08,30,Pore-IV:13; VSD-II:4; VSD-IV:2
+T136__Cav2.1__tmCore__fixedD__tmpl,T136,omega-TRTX-Ap5 (Acanthoscurria paulensis),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,Pore (Pore-IV),Pore,-16.59,17.2,28.56,33,Pore-IV:13; VSD-II:2
+T136__Cav2.1__tmCore__fullA2D,T136,omega-TRTX-Ap5 (Acanthoscurria paulensis),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-35.06,-4.31,29.42,27,Pore-IV:13; VSD-II:12; Pore-II:2
+T147__Cav1.2__tmCore__fullA2D,T147,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-II,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-33.48,-9.39,31.3,6,VSD-II:3; Pore-III:3
+T147__Cav1.2__tmCore__fullA2D__rec12,T147,nan,Cav1.2,DOMINANT_POSE,VSD-II,VSD-II,VSD-II/Pore-shoulder,Pore-shoulder/VSD-II,-33.6,-9.33,31.87,9,VSD-II:5; Pore-III:4
+T154__Cav3.2,T154,BPP2 (Blarina paralytic peptide 2; Blarina brevicauda),Cav3.2,ALL_FILTERED_OUT,Other/Linker,Intracellular,Intracellular (filtered/no rep),Intracellular,-9.11,-16.38,-33.59,0,
+T154__Cav3.2__tmCore,T154,BPP2 (Blarina paralytic peptide 2; Blarina brevicauda),Cav3.2,SITE_CONVERGED_FLEXIBLE,Other/Linker,Pore,Pore (Pore-I),Pore,-13.56,9.93,54.71,8,Pore-I:8
+T154__Cav3.2__tmCore__rec12,T154,BPP2 (Blarina paralytic peptide 2; Blarina brevicauda),Cav3.2,SITE_CONVERGED_FLEXIBLE,Other/Linker,Pore,Pore (Pore-I),Pore,-13.1,11.2,54.67,9,Pore-I:9
+T155__Cav2.1__tmCore__fixedD,T155,Omega-agatoxin-Aa5a (P0DL48),Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-III,-17.78,27.26,24.8,21,Pore-IV:12; VSD-IV:2
+T155__Cav2.2,T155,Omega-agatoxin-Aa5a (P0DL48),Cav2.2,SITE_CONVERGED_FLEXIBLE,VSD-IV,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-IV,35.49,-5.84,32.37,14,VSD-IV:12; Pore-I:2
+T155__Cav2.2__rec12,T155,Omega-agatoxin-Aa5a (P0DL48),Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV,VSD-IV,40.57,-4.98,31.04,14,VSD-IV:9; Pore-I:5
+T156__Cav2.2,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-2.72,0.62,24.95,28,Pore-III:9; Pore-II:9; Pore-I:6; Pore-IV:4
+T158__Cav1.2,T158,O1-conotoxin Tx6.7 (Conus textile),Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV,VSD-IV,51.2,-7.15,7.21,10,VSD-IV:10
+T158__Cav1.2__tmCore__fullA2D,T158,O1-conotoxin Tx6.7 (Conus textile),Cav1.2,ALL_FILTERED_OUT,Pore,Pore-shoulder/VSD-III,Pore-shoulder/VSD-III (filtered/no rep),Pore-shoulder/VSD-III,17.38,22.4,-14.16,0,
+T158__Cav2.2,T158,O1-conotoxin Tx6.7 (Conus textile),Cav2.2,ALL_FILTERED_OUT,VSD-I,Intracellular,Intracellular (filtered/no rep),Intracellular,12.12,-26.75,-15.3,0,
+T158__Cav2.2__tmCore__fullA2D,T158,O1-conotoxin Tx6.7 (Conus textile),Cav2.2,ALL_FILTERED_OUT,Pore,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II (filtered/no rep),Pore-shoulder/VSD-II,-22.55,20.37,9.57,0,
+T159__Cav1.2__tmCore__fullA2D,T159,nan,Cav1.2,SITE_CONVERGED_FLEXIBLE,Pore,Pore-shoulder,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II,-36.02,-3.78,42.3,3,Pore-III:3
+T159__Cav1.2__tmCore__fullA2D__rec12,T159,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-33.5,-1.06,35.42,5,Pore-III:3; VSD-II:2
+T160__Cav1.2__tmCore__fullA2D,T160,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-1.32,2.0,26.62,22,Pore-III:7; Pore-I:5; Pore-II:5; Pore-IV:5
+T161__Cav1.2__tmCore__fullA2D,T161,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore-shoulder,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II,-31.44,-3.96,42.36,3,Pore-III:3
+T162__Cav1.2__tmCore__fullA2D,T162,nan,Cav1.2,ALL_FILTERED_OUT,Pore,Pore,Pore (filtered/no rep),Pore,-3.59,1.81,-0.86,0,
+T162__Cav1.2__tmCore__fullA2D__domePocket,T162,nan,Cav1.2,SITE_CONVERGED_FLEXIBLE,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-III,-10.09,25.89,21.6,13,Pore-IV:12; VSD-III:1
+T162__Cav1.2__tmCore__fullA2D__extHemisphere,T162,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-0.38,0.71,20.75,21,Pore-II:7; Pore-IV:6; Pore-I:6; Pore-III:2
+T163__Cav1.2__tmCore__fullA2D,T163,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-4.94,3.14,24.07,19,Pore-III:9; Pore-I:4; Pore-IV:4; Pore-II:2
+T163__Cav1.2__tmCore__fullA2D__rec12,T163,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-2.33,3.64,27.7,14,Pore-III:7; Pore-I:3; Pore-IV:3; Pore-II:1
+T171__Cav2.1__tmCore__fullA2D,T171,nan,Cav2.1,DOMINANT_POSE,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-III,14.3,21.59,27.49,27,Pore-I:12; VSD-IV:4
+T171__Cav2.2__tmCore__fullA2D,T171,nan,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-I),Pore-shoulder/VSD-II,-27.78,-19.51,25.52,13,Pore-III:8; VSD-I:3; VSD-II:1; Pore-II:1
+T171__Cav2.3__tmCore__fullA2D,T171,nan,Cav2.3,DOMINANT_POSE_LOCAL,VSD-II,VSD-II,VSD-II/Pore-shoulder,Pore-shoulder/VSD-IV,31.35,15.88,21.81,22,VSD-II:10; Pore-IV:5; VSD-I:5; Pore-II:2
+T172__Cav2.1__tmCore__fullA2D,T172,nan,Cav2.1,DOMINANT_POSE_LOCAL,VSD-II,VSD-II,VSD-II,VSD-II,-37.93,2.77,26.82,19,VSD-II:13; Pore-IV:6
+T172__Cav2.2__tmCore__fullA2D,T172,nan,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,Pore (Pore-III),VSD-II,-39.6,-1.99,36.77,9,Pore-III:9
+T172__Cav2.3__tmCore__fullA2D,T172,nan,Cav2.3,SITE_CONVERGED_FLEXIBLE,Pore,Pore,Pore (Pore-IV),VSD-IV,40.07,1.96,42.9,4,Pore-IV:4
+T173__Cav2.1__tmCore__fullA2D,T173,nan,Cav2.1,SITE_CONVERGED_FLEXIBLE,VSD-II,VSD-II,VSD-II,VSD-II,-45.16,-2.9,25.76,12,VSD-II:9; Pore-IV:3
+T173__Cav2.1__tmCore__fullA2D__rec12,T173,nan,Cav2.1,SITE_CONVERGED_FLEXIBLE,VSD-II,VSD-II,VSD-II,VSD-II,-44.36,0.24,27.02,13,VSD-II:8; Pore-IV:5
+T174__Cav2.1__tmCore__fullA2D,T174,nan,Cav2.1,SITE_CONVERGED_FLEXIBLE,VSD-II,Pore,"Pore (Pore-II, Pore-IV)",VSD-II,-37.62,2.64,27.37,18,Pore-IV:9; VSD-II:8; Pore-II:1
+T174__Cav2.1__tmCore__fullA2D__rec12,T174,nan,Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-IV)",Pore,13.92,18.73,31.06,28,Pore-I:13; Pore-IV:2; VSD-IV:1
+T175__Cav2.1__tmCore__fullA2D,T175,nan,Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-II,VSD-II,VSD-II,VSD-II,-43.02,-3.33,26.27,12,VSD-II:8; Pore-IV:4
+T175__Cav2.1__tmCore__fullA2D__rec12,T175,nan,Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-III,16.73,21.67,27.24,18,Pore-I:11; VSD-IV:2
+T176__Cav2.1__tmCore__fullA2D,T176,nan,Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-II,VSD-II,VSD-II,VSD-II,-38.18,1.37,25.75,18,VSD-II:14; Pore-IV:3; Pore-II:1
+T179__Cav1.2__tmCore__fullA2D,T179,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-III)",Pore,10.33,4.82,51.03,7,Pore-III:5; Pore-I:2
+T179__Cav1.2__tmCore__fullA2D__rec12,T179,nan,Cav1.2,DOMINANT_POSE_LOCAL,Pore,Pore,"Pore (Pore-I, Pore-III)",Pore,8.47,3.93,55.42,4,Pore-III:3; Pore-I:1
+T180__Cav1.2__tmCore__fullA2D,T180,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-III,17.2,25.37,29.64,19,Pore-IV:10; Pore-I:5; VSD-III:4
+T181__Cav1.2__tmCore__fullA2D,T181,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-I,Pore-shoulder/VSD-I,18.69,-19.34,48.66,6,Pore-I:4; Pore-III:2
+T181__Cav1.2__tmCore__noD,T181,nan,Cav1.2,ALL_FILTERED_OUT,Pore,Pore,Pore (filtered/no rep),Pore,-4.88,-5.24,54.4,0,
+T182__Cav2.2__tmCore__fullA2D,T182,nan,Cav2.2,ALL_FILTERED_OUT,Pore,Intracellular,Intracellular (filtered/no rep),Intracellular,10.46,0.51,-29.67,0,
+T182__Cav2.2__tmCore__fullA2D__extHemisphere,T182,nan,Cav2.2,SITE_CONVERGED_FLEXIBLE,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-0.98,-0.86,26.09,32,Pore-II:12; Pore-III:10; Pore-I:6; Pore-IV:4
+T183__Cav2.2__tmCore__fullA2D,T183,nan,Cav2.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,30.32,4.15,23.75,24,VSD-IV:12; Pore-I:12
+T185__Cav1.2__tmCore__fullA2D,T185,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV,VSD-IV,39.66,9.89,22.02,22,VSD-IV:16; Pore-I:6
+T186_Am__Cav1.2__tmCore__fullA2D__extHemisphere,T186,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-III, Pore-IV)",Pore,1.15,2.38,20.12,16,Pore-IV:7; Pore-I:7; Pore-III:2
+T186_Am__Cav1.2__tmCore__fullA2D__vestibule,T186,nan,Cav1.2,DOMINANT_POSE,Pore,Pore,"Pore (Pore-III, Pore-IV)",Pore,-5.62,4.94,21.75,16,Pore-III:9; Pore-IV:7
+T186_Am__Cav1.2__tmCore__fullA2D__vsdPaddle,T186,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,21.37,16.43,14.16,9,Pore-IV:4; Pore-I:4; VSD-IV:1
+T186__Cav1.2__tmCore__fullA2D,T186,nan,Cav1.2,ALL_FILTERED_OUT,Pore,Pore,Pore (filtered/no rep),Pore,-2.49,-0.24,-1.02,0,
+T190__Cav2.1__tmCore__fullA2D,T190,nan,Cav2.1,SITE_CONVERGED_FLEXIBLE,VSD-II,VSD-II,VSD-II,VSD-II,-37.51,-2.39,31.37,19,VSD-II:11; Pore-IV:8
+T190__Cav2.1__tmCore__fullA2D__rec12,T190,nan,Cav2.1,SITE_CONVERGED_FLEXIBLE,Pore,VSD-II,VSD-II,VSD-II,-38.83,-3.49,30.64,17,VSD-II:10; Pore-IV:7
+T197__Cav2.1__tmCore__fullA2D,T197,nan,Cav2.1,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-IV,VSD-IV,VSD-IV/Pore-shoulder,Pore-shoulder/VSD-III,12.87,26.16,27.24,12,VSD-IV:5; Pore-I:3
+T199__Cav2.1__tmCore__fullA2D,T199,nan,Cav2.1,ALL_FILTERED_OUT,Pore,Pore,Pore (filtered/no rep),Pore,-2.17,-0.11,-0.16,0,
+T199__Cav2.3__tmCore__fullA2D,T199,nan,Cav2.3,ALL_FILTERED_OUT,Pore,Pore,Pore (filtered/no rep),Pore,4.39,-1.95,-1.53,0,
+T201__Cav3.1,T201,nan,Cav3.1,DOMINANT_POSE,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-III,18.71,21.11,21.7,16,Pore-I:9; Pore-IV:5; VSD-IV:2
+T201__Cav3.2,T201,nan,Cav3.2,ALL_FILTERED_OUT,Other/Linker,Intracellular,Intracellular (filtered/no rep),Intracellular,10.78,15.38,-21.12,0,
+T201__Cav3.3,T201,nan,Cav3.3,ALL_FILTERED_OUT,Other/Linker,Intracellular,Intracellular (filtered/no rep),Intracellular,12.62,16.47,-20.16,0,
+T208__Cav1.2__tmCore__fullA2D,T208,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-III,17.7,19.97,23.42,35,Pore-I:14; Pore-IV:13; VSD-IV:5; VSD-III:3
+T209__Cav1.1__tmCore__fullA2D,T209,nan,Cav1.1,BIMODAL_2_CLUSTERS,Pore,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-23.9,17.5,24.19,18,Pore-III:10; Pore-IV:6; VSD-II:2
+T209__Cav1.2__tmCore__fullA2D,T209,nan,Cav1.2,DOMINANT_POSE_LOCAL,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-III,20.44,23.15,23.69,16,Pore-I:7; Pore-IV:3; VSD-IV:3; VSD-III:3
+T209__Cav1.3__tmCore__fullA2D,T209,nan,Cav1.3,ALL_FILTERED_OUT,Other/Linker,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II (filtered/no rep),Pore-shoulder/VSD-II,-21.75,-19.91,25.25,0,
+T209__Cav1.3__tmCore__fullA2D__fixedD,T209,nan,Cav1.3,SITE_CONVERGED_FLEXIBLE,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-III),Pore-shoulder/VSD-I,14.51,-22.46,29.58,13,Pore-III:5; Pore-IV:5; VSD-III:2; VSD-II:1
+T209__Cav1.4__tmCore__fullA2D,T209,nan,Cav1.4,SITE_CONVERGED_FLEXIBLE,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-17.97,17.96,26.96,20,Pore-III:12; Pore-IV:7; VSD-II:1
+T209__Cav1.4__tmCore__fullA2D__rec12,T209,nan,Cav1.4,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore-shoulder,Pore-shoulder (VSD-II),Pore-shoulder/VSD-II,-20.46,18.36,25.03,15,Pore-III:7; Pore-IV:5; VSD-II:3
+T210__Cav1.2__tmCore__fullA2D,T210,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,VSD-I,VSD-I,VSD-I/Pore-shoulder,Pore-shoulder/VSD-II,-24.78,-23.19,17.23,12,VSD-I:6; Pore-II:3; Pore-III:2; VSD-II:1
+T211__Cav1.2__tmCore__fullA2D,T211,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-III, Pore-IV)",Pore,4.3,14.62,39.17,16,Pore-IV:9; Pore-III:5; Pore-I:2
+T212__Cav1.2__tmCore__fullA2D,T212,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-III,20.26,20.79,25.64,19,Pore-I:8; Pore-IV:8; VSD-IV:2; VSD-III:1
+T213__Cav1.1__tmCore__fullA2D,T213,nan,Cav1.1,DOMINANT_POSE,Pore,Pore,"Pore (Pore-I, Pore-III)",Pore,10.06,2.77,49.48,13,Pore-I:11; Pore-III:2
+T213__Cav1.2__tmCore__fullA2D,T213,nan,Cav1.2,DOMINANT_POSE,Pore,Pore,Pore (Pore-III),Pore,9.05,5.74,56.54,4,Pore-III:4
+T213__Cav1.3__tmCore__fullA2D,T213,nan,Cav1.3,ALL_FILTERED_OUT,Other/Linker,Pore,Pore (filtered/no rep),Pore,7.78,3.58,54.37,0,
+T213__Cav1.3__tmCore__fullA2D__fixedD,T213,nan,Cav1.3,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore,"Pore (Pore-I, Pore-III)",Pore,-9.16,-2.77,50.68,13,Pore-I:7; Pore-III:6
+T213__Cav1.4__tmCore__fullA2D,T213,nan,Cav1.4,UNCONVERGED_NEEDS_MORE_SEEDS,Other/Linker,Pore,"Pore (Pore-I, Pore-III, Pore-IV)",Pore,-1.5,14.34,40.22,19,Pore-III:9; Pore-IV:5; Pore-I:5
+T218__Cav1.2__tmCore__fullA2D,T218,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder/VSD-II,Pore-shoulder/VSD-II,-34.71,-3.73,36.74,7,Pore-III:7
+T279_Lo__Cav1.2__tmCore__fullA2D__extHemisphere,T279,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-I, Pore-II, Pore-III)",Pore,-5.39,2.79,25.06,7,Pore-III:4; Pore-II:1; Pore-I:1; Pore-IV:1
+T279_Lo__Cav1.2__tmCore__fullA2D__vestibule,T279,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore,"Pore (Pore-III, Pore-IV)",Pore,-5.26,3.78,25.8,6,Pore-III:5; Pore-IV:1
+T279_Lo__Cav1.2__tmCore__fullA2D__vsdPaddle,T279,nan,Cav1.2,UNCONVERGED_NEEDS_MORE_SEEDS,Pore,Pore-shoulder,Pore-shoulder (VSD-IV),Pore-shoulder/VSD-IV,27.9,16.91,14.05,7,Pore-I:5; VSD-IV:2

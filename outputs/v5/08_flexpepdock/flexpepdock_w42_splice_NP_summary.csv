@@ -1,0 +1,7 @@
+uid,toxin_id,toxin_name,channel,isoform,isoform_label,n_poses,best_I_sc,med10_I_sc,iqr10_I_sc,best_total,best_rmsCA,med10_rmsCA,med10_rmsBB_if,med10_I_bsa,med10_I_hb,asbs_frac_lt2A,raw_min_I_sc,raw_min_rmsCA,trap_filtered
+T040__Cav2.1_minusNP__tmCore__fullA2D__seed7,T040,ω-Aga-IVA,Cav2.1,minusNP,-NP (exon 31a−),1000,-71.02,-68.14,1.65,-4122.2,1.16,1.05,1.03,3270.0,10.0,0.9,-76.28,1.38,True
+T040__Cav2.1_plusNP__tmCore__fullA2D__seed4,T040,ω-Aga-IVA,Cav2.1,plusNP,+NP (exon 31a+),1000,-53.63,-50.92,3.44,-4251.1,1.84,1.83,1.53,2543.0,4.5,0.6,-61.67,3.41,True
+T016__Cav2.1_minusNP__tmCore__fullA2D__seed1,T016,ω-MVIIC,Cav2.1,minusNP,-NP (exon 31a−),1000,-73.5,-66.58,2.58,-4075.9,1.09,0.85,0.84,3010.0,12.0,1.0,-73.5,1.09,False
+T016__Cav2.1_plusNP__tmCore__fullA2D__seed6,T016,ω-MVIIC,Cav2.1,plusNP,+NP (exon 31a+),1000,-65.69,-61.19,2.63,-4102.0,1.4,1.46,1.5,3004.0,14.0,0.9,-76.05,2.0,True
+T041__Cav2.1_minusNP__tmCore__fullA2D__seed7,T041,ω-Aga-IVB,Cav2.1,minusNP,-NP (exon 31a−),1000,-66.99,-64.86,3.27,-4053.0,1.73,1.45,1.49,3218.0,7.5,0.8,-70.66,1.21,True
+T041__Cav2.1_plusNP__tmCore__fullA2D__seed7,T041,ω-Aga-IVB,Cav2.1,plusNP,+NP (exon 31a+),1000,-67.01,-64.65,1.73,-3956.0,1.64,1.43,1.23,2647.0,8.5,0.9,-74.72,1.86,True

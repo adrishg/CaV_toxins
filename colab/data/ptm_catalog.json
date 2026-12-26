@@ -1,0 +1,141 @@
+{
+  "version": "v5_colab_2026-12-26",
+  "description": "Curated Boltz-2 CCD post-translational modifications (PTMs) for venom peptide toxins and ion channel constructs.",
+  "ptms": [
+    {
+      "key": "HYP",
+      "ccd": "HYP",
+      "name": "4-Hydroxyproline (Hyp)",
+      "canonical_aa": "P",
+      "category": "Hydroxylation",
+      "notes": "Very common in omega-conotoxins (e.g. MVIIA/MVIIC/GVIA/CVID)."
+    },
+    {
+      "key": "CGU",
+      "ccd": "CGU",
+      "name": "Gamma-carboxyglutamate (Gla)",
+      "canonical_aa": "E",
+      "category": "Carboxylation",
+      "notes": "Common in conotoxins; replaces Glu (E)."
+    },
+    {
+      "key": "MHO",
+      "ccd": "MHO",
+      "name": "Methionine sulfoxide (MetO)",
+      "canonical_aa": "M",
+      "category": "Oxidation",
+      "notes": "Oxidized Met observed in select conotoxins."
+    },
+    {
+      "key": "TYS",
+      "ccd": "TYS",
+      "name": "O-Sulfotyrosine (sTyr)",
+      "canonical_aa": "Y",
+      "category": "Sulfation",
+      "notes": "Sulfated Tyr found in venom peptides."
+    },
+    {
+      "key": "PTR",
+      "ccd": "PTR",
+      "name": "O-Phosphotyrosine (pTyr)",
+      "canonical_aa": "Y",
+      "category": "Phosphorylation",
+      "notes": "Phosphorylated Tyr."
+    },
+    {
+      "key": "SEP",
+      "ccd": "SEP",
+      "name": "O-Phosphoserine (pSer)",
+      "canonical_aa": "S",
+      "category": "Phosphorylation",
+      "notes": "Phosphorylated Ser."
+    },
+    {
+      "key": "TPO",
+      "ccd": "TPO",
+      "name": "O-Phosphothreonine (pThr)",
+      "canonical_aa": "T",
+      "category": "Phosphorylation",
+      "notes": "Phosphorylated Thr."
+    },
+    {
+      "key": "PCA",
+      "ccd": "PCA",
+      "name": "Pyroglutamic acid (pGlu, N-term)",
+      "canonical_aa": "Q",
+      "category": "N-terminal cyclization",
+      "notes": "N-terminal pyroglutamate cyclization from Q or E (position 1)."
+    },
+    {
+      "key": "BTR",
+      "ccd": "BTR",
+      "name": "6-Bromotryptophan (BrTrp)",
+      "canonical_aa": "W",
+      "category": "Halogenation",
+      "notes": "Brominated Trp found in marine cone snail peptides."
+    },
+    {
+      "key": "DTR",
+      "ccd": "DTR",
+      "name": "D-Tryptophan (D-Trp)",
+      "canonical_aa": "W",
+      "category": "D-amino acid",
+      "notes": "D-isomer of Trp (e.g. contryphans / omega-agatoxins)."
+    },
+    {
+      "key": "DSN",
+      "ccd": "DSN",
+      "name": "D-Serine (D-Ser)",
+      "canonical_aa": "S",
+      "category": "D-amino acid",
+      "notes": "D-isomer of Ser (e.g. omega-agatoxin IVB / IVC)."
+    },
+    {
+      "key": "DPH",
+      "ccd": "DPH",
+      "name": "D-Phenylalanine (D-Phe)",
+      "canonical_aa": "F",
+      "category": "D-amino acid",
+      "notes": "D-isomer of Phe."
+    },
+    {
+      "key": "DLE",
+      "ccd": "DLE",
+      "name": "D-Leucine (D-Leu)",
+      "canonical_aa": "L",
+      "category": "D-amino acid",
+      "notes": "D-isomer of Leu."
+    },
+    {
+      "key": "DVA",
+      "ccd": "DVA",
+      "name": "D-Valine (D-Val)",
+      "canonical_aa": "V",
+      "category": "D-amino acid",
+      "notes": "D-isomer of Val."
+    },
+    {
+      "key": "ALY",
+      "ccd": "ALY",
+      "name": "N6-Acetyllysine (AcLys)",
+      "canonical_aa": "K",
+      "category": "Acetylation",
+      "notes": "Acetylated Lys."
+    },
+    {
+      "key": "MSE",
+      "ccd": "MSE",
+      "name": "Selenomethionine (SeMet)",
+      "canonical_aa": "M",
+      "category": "Substitution",
+      "notes": "Selenomethionine."
+    }
+  ],
+  "c_terminal_amidation": {
+    "ligand_id": "AM",
+    "ccd": "NH2",
+    "bond_atom_protein": "C",
+    "bond_atom_ligand": "N",
+    "notes": "C-terminal amide cap modeled as CCD ligand NH2 covalently bonded from C-terminal residue carbonyl C to AM:1:N."
+  }
+}

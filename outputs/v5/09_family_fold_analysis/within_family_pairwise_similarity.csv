@@ -1,0 +1,968 @@
+toxin_subfamily,fold_superfamily,toxin_1,name_1,channel_1,site_1,toxin_2,name_2,channel_2,site_2,same_channel,same_binding_site,seq_identity_pct,domain_contact_jaccard,residue_contact_jaccard_same_ch
+ICK: Scorpion Calcin / Calcin-like,ICK / Knottin,T098,Maurocalcin (Scorpio palmatus),Cav1.2,Pore,T099,Imperacalcin (imperatoxin A; Pandinus imperator),Cav1.2,Pore,True,True,84.8,1.0,0.529
+ICK: Scorpion Calcin / Calcin-like,ICK / Knottin,T098,Maurocalcin (Scorpio palmatus),Cav1.2,Pore,T099,Imperacalcin (imperatoxin A; Pandinus imperator),Cav2.2,Pore,False,True,84.8,0.5,
+ICK: Scorpion Calcin / Calcin-like,ICK / Knottin,T098,Maurocalcin (Scorpio palmatus),Cav1.2,Pore,T100,Hadrucalcin (Hoffmannihadrurus gertschi),Cav1.2,Pore,True,True,73.5,1.0,0.618
+ICK: Scorpion Calcin / Calcin-like,ICK / Knottin,T098,Maurocalcin (Scorpio palmatus),Cav1.2,Pore,T100,Hadrucalcin (Hoffmannihadrurus gertschi),Cav2.2,Pore,False,True,73.5,0.5,
+ICK: Scorpion Calcin / Calcin-like,ICK / Knottin,T098,Maurocalcin (Scorpio palmatus),Cav2.2,Pore,T099,Imperacalcin (imperatoxin A; Pandinus imperator),Cav1.2,Pore,False,True,84.8,0.5,
+ICK: Scorpion Calcin / Calcin-like,ICK / Knottin,T098,Maurocalcin (Scorpio palmatus),Cav2.2,Pore,T099,Imperacalcin (imperatoxin A; Pandinus imperator),Cav2.2,Pore,True,True,84.8,1.0,0.536
+ICK: Scorpion Calcin / Calcin-like,ICK / Knottin,T098,Maurocalcin (Scorpio palmatus),Cav2.2,Pore,T100,Hadrucalcin (Hoffmannihadrurus gertschi),Cav1.2,Pore,False,True,73.5,0.5,
+ICK: Scorpion Calcin / Calcin-like,ICK / Knottin,T098,Maurocalcin (Scorpio palmatus),Cav2.2,Pore,T100,Hadrucalcin (Hoffmannihadrurus gertschi),Cav2.2,Pore,True,True,73.5,1.0,0.444
+ICK: Scorpion Calcin / Calcin-like,ICK / Knottin,T099,Imperacalcin (imperatoxin A; Pandinus imperator),Cav1.2,Pore,T100,Hadrucalcin (Hoffmannihadrurus gertschi),Cav1.2,Pore,True,True,67.6,1.0,0.656
+ICK: Scorpion Calcin / Calcin-like,ICK / Knottin,T099,Imperacalcin (imperatoxin A; Pandinus imperator),Cav1.2,Pore,T100,Hadrucalcin (Hoffmannihadrurus gertschi),Cav2.2,Pore,False,True,67.6,0.5,
+ICK: Scorpion Calcin / Calcin-like,ICK / Knottin,T099,Imperacalcin (imperatoxin A; Pandinus imperator),Cav2.2,Pore,T100,Hadrucalcin (Hoffmannihadrurus gertschi),Cav1.2,Pore,False,True,67.6,0.5,
+ICK: Scorpion Calcin / Calcin-like,ICK / Knottin,T099,Imperacalcin (imperatoxin A; Pandinus imperator),Cav2.2,Pore,T100,Hadrucalcin (Hoffmannihadrurus gertschi),Cav2.2,Pore,True,True,67.6,1.0,0.559
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,True,True,29.2,0.667,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,False,True,21.7,0.25,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,False,False,21.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,False,False,21.7,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,False,False,21.7,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,False,False,10.3,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,False,False,10.3,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,False,False,10.3,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,False,True,29.3,0.667,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,False,False,31.0,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,False,False,31.0,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,False,False,16.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,False,False,16.9,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,False,False,16.9,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,False,False,22.2,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,False,False,22.2,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,False,False,22.2,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,False,21.7,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,False,False,21.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,False,False,21.7,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,False,False,10.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,False,False,10.4,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,False,False,10.4,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,False,False,12.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,False,False,20.8,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,False,20.8,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.1,Pore,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,False,20.8,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,False,False,29.2,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,True,False,21.7,1.0,0.351
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,False,False,21.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,False,False,21.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,False,False,21.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,False,False,10.3,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,False,False,10.3,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,False,False,10.3,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,False,False,29.3,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,False,False,31.0,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,False,False,31.0,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,False,False,16.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,False,False,16.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,False,False,16.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,False,False,22.2,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,False,False,22.2,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,False,False,22.2,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,False,21.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,False,False,21.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,False,False,21.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,False,False,10.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,False,False,10.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,False,False,10.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,False,False,12.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,False,False,20.8,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,False,20.8,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",Cav2.2,VSD-IV,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,False,20.8,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,False,True,44.7,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,False,False,44.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,False,False,44.7,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,False,False,44.7,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,False,False,19.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,False,False,19.7,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,False,False,19.7,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,False,True,24.0,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,False,False,44.2,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,False,False,44.2,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,False,False,21.1,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,False,False,21.1,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,False,False,21.1,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,False,False,29.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,False,False,29.7,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,False,False,29.7,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,False,57.9,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,False,False,57.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,False,False,57.9,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,False,False,17.1,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,False,False,17.1,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,False,False,17.1,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,False,False,16.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,False,False,14.3,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,False,14.3,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T049,SNX-482 (omega-theraphotoxin-Hg1a),Cav2.1,Pore,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,False,14.3,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,False,False,24.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,False,False,24.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,False,False,24.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,False,True,34.8,0.5,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,False,False,62.0,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,False,False,62.0,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,False,False,37.1,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,False,False,37.1,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,False,False,37.1,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,False,False,29.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,False,False,29.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,False,False,29.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,False,48.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,False,False,48.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,False,False,48.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,False,False,21.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,False,False,21.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,False,False,21.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,False,False,36.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,False,False,40.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,False,40.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav2.2,Pore,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,False,40.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,True,False,24.6,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,False,False,24.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,False,False,24.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,True,False,34.8,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,False,False,62.0,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,False,False,62.0,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,True,True,37.1,1.0,0.933
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,False,False,37.1,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,False,False,37.1,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,True,True,29.4,1.0,0.556
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,False,False,29.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,False,False,29.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,False,48.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,True,True,48.6,1.0,0.688
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,False,False,48.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,True,True,21.9,1.0,0.6
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,False,False,21.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,False,False,21.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,True,False,36.4,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,True,True,40.6,1.0,0.643
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,False,40.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.1,VSD-I,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,False,40.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,False,False,24.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,True,True,24.6,1.0,0.375
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,False,True,24.6,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,False,False,34.8,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,True,True,62.0,1.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,False,True,62.0,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,False,False,37.1,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,True,True,37.1,1.0,0.5
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,False,True,37.1,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,False,False,29.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,True,True,29.4,1.0,0.444
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,False,True,29.4,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,True,48.6,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,False,False,48.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,False,True,48.6,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,False,False,21.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,True,True,21.9,1.0,0.467
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,False,True,21.9,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,False,False,36.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,False,False,40.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,True,True,40.6,1.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.2,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,True,40.6,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,False,False,24.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,False,True,24.6,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,True,True,24.6,1.0,0.538
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,False,False,34.8,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,False,True,62.0,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,True,True,62.0,1.0,0.5
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,False,False,37.1,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,False,True,37.1,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,True,True,37.1,1.0,0.833
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,False,False,29.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,False,True,29.4,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,True,True,29.4,1.0,0.643
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,True,48.6,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,False,False,48.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,True,True,48.6,1.0,0.6
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,False,False,21.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,False,True,21.9,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,True,True,21.9,1.0,0.538
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,False,False,36.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,False,False,40.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,True,40.6,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,True,True,40.6,1.0,0.462
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,True,False,37.5,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,False,False,18.2,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,False,False,18.2,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,True,False,40.0,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,False,False,40.0,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,False,False,40.0,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,True,False,44.4,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,False,False,44.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,False,False,44.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,False,12.3,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,True,False,12.3,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,False,False,12.3,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,True,False,88.1,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,False,False,88.1,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,False,False,88.1,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,True,True,88.5,1.0,0.769
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,True,False,84.7,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,False,84.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.1,VSD-III,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,False,84.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,False,False,37.5,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,True,True,18.2,1.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,False,True,18.2,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,False,False,40.0,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,True,True,40.0,1.0,0.667
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,False,True,40.0,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,False,False,44.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,True,True,44.4,1.0,0.571
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,False,True,44.4,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,True,12.3,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,False,False,12.3,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,False,True,12.3,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,False,False,88.1,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,True,True,88.1,1.0,0.8
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,False,True,88.1,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,False,False,88.5,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,False,False,84.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,True,True,84.7,1.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.2,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,True,84.7,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,False,False,37.5,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,False,True,18.2,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,True,True,18.2,1.0,0.5
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,False,False,40.0,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,False,True,40.0,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,True,True,40.0,1.0,0.692
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,False,False,44.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,False,True,44.4,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,True,True,44.4,1.0,0.769
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,True,12.3,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,False,False,12.3,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,True,True,12.3,1.0,0.714
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,False,False,88.1,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,False,True,88.1,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,True,True,88.1,1.0,1.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,False,False,88.5,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,False,False,84.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,True,84.7,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T083,ProTx-II (beta/omega-TRTX-Tp2a),Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,True,True,84.7,1.0,0.9
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,False,False,25.7,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,False,False,25.7,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,True,False,63.8,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,False,False,63.8,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,False,False,63.8,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,True,False,65.7,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,False,False,65.7,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,False,False,65.7,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,False,26.1,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,True,False,26.1,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,False,False,26.1,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,True,False,34.9,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,False,False,34.9,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,False,False,34.9,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,True,False,36.9,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,True,False,38.1,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,False,38.1,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),Cav3.1,Pore,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,False,38.1,0.333,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,False,False,36.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,True,True,36.6,1.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,False,True,36.6,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,False,False,31.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,True,True,31.9,1.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,False,True,31.9,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,True,62.0,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,False,False,62.0,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,False,True,62.0,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,False,False,27.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,True,True,27.7,1.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,False,True,27.7,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,False,False,23.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,False,False,24.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,True,True,24.6,1.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.2,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,True,24.6,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,False,False,36.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,False,True,36.6,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,True,True,36.6,1.0,0.529
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,False,False,31.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,False,True,31.9,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,True,True,31.9,1.0,0.588
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,True,62.0,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,False,False,62.0,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,True,True,62.0,1.0,0.556
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,False,False,27.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,False,True,27.7,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,True,True,27.7,1.0,0.5
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,False,False,23.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,False,False,24.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,True,24.6,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,True,True,24.6,1.0,0.438
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,True,True,52.9,1.0,0.611
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,False,False,52.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,False,False,52.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,False,31.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,True,True,31.4,1.0,0.75
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,False,False,31.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,True,True,37.5,1.0,0.667
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,False,False,37.5,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,False,False,37.5,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,True,False,36.4,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,True,True,34.4,1.0,0.6
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,False,34.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.1,VSD-I,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,False,34.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,False,False,52.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,True,True,52.9,1.0,0.846
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,False,True,52.9,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,True,31.4,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,False,False,31.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,False,True,31.4,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,False,False,37.5,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,True,True,37.5,1.0,0.667
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,False,True,37.5,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,False,False,36.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,False,False,34.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,True,True,34.4,1.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.2,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,True,34.4,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,False,False,52.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,False,True,52.9,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,True,True,52.9,1.0,0.786
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,True,31.4,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,False,False,31.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,True,True,31.4,1.0,0.733
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,False,False,37.5,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,False,True,37.5,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,True,True,37.5,1.0,0.692
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,False,False,36.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,False,False,34.4,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,True,34.4,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,True,True,34.4,1.0,0.615
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,False,26.5,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,True,True,26.5,1.0,0.8
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,False,False,26.5,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,True,True,45.2,1.0,0.6
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,False,False,45.2,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,False,False,45.2,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,True,False,40.6,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,True,True,41.9,1.0,0.643
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,False,41.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.1,VSD-I,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,False,41.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,True,26.5,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,False,False,26.5,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,False,True,26.5,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,False,False,45.2,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,True,True,45.2,1.0,0.571
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,False,True,45.2,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,False,False,40.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,False,False,41.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,True,True,41.9,1.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.2,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,True,41.9,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,False,True,26.5,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,False,False,26.5,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,True,True,26.5,1.0,0.929
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,False,False,45.2,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,False,True,45.2,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,True,True,45.2,1.0,0.769
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,False,False,40.6,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,False,False,41.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,True,41.9,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T087,Tap2a (mu/omega-TRTX-Tap2a),Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,True,True,41.9,1.0,0.692
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,False,False,21.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,False,True,21.9,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,False,True,21.9,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,False,False,24.2,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,False,False,18.8,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,True,18.8,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav1.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,True,18.8,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,True,True,21.9,1.0,0.643
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,False,False,21.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,False,False,21.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,True,False,24.2,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,True,True,18.8,1.0,0.692
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,False,18.8,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.1,VSD-I,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,False,18.8,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,False,False,21.9,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,False,True,21.9,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,True,True,21.9,1.0,0.714
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,False,False,24.2,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,False,False,18.8,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,True,18.8,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,True,True,18.8,1.0,0.643
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,True,False,76.7,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,True,True,79.3,1.0,0.727
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,False,79.3,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.1,VSD-I,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,False,79.3,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,False,False,76.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,False,False,79.3,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,True,True,79.3,1.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.2,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,True,79.3,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,False,False,76.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,False,False,79.3,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,True,79.3,1.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),Cav3.3,Other / Linker,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,True,True,79.3,1.0,0.9
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.1,VSD-I,True,False,86.7,0.0,0.0
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.2,Other / Linker,False,False,86.7,0.0,
+ICK: Spider Gating-Modifier (VSD-like),ICK / Knottin,T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),Cav3.1,VSD-III,T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),Cav3.3,Other / Linker,False,False,86.7,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.1,VSD-IV,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.2,Pore,False,False,21.5,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.1,VSD-IV,T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Cav3.1,VSD-I,False,False,55.1,0.25,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.1,VSD-IV,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav2.2,VSD-IV,False,True,23.5,0.5,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.1,VSD-IV,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.1,VSD-I,False,False,23.5,0.25,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.1,VSD-IV,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.2,Other / Linker,False,False,23.5,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.1,VSD-IV,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.3,Other / Linker,False,False,23.5,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.1,VSD-IV,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.1,Pore,False,False,23.5,0.4,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.1,VSD-IV,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.3,Other / Linker,False,False,23.5,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.1,VSD-IV,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav2.2,VSD-IV,False,True,35.3,0.5,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.1,VSD-IV,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.1,VSD-I,False,False,35.3,0.25,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.1,VSD-IV,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.2,Other / Linker,False,False,35.3,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.1,VSD-IV,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.3,Other / Linker,False,False,35.3,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.2,Pore,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.2,Pore,False,True,21.5,0.6,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.2,Pore,T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Cav3.1,VSD-I,False,False,55.1,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.2,Pore,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav2.2,VSD-IV,False,False,23.5,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.2,Pore,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.1,VSD-I,False,False,23.5,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.2,Pore,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.2,Other / Linker,False,False,23.5,0.2,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.2,Pore,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.3,Other / Linker,False,False,23.5,0.2,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.2,Pore,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.1,Pore,False,True,23.5,0.143,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.2,Pore,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.3,Other / Linker,False,False,23.5,0.2,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.2,Pore,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav2.2,VSD-IV,False,False,35.3,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.2,Pore,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.1,VSD-I,False,False,35.3,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.2,Pore,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.2,Other / Linker,False,False,35.3,0.2,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.2,Pore,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.3,Other / Linker,False,False,35.3,0.2,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.3,Other / Linker,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.2,Pore,False,False,21.5,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.3,Other / Linker,T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Cav3.1,VSD-I,False,False,55.1,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.3,Other / Linker,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav2.2,VSD-IV,False,False,23.5,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.3,Other / Linker,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.1,VSD-I,False,False,23.5,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.3,Other / Linker,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.2,Other / Linker,False,True,23.5,1.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.3,Other / Linker,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.3,Other / Linker,False,True,23.5,1.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.3,Other / Linker,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.1,Pore,False,False,23.5,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.3,Other / Linker,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.3,Other / Linker,False,True,23.5,1.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.3,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav2.2,VSD-IV,False,False,35.3,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.3,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.1,VSD-I,False,False,35.3,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.3,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.2,Other / Linker,False,True,35.3,1.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.3,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.3,Other / Linker,False,True,35.3,1.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.4,Other / Linker,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.2,Pore,False,False,21.5,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.4,Other / Linker,T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Cav3.1,VSD-I,False,False,55.1,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.4,Other / Linker,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav2.2,VSD-IV,False,False,23.5,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.4,Other / Linker,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.1,VSD-I,False,False,23.5,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.4,Other / Linker,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.2,Other / Linker,False,True,23.5,1.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.4,Other / Linker,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.3,Other / Linker,False,True,23.5,1.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.4,Other / Linker,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.1,Pore,False,False,23.5,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.4,Other / Linker,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.3,Other / Linker,False,True,23.5,1.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.4,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav2.2,VSD-IV,False,False,35.3,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.4,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.1,VSD-I,False,False,35.3,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.4,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.2,Other / Linker,False,True,35.3,1.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T009,Poecitoxin-1a (PecTx-1a),Cav1.4,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.3,Other / Linker,False,True,35.3,1.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.2,Pore,T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Cav3.1,VSD-I,False,False,46.9,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.2,Pore,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav2.2,VSD-IV,True,False,57.1,0.0,0.0
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.2,Pore,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.1,VSD-I,False,False,57.1,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.2,Pore,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.2,Other / Linker,False,False,57.1,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.2,Pore,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.3,Other / Linker,False,False,57.1,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.2,Pore,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.1,Pore,False,True,57.1,0.2,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.2,Pore,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.3,Other / Linker,False,False,57.1,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.2,Pore,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav2.2,VSD-IV,True,False,57.1,0.0,0.0
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.2,Pore,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.1,VSD-I,False,False,57.1,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.2,Pore,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.2,Other / Linker,False,False,57.1,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Cav2.2,Pore,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.3,Other / Linker,False,False,57.1,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Cav3.1,VSD-I,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav2.2,VSD-IV,False,False,11.9,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Cav3.1,VSD-I,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.1,VSD-I,True,True,11.9,1.0,0.688
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Cav3.1,VSD-I,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.2,Other / Linker,False,False,11.9,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Cav3.1,VSD-I,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.3,Other / Linker,False,False,11.9,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Cav3.1,VSD-I,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.1,Pore,True,False,11.9,0.333,0.0
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Cav3.1,VSD-I,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.3,Other / Linker,False,False,11.9,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Cav3.1,VSD-I,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav2.2,VSD-IV,False,False,11.9,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Cav3.1,VSD-I,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.1,VSD-I,True,True,11.9,1.0,0.667
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Cav3.1,VSD-I,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.2,Other / Linker,False,False,11.9,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Cav3.1,VSD-I,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.3,Other / Linker,False,False,11.9,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav2.2,VSD-IV,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.1,Pore,False,False,97.0,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav2.2,VSD-IV,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.3,Other / Linker,False,False,97.0,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav2.2,VSD-IV,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav2.2,VSD-IV,True,True,93.9,1.0,0.929
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav2.2,VSD-IV,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.1,VSD-I,False,False,93.9,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav2.2,VSD-IV,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.2,Other / Linker,False,False,93.9,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav2.2,VSD-IV,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.3,Other / Linker,False,False,93.9,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.1,VSD-I,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.1,Pore,True,False,97.0,0.333,0.0
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.1,VSD-I,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.3,Other / Linker,False,False,97.0,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.1,VSD-I,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav2.2,VSD-IV,False,False,93.9,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.1,VSD-I,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.1,VSD-I,True,True,93.9,1.0,0.75
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.1,VSD-I,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.2,Other / Linker,False,False,93.9,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.1,VSD-I,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.3,Other / Linker,False,False,93.9,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.2,Other / Linker,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.1,Pore,False,False,97.0,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.2,Other / Linker,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.3,Other / Linker,False,True,97.0,1.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.2,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav2.2,VSD-IV,False,False,93.9,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.2,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.1,VSD-I,False,False,93.9,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.2,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.2,Other / Linker,True,True,93.9,1.0,0.714
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.2,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.3,Other / Linker,False,True,93.9,1.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.3,Other / Linker,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.1,Pore,False,False,97.0,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.3,Other / Linker,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.3,Other / Linker,True,True,97.0,1.0,0.0
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.3,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav2.2,VSD-IV,False,False,93.9,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.3,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.1,VSD-I,False,False,93.9,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.3,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.2,Other / Linker,False,True,93.9,1.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Cav3.3,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.3,Other / Linker,True,True,93.9,1.0,0.929
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.1,Pore,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav2.2,VSD-IV,False,False,97.0,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.1,Pore,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.1,VSD-I,True,False,97.0,0.333,0.0
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.1,Pore,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.2,Other / Linker,False,False,97.0,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.1,Pore,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.3,Other / Linker,False,False,97.0,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.3,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav2.2,VSD-IV,False,False,97.0,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.3,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.1,VSD-I,False,False,97.0,0.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.3,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.2,Other / Linker,False,True,97.0,1.0,
+ICK: Spider Theraphotoxin (Other / Dual-target),ICK / Knottin,T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Cav3.3,Other / Linker,T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Cav3.3,Other / Linker,True,True,97.0,1.0,0.0
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T054,omega-hexatoxin-Hv1b (P81595),Cav3.1,Pore,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav3.1,Pore,True,True,76.7,0.667,0.042
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T054,omega-hexatoxin-Hv1b (P81595),Cav3.1,Pore,T057,delta/omega-plectoxin-Pt1a,Cav2.2,Pore,False,True,15.6,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T054,omega-hexatoxin-Hv1b (P81595),Cav3.1,Pore,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.2,VSD-IV,False,False,32.6,0.2,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T054,omega-hexatoxin-Hv1b (P81595),Cav3.1,Pore,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.3,Outer-Turret / α2δ,False,False,32.6,0.333,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T054,omega-hexatoxin-Hv1b (P81595),Cav3.1,Pore,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.1,Pore,False,True,32.6,0.667,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T054,omega-hexatoxin-Hv1b (P81595),Cav3.1,Pore,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.3,Pore,False,True,32.6,0.667,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T054,omega-hexatoxin-Hv1b (P81595),Cav3.1,Pore,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav2.2,Pore,False,True,22.5,0.167,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T054,omega-hexatoxin-Hv1b (P81595),Cav3.1,Pore,T070,omega-segestritoxin-Sf1a (SNX-325),Cav2.2,Pore,False,True,34.9,0.167,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T054,omega-hexatoxin-Hv1b (P81595),Cav3.1,Pore,T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Cav2.2,Pore,False,True,26.4,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T054,omega-hexatoxin-Hv1b (P81595),Cav3.1,Pore,T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Cav2.2,Pore,False,True,28.2,0.167,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T054,omega-hexatoxin-Hv1b (P81595),Cav3.1,Pore,T089,mu/omega-TRTX-Mb1a (P0DUC1),Cav3.1,VSD-IV,True,False,26.7,0.333,0.0
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T054,omega-hexatoxin-Hv1b (P81595),Cav3.1,Pore,T090,mu/omega-TRTX-Mb1b (P0DUC2),Cav3.1,VSD-I,True,False,26.7,0.0,0.0
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T054,omega-hexatoxin-Hv1b (P81595),Cav3.1,Pore,T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),Cav2.2,VSD-II,False,False,39.5,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T054,omega-hexatoxin-Hv1b (P81595),Cav3.1,Pore,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav3.1,VSD-I,True,False,22.2,0.0,0.0
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav3.1,Pore,T057,delta/omega-plectoxin-Pt1a,Cav2.2,Pore,False,True,31.6,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav3.1,Pore,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.2,VSD-IV,False,False,26.4,0.4,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav3.1,Pore,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.3,Outer-Turret / α2δ,False,False,26.4,0.25,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav3.1,Pore,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.1,Pore,False,True,26.4,1.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav3.1,Pore,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.3,Pore,False,True,26.4,1.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav3.1,Pore,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav2.2,Pore,False,True,28.6,0.333,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav3.1,Pore,T070,omega-segestritoxin-Sf1a (SNX-325),Cav2.2,Pore,False,True,28.2,0.333,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav3.1,Pore,T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Cav2.2,Pore,False,True,24.8,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav3.1,Pore,T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Cav2.2,Pore,False,True,23.4,0.333,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav3.1,Pore,T089,mu/omega-TRTX-Mb1a (P0DUC1),Cav3.1,VSD-IV,True,False,27.0,0.25,0.0
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav3.1,Pore,T090,mu/omega-TRTX-Mb1b (P0DUC2),Cav3.1,VSD-I,True,False,27.0,0.0,0.0
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav3.1,Pore,T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),Cav2.2,VSD-II,False,False,34.7,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T055,omega-hexatoxin-Hi1a (P0C2L5),Cav3.1,Pore,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav3.1,VSD-I,True,False,28.2,0.0,0.0
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T057,delta/omega-plectoxin-Pt1a,Cav2.2,Pore,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.2,VSD-IV,False,False,23.2,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T057,delta/omega-plectoxin-Pt1a,Cav2.2,Pore,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.3,Outer-Turret / α2δ,False,False,23.2,0.25,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T057,delta/omega-plectoxin-Pt1a,Cav2.2,Pore,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.1,Pore,False,True,23.2,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T057,delta/omega-plectoxin-Pt1a,Cav2.2,Pore,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.3,Pore,False,True,23.2,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T057,delta/omega-plectoxin-Pt1a,Cav2.2,Pore,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav2.2,Pore,True,True,32.4,0.6,0.014
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T057,delta/omega-plectoxin-Pt1a,Cav2.2,Pore,T070,omega-segestritoxin-Sf1a (SNX-325),Cav2.2,Pore,True,True,31.5,0.6,0.141
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T057,delta/omega-plectoxin-Pt1a,Cav2.2,Pore,T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Cav2.2,Pore,True,True,18.3,0.75,0.357
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T057,delta/omega-plectoxin-Pt1a,Cav2.2,Pore,T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Cav2.2,Pore,True,True,27.2,0.6,0.072
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T057,delta/omega-plectoxin-Pt1a,Cav2.2,Pore,T089,mu/omega-TRTX-Mb1a (P0DUC1),Cav3.1,VSD-IV,False,False,17.9,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T057,delta/omega-plectoxin-Pt1a,Cav2.2,Pore,T090,mu/omega-TRTX-Mb1b (P0DUC2),Cav3.1,VSD-I,False,False,15.4,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T057,delta/omega-plectoxin-Pt1a,Cav2.2,Pore,T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),Cav2.2,VSD-II,True,False,35.4,0.25,0.0
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T057,delta/omega-plectoxin-Pt1a,Cav2.2,Pore,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav3.1,VSD-I,False,False,42.7,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.2,VSD-IV,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav2.2,Pore,False,False,15.7,0.286,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.2,VSD-IV,T070,omega-segestritoxin-Sf1a (SNX-325),Cav2.2,Pore,False,False,28.8,0.286,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.2,VSD-IV,T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Cav2.2,Pore,False,False,30.6,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.2,VSD-IV,T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Cav2.2,Pore,False,False,20.8,0.286,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.2,VSD-IV,T089,mu/omega-TRTX-Mb1a (P0DUC1),Cav3.1,VSD-IV,False,True,28.0,0.2,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.2,VSD-IV,T090,mu/omega-TRTX-Mb1b (P0DUC2),Cav3.1,VSD-I,False,False,28.0,0.25,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.2,VSD-IV,T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),Cav2.2,VSD-II,False,False,25.5,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.2,VSD-IV,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav3.1,VSD-I,False,False,11.1,0.25,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.3,Outer-Turret / α2δ,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav2.2,Pore,False,False,15.7,0.167,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.3,Outer-Turret / α2δ,T070,omega-segestritoxin-Sf1a (SNX-325),Cav2.2,Pore,False,False,28.8,0.167,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.3,Outer-Turret / α2δ,T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Cav2.2,Pore,False,False,30.6,0.2,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.3,Outer-Turret / α2δ,T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Cav2.2,Pore,False,False,20.8,0.167,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.3,Outer-Turret / α2δ,T089,mu/omega-TRTX-Mb1a (P0DUC1),Cav3.1,VSD-IV,False,False,28.0,0.333,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.3,Outer-Turret / α2δ,T090,mu/omega-TRTX-Mb1b (P0DUC2),Cav3.1,VSD-I,False,False,28.0,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.3,Outer-Turret / α2δ,T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),Cav2.2,VSD-II,False,False,25.5,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav1.3,Outer-Turret / α2δ,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav3.1,VSD-I,False,False,11.1,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.1,Pore,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav2.2,Pore,False,True,15.7,0.333,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.1,Pore,T070,omega-segestritoxin-Sf1a (SNX-325),Cav2.2,Pore,False,True,28.8,0.333,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.1,Pore,T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Cav2.2,Pore,False,True,30.6,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.1,Pore,T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Cav2.2,Pore,False,True,20.8,0.333,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.1,Pore,T089,mu/omega-TRTX-Mb1a (P0DUC1),Cav3.1,VSD-IV,False,False,28.0,0.25,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.1,Pore,T090,mu/omega-TRTX-Mb1b (P0DUC2),Cav3.1,VSD-I,False,False,28.0,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.1,Pore,T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),Cav2.2,VSD-II,False,False,25.5,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.1,Pore,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav3.1,VSD-I,False,False,11.1,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.3,Pore,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav2.2,Pore,False,True,15.7,0.333,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.3,Pore,T070,omega-segestritoxin-Sf1a (SNX-325),Cav2.2,Pore,False,True,28.8,0.333,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.3,Pore,T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Cav2.2,Pore,False,True,30.6,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.3,Pore,T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Cav2.2,Pore,False,True,20.8,0.333,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.3,Pore,T089,mu/omega-TRTX-Mb1a (P0DUC1),Cav3.1,VSD-IV,False,False,28.0,0.25,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.3,Pore,T090,mu/omega-TRTX-Mb1b (P0DUC2),Cav3.1,VSD-I,False,False,28.0,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.3,Pore,T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),Cav2.2,VSD-II,False,False,25.5,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Cav2.3,Pore,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav3.1,VSD-I,False,False,11.1,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav2.2,Pore,T070,omega-segestritoxin-Sf1a (SNX-325),Cav2.2,Pore,True,True,33.7,1.0,0.299
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav2.2,Pore,T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Cav2.2,Pore,True,True,9.7,0.5,0.037
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav2.2,Pore,T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Cav2.2,Pore,True,True,26.7,1.0,0.464
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav2.2,Pore,T089,mu/omega-TRTX-Mb1a (P0DUC1),Cav3.1,VSD-IV,False,False,19.4,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav2.2,Pore,T090,mu/omega-TRTX-Mb1b (P0DUC2),Cav3.1,VSD-I,False,False,30.6,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav2.2,Pore,T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),Cav2.2,VSD-II,True,False,27.4,0.167,0.0
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Cav2.2,Pore,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav3.1,VSD-I,False,False,29.0,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T070,omega-segestritoxin-Sf1a (SNX-325),Cav2.2,Pore,T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Cav2.2,Pore,True,True,22.0,0.5,0.147
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T070,omega-segestritoxin-Sf1a (SNX-325),Cav2.2,Pore,T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Cav2.2,Pore,True,True,24.4,1.0,0.355
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T070,omega-segestritoxin-Sf1a (SNX-325),Cav2.2,Pore,T089,mu/omega-TRTX-Mb1a (P0DUC1),Cav3.1,VSD-IV,False,False,34.5,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T070,omega-segestritoxin-Sf1a (SNX-325),Cav2.2,Pore,T090,mu/omega-TRTX-Mb1b (P0DUC2),Cav3.1,VSD-I,False,False,34.5,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T070,omega-segestritoxin-Sf1a (SNX-325),Cav2.2,Pore,T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),Cav2.2,VSD-II,True,False,22.7,0.167,0.0
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T070,omega-segestritoxin-Sf1a (SNX-325),Cav2.2,Pore,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav3.1,VSD-I,False,False,28.6,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Cav2.2,Pore,T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Cav2.2,Pore,True,True,14.5,0.5,0.048
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Cav2.2,Pore,T089,mu/omega-TRTX-Mb1a (P0DUC1),Cav3.1,VSD-IV,False,False,26.2,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Cav2.2,Pore,T090,mu/omega-TRTX-Mb1b (P0DUC2),Cav3.1,VSD-I,False,False,26.2,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Cav2.2,Pore,T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),Cav2.2,VSD-II,True,False,18.5,0.5,0.02
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Cav2.2,Pore,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav3.1,VSD-I,False,False,34.6,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Cav2.2,Pore,T089,mu/omega-TRTX-Mb1a (P0DUC1),Cav3.1,VSD-IV,False,False,27.8,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Cav2.2,Pore,T090,mu/omega-TRTX-Mb1b (P0DUC2),Cav3.1,VSD-I,False,False,27.8,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Cav2.2,Pore,T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),Cav2.2,VSD-II,True,False,27.5,0.167,0.0
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Cav2.2,Pore,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav3.1,VSD-I,False,False,34.2,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T089,mu/omega-TRTX-Mb1a (P0DUC1),Cav3.1,VSD-IV,T090,mu/omega-TRTX-Mb1b (P0DUC2),Cav3.1,VSD-I,True,False,94.7,0.0,0.0
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T089,mu/omega-TRTX-Mb1a (P0DUC1),Cav3.1,VSD-IV,T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),Cav2.2,VSD-II,False,False,26.0,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T089,mu/omega-TRTX-Mb1a (P0DUC1),Cav3.1,VSD-IV,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav3.1,VSD-I,True,False,30.1,0.0,0.0
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T090,mu/omega-TRTX-Mb1b (P0DUC2),Cav3.1,VSD-I,T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),Cav2.2,VSD-II,False,False,26.0,0.0,
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T090,mu/omega-TRTX-Mb1b (P0DUC2),Cav3.1,VSD-I,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav3.1,VSD-I,True,True,30.1,1.0,0.667
+ICK: Spider omega-Toxin / Agatoxin / Tx3,ICK / Knottin,T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),Cav2.2,VSD-II,T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Cav3.1,VSD-I,False,False,40.5,0.0,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T015,omega-conotoxin MVIIB,Cav2.2,Pore,False,True,80.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,True,True,74.5,0.5,0.0
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,False,True,74.5,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,True,True,52.0,0.5,0.0
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,False,True,52.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T018,omega-conotoxin GVIA,Cav2.1,Pore,True,True,24.5,1.0,0.583
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T018,omega-conotoxin GVIA,Cav2.2,Pore,False,True,24.5,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,False,True,59.3,0.167,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,True,True,76.9,0.5,0.0
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,False,True,76.9,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T023,omega-conotoxin CVIA,Cav2.2,Pore,False,True,72.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T024,omega-conotoxin CVIB,Cav2.2,Pore,False,True,76.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T025,omega-conotoxin CVIC,Cav2.2,Pore,False,True,82.4,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T026,omega-conotoxin CVIF,Cav2.2,Pore,False,True,76.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T027,omega-conotoxin TVIA,Cav2.2,Pore,False,True,43.1,0.167,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T028,omega-conotoxin RVIA,Cav2.2,Pore,False,True,26.9,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,True,True,52.5,1.0,0.486
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,False,True,52.5,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,False,True,76.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,False,True,37.2,0.167,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,True,True,72.0,1.0,0.472
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,False,True,72.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T037,conotoxin FVIA,Cav2.1,Pore,True,True,76.0,1.0,0.45
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T037,conotoxin FVIA,Cav2.2,Pore,False,True,76.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,False,True,80.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.1,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,False,True,84.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T015,omega-conotoxin MVIIB,Cav2.2,Pore,True,True,80.0,1.0,0.511
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,False,True,74.5,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,True,True,74.5,1.0,0.595
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,False,True,52.0,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,True,True,52.0,1.0,0.61
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T018,omega-conotoxin GVIA,Cav2.1,Pore,False,True,24.5,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T018,omega-conotoxin GVIA,Cav2.2,Pore,True,True,24.5,1.0,0.476
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,True,True,59.3,0.8,0.458
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,False,True,76.9,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,True,True,76.9,1.0,0.649
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T023,omega-conotoxin CVIA,Cav2.2,Pore,True,True,72.0,1.0,0.667
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T024,omega-conotoxin CVIB,Cav2.2,Pore,True,True,76.0,1.0,0.7
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T025,omega-conotoxin CVIC,Cav2.2,Pore,True,True,82.4,1.0,0.581
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T026,omega-conotoxin CVIF,Cav2.2,Pore,True,True,76.0,1.0,0.634
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T027,omega-conotoxin TVIA,Cav2.2,Pore,True,True,43.1,0.8,0.545
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T028,omega-conotoxin RVIA,Cav2.2,Pore,True,True,26.9,1.0,0.556
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,False,True,52.5,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,True,True,52.5,1.0,0.553
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,True,True,76.0,1.0,0.419
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,True,True,37.2,0.8,0.481
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,False,True,72.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,True,True,72.0,1.0,0.545
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T037,conotoxin FVIA,Cav2.1,Pore,False,True,76.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T037,conotoxin FVIA,Cav2.2,Pore,True,True,76.0,1.0,0.619
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,True,True,80.0,1.0,0.737
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,84.0,1.0,0.658
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,False,True,78.4,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,True,True,78.4,1.0,0.667
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,False,True,72.0,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,True,True,72.0,1.0,0.609
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T018,omega-conotoxin GVIA,Cav2.1,Pore,False,True,32.1,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T018,omega-conotoxin GVIA,Cav2.2,Pore,True,True,32.1,1.0,0.489
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,True,True,51.9,0.8,0.592
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,False,True,57.7,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,True,True,57.7,1.0,0.5
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T023,omega-conotoxin CVIA,Cav2.2,Pore,True,True,80.0,1.0,0.553
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T024,omega-conotoxin CVIB,Cav2.2,Pore,True,True,80.0,1.0,0.617
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T025,omega-conotoxin CVIC,Cav2.2,Pore,True,True,78.4,1.0,0.617
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T026,omega-conotoxin CVIF,Cav2.2,Pore,True,True,88.0,1.0,0.667
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T027,omega-conotoxin TVIA,Cav2.2,Pore,True,True,58.8,0.8,0.652
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T028,omega-conotoxin RVIA,Cav2.2,Pore,True,True,38.5,1.0,0.814
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,False,True,47.5,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,True,True,47.5,1.0,0.528
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,True,True,64.0,1.0,0.568
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,True,True,32.6,0.8,0.6
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,False,True,84.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,True,True,84.0,1.0,0.52
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.1,Pore,False,True,72.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.2,Pore,True,True,72.0,1.0,0.617
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,True,True,88.0,1.0,0.574
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T015,omega-conotoxin MVIIB,Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,88.0,1.0,0.651
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,True,True,74.5,1.0,0.702
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,False,True,74.5,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T018,omega-conotoxin GVIA,Cav2.1,Pore,True,True,33.6,0.5,0.0
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T018,omega-conotoxin GVIA,Cav2.2,Pore,False,True,33.6,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,False,True,50.9,0.5,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,True,True,71.7,1.0,0.604
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,False,True,71.7,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T023,omega-conotoxin CVIA,Cav2.2,Pore,False,True,66.7,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T024,omega-conotoxin CVIB,Cav2.2,Pore,False,True,82.4,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T025,omega-conotoxin CVIC,Cav2.2,Pore,False,True,76.9,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T026,omega-conotoxin CVIF,Cav2.2,Pore,False,True,74.5,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T027,omega-conotoxin TVIA,Cav2.2,Pore,False,True,38.5,0.5,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T028,omega-conotoxin RVIA,Cav2.2,Pore,False,True,52.8,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,True,True,54.3,0.5,0.0
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,False,True,54.3,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,False,True,66.7,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,False,True,36.8,0.5,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,True,True,70.6,0.5,0.0
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,False,True,70.6,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T037,conotoxin FVIA,Cav2.1,Pore,True,True,58.8,0.5,0.0
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T037,conotoxin FVIA,Cav2.2,Pore,False,True,58.8,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,False,True,74.5,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.1,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,False,True,78.4,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,False,True,74.5,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,True,True,74.5,1.0,0.78
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T018,omega-conotoxin GVIA,Cav2.1,Pore,False,True,33.6,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T018,omega-conotoxin GVIA,Cav2.2,Pore,True,True,33.6,1.0,0.5
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,True,True,50.9,0.8,0.453
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,False,True,71.7,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,True,True,71.7,1.0,0.545
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T023,omega-conotoxin CVIA,Cav2.2,Pore,True,True,66.7,1.0,0.6
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T024,omega-conotoxin CVIB,Cav2.2,Pore,True,True,82.4,1.0,0.667
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T025,omega-conotoxin CVIC,Cav2.2,Pore,True,True,76.9,1.0,0.875
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T026,omega-conotoxin CVIF,Cav2.2,Pore,True,True,74.5,1.0,0.682
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T027,omega-conotoxin TVIA,Cav2.2,Pore,True,True,38.5,0.8,0.705
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T028,omega-conotoxin RVIA,Cav2.2,Pore,True,True,52.8,1.0,0.75
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,False,True,54.3,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,True,True,54.3,1.0,0.481
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,True,True,66.7,1.0,0.478
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,True,True,36.8,0.8,0.554
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,False,True,70.6,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,True,True,70.6,1.0,0.562
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T037,conotoxin FVIA,Cav2.1,Pore,False,True,58.8,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T037,conotoxin FVIA,Cav2.2,Pore,True,True,58.8,1.0,0.531
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,True,True,74.5,1.0,0.587
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T016,omega-conotoxin MVIIC (SNX-230),Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,78.4,1.0,0.75
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T018,omega-conotoxin GVIA,Cav2.1,Pore,True,True,26.4,0.5,0.0
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T018,omega-conotoxin GVIA,Cav2.2,Pore,False,True,26.4,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,False,True,29.6,0.5,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,True,True,61.5,1.0,0.63
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,False,True,61.5,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T023,omega-conotoxin CVIA,Cav2.2,Pore,False,True,68.0,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T024,omega-conotoxin CVIB,Cav2.2,Pore,False,True,80.0,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T025,omega-conotoxin CVIC,Cav2.2,Pore,False,True,58.8,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T026,omega-conotoxin CVIF,Cav2.2,Pore,False,True,72.0,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T027,omega-conotoxin TVIA,Cav2.2,Pore,False,True,54.9,0.5,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T028,omega-conotoxin RVIA,Cav2.2,Pore,False,True,53.8,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,True,True,40.0,0.5,0.0
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,False,True,40.0,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,False,True,56.0,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,False,True,37.2,0.5,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,True,True,60.0,0.5,0.0
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,False,True,60.0,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T037,conotoxin FVIA,Cav2.1,Pore,True,True,64.0,0.5,0.0
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T037,conotoxin FVIA,Cav2.2,Pore,False,True,64.0,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,False,True,72.0,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.1,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,False,True,80.0,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T018,omega-conotoxin GVIA,Cav2.1,Pore,False,True,26.4,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T018,omega-conotoxin GVIA,Cav2.2,Pore,True,True,26.4,1.0,0.478
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,True,True,29.6,0.8,0.52
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,False,True,61.5,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,True,True,61.5,1.0,0.558
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T023,omega-conotoxin CVIA,Cav2.2,Pore,True,True,68.0,1.0,0.69
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T024,omega-conotoxin CVIB,Cav2.2,Pore,True,True,80.0,1.0,0.682
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T025,omega-conotoxin CVIC,Cav2.2,Pore,True,True,58.8,1.0,0.682
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T026,omega-conotoxin CVIF,Cav2.2,Pore,True,True,72.0,1.0,0.78
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T027,omega-conotoxin TVIA,Cav2.2,Pore,True,True,54.9,0.8,0.609
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T028,omega-conotoxin RVIA,Cav2.2,Pore,True,True,53.8,1.0,0.689
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,False,True,40.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,True,True,40.0,1.0,0.549
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,True,True,56.0,1.0,0.489
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,True,True,37.2,0.8,0.564
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,False,True,60.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,True,True,60.0,1.0,0.644
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T037,conotoxin FVIA,Cav2.1,Pore,False,True,64.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T037,conotoxin FVIA,Cav2.2,Pore,True,True,64.0,1.0,0.542
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,True,True,72.0,1.0,0.674
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T017,omega-conotoxin MVIID (SNX-238),Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,80.0,1.0,0.865
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,False,True,23.6,0.167,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,True,True,20.4,0.5,0.0
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,False,True,20.4,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T023,omega-conotoxin CVIA,Cav2.2,Pore,False,True,28.3,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T024,omega-conotoxin CVIB,Cav2.2,Pore,False,True,32.1,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T025,omega-conotoxin CVIC,Cav2.2,Pore,False,True,28.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T026,omega-conotoxin CVIF,Cav2.2,Pore,False,True,26.4,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T027,omega-conotoxin TVIA,Cav2.2,Pore,False,True,43.0,0.167,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T028,omega-conotoxin RVIA,Cav2.2,Pore,False,True,35.2,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,True,True,36.8,1.0,0.5
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,False,True,36.8,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,False,True,30.2,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,False,True,52.1,0.167,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,True,True,30.2,1.0,0.576
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,False,True,30.2,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T037,conotoxin FVIA,Cav2.1,Pore,True,True,32.1,1.0,0.39
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T037,conotoxin FVIA,Cav2.2,Pore,False,True,32.1,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,False,True,26.4,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.1,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,False,True,30.2,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,True,True,23.6,0.8,0.385
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,False,True,20.4,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,True,True,20.4,1.0,0.537
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T023,omega-conotoxin CVIA,Cav2.2,Pore,True,True,28.3,1.0,0.489
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T024,omega-conotoxin CVIB,Cav2.2,Pore,True,True,32.1,1.0,0.591
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T025,omega-conotoxin CVIC,Cav2.2,Pore,True,True,28.0,1.0,0.522
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T026,omega-conotoxin CVIF,Cav2.2,Pore,True,True,26.4,1.0,0.5
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T027,omega-conotoxin TVIA,Cav2.2,Pore,True,True,43.0,0.8,0.458
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T028,omega-conotoxin RVIA,Cav2.2,Pore,True,True,35.2,1.0,0.532
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,False,True,36.8,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,True,True,36.8,1.0,0.531
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,True,True,30.2,1.0,0.34
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,True,True,52.1,0.8,0.464
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,False,True,30.2,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,True,True,30.2,1.0,0.4
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.1,Pore,False,True,32.1,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.2,Pore,True,True,32.1,1.0,0.489
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,True,True,26.4,1.0,0.545
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T018,omega-conotoxin GVIA,Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,30.2,1.0,0.444
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,False,True,50.0,0.5,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,True,True,50.0,0.8,0.365
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,T023,omega-conotoxin CVIA,Cav2.2,Pore,True,True,51.9,0.8,0.562
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,T024,omega-conotoxin CVIB,Cav2.2,Pore,True,True,44.4,0.8,0.56
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,T025,omega-conotoxin CVIC,Cav2.2,Pore,True,True,54.5,0.8,0.418
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,T026,omega-conotoxin CVIF,Cav2.2,Pore,True,True,48.1,0.8,0.638
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,T027,omega-conotoxin TVIA,Cav2.2,Pore,True,True,50.9,1.0,0.529
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,T028,omega-conotoxin RVIA,Cav2.2,Pore,True,True,25.0,0.8,0.538
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,False,True,40.5,0.167,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,True,True,40.5,0.8,0.482
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,True,True,55.6,0.8,0.543
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,True,True,44.4,1.0,0.475
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,False,True,51.9,0.167,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,True,True,51.9,0.8,0.5
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,T037,conotoxin FVIA,Cav2.1,Pore,False,True,55.6,0.167,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,T037,conotoxin FVIA,Cav2.2,Pore,True,True,55.6,0.8,0.56
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,True,True,48.1,0.8,0.551
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,55.6,0.8,0.49
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,T023,omega-conotoxin CVIA,Cav2.2,Pore,False,True,69.2,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,T024,omega-conotoxin CVIB,Cav2.2,Pore,False,True,69.2,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,T025,omega-conotoxin CVIC,Cav2.2,Pore,False,True,71.7,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,T026,omega-conotoxin CVIF,Cav2.2,Pore,False,True,65.4,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,T027,omega-conotoxin TVIA,Cav2.2,Pore,False,True,37.7,0.5,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,T028,omega-conotoxin RVIA,Cav2.2,Pore,False,True,25.9,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,True,True,46.3,0.5,0.0
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,False,True,46.3,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,False,True,53.8,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,False,True,40.9,0.5,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,True,True,57.7,0.5,0.0
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,False,True,57.7,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,T037,conotoxin FVIA,Cav2.1,Pore,True,True,53.8,0.5,0.0
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,T037,conotoxin FVIA,Cav2.2,Pore,False,True,53.8,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,False,True,69.2,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.1,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,False,True,61.5,0.6,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,T023,omega-conotoxin CVIA,Cav2.2,Pore,True,True,69.2,1.0,0.535
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,T024,omega-conotoxin CVIB,Cav2.2,Pore,True,True,69.2,1.0,0.643
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,T025,omega-conotoxin CVIC,Cav2.2,Pore,True,True,71.7,1.0,0.568
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,T026,omega-conotoxin CVIF,Cav2.2,Pore,True,True,65.4,1.0,0.545
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,T027,omega-conotoxin TVIA,Cav2.2,Pore,True,True,37.7,0.8,0.533
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,T028,omega-conotoxin RVIA,Cav2.2,Pore,True,True,25.9,1.0,0.511
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,False,True,46.3,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,True,True,46.3,1.0,0.451
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,True,True,53.8,1.0,0.512
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,True,True,40.9,0.8,0.421
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,False,True,57.7,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,True,True,57.7,1.0,0.605
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,T037,conotoxin FVIA,Cav2.1,Pore,False,True,53.8,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,T037,conotoxin FVIA,Cav2.2,Pore,True,True,53.8,1.0,0.568
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,True,True,69.2,1.0,0.675
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T022,omega-conotoxin CVID (leconotide),Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,61.5,1.0,0.561
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T023,omega-conotoxin CVIA,Cav2.2,Pore,T024,omega-conotoxin CVIB,Cav2.2,Pore,True,True,80.0,1.0,0.738
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T023,omega-conotoxin CVIA,Cav2.2,Pore,T025,omega-conotoxin CVIC,Cav2.2,Pore,True,True,66.7,1.0,0.521
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T023,omega-conotoxin CVIA,Cav2.2,Pore,T026,omega-conotoxin CVIF,Cav2.2,Pore,True,True,88.0,1.0,0.8
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T023,omega-conotoxin CVIA,Cav2.2,Pore,T027,omega-conotoxin TVIA,Cav2.2,Pore,True,True,54.9,0.8,0.521
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T023,omega-conotoxin CVIA,Cav2.2,Pore,T028,omega-conotoxin RVIA,Cav2.2,Pore,True,True,15.4,1.0,0.63
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T023,omega-conotoxin CVIA,Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,False,True,42.5,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T023,omega-conotoxin CVIA,Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,True,True,42.5,1.0,0.5
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T023,omega-conotoxin CVIA,Cav2.2,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,True,True,60.0,1.0,0.535
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T023,omega-conotoxin CVIA,Cav2.2,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,True,True,30.2,0.8,0.518
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T023,omega-conotoxin CVIA,Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,False,True,80.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T023,omega-conotoxin CVIA,Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,True,True,80.0,1.0,0.622
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T023,omega-conotoxin CVIA,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.1,Pore,False,True,72.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T023,omega-conotoxin CVIA,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.2,Pore,True,True,72.0,1.0,0.698
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T023,omega-conotoxin CVIA,Cav2.2,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,True,True,92.0,1.0,0.821
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T023,omega-conotoxin CVIA,Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,72.0,1.0,0.659
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T024,omega-conotoxin CVIB,Cav2.2,Pore,T025,omega-conotoxin CVIC,Cav2.2,Pore,True,True,74.5,1.0,0.583
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T024,omega-conotoxin CVIB,Cav2.2,Pore,T026,omega-conotoxin CVIF,Cav2.2,Pore,True,True,84.0,1.0,0.744
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T024,omega-conotoxin CVIB,Cav2.2,Pore,T027,omega-conotoxin TVIA,Cav2.2,Pore,True,True,51.0,0.8,0.551
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T024,omega-conotoxin CVIB,Cav2.2,Pore,T028,omega-conotoxin RVIA,Cav2.2,Pore,True,True,34.6,1.0,0.696
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T024,omega-conotoxin CVIB,Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,False,True,50.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T024,omega-conotoxin CVIB,Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,True,True,50.0,1.0,0.528
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T024,omega-conotoxin CVIB,Cav2.2,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,True,True,60.0,1.0,0.533
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T024,omega-conotoxin CVIB,Cav2.2,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,True,True,34.9,0.8,0.571
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T024,omega-conotoxin CVIB,Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,False,True,72.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T024,omega-conotoxin CVIB,Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,True,True,72.0,1.0,0.551
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T024,omega-conotoxin CVIB,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.1,Pore,False,True,68.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T024,omega-conotoxin CVIB,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.2,Pore,True,True,68.0,1.0,0.652
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T024,omega-conotoxin CVIB,Cav2.2,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,True,True,88.0,1.0,0.805
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T024,omega-conotoxin CVIB,Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,80.0,1.0,0.614
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T025,omega-conotoxin CVIC,Cav2.2,Pore,T026,omega-conotoxin CVIF,Cav2.2,Pore,True,True,74.5,1.0,0.596
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T025,omega-conotoxin CVIC,Cav2.2,Pore,T027,omega-conotoxin TVIA,Cav2.2,Pore,True,True,53.8,0.8,0.767
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T025,omega-conotoxin CVIC,Cav2.2,Pore,T028,omega-conotoxin RVIA,Cav2.2,Pore,True,True,34.0,1.0,0.696
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T025,omega-conotoxin CVIC,Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,False,True,49.4,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T025,omega-conotoxin CVIC,Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,True,True,49.4,1.0,0.528
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T025,omega-conotoxin CVIC,Cav2.2,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,True,True,66.7,1.0,0.438
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T025,omega-conotoxin CVIC,Cav2.2,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,True,True,41.4,0.8,0.571
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T025,omega-conotoxin CVIC,Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,False,True,74.5,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T025,omega-conotoxin CVIC,Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,True,True,74.5,1.0,0.52
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T025,omega-conotoxin CVIC,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.1,Pore,False,True,70.6,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T025,omega-conotoxin CVIC,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.2,Pore,True,True,70.6,1.0,0.583
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T025,omega-conotoxin CVIC,Cav2.2,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,True,True,74.5,1.0,0.51
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T025,omega-conotoxin CVIC,Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,78.4,1.0,0.732
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T026,omega-conotoxin CVIF,Cav2.2,Pore,T027,omega-conotoxin TVIA,Cav2.2,Pore,True,True,51.0,0.8,0.596
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T026,omega-conotoxin CVIF,Cav2.2,Pore,T028,omega-conotoxin RVIA,Cav2.2,Pore,True,True,34.6,1.0,0.75
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T026,omega-conotoxin CVIF,Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,False,True,45.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T026,omega-conotoxin CVIF,Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,True,True,45.0,1.0,0.538
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T026,omega-conotoxin CVIF,Cav2.2,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,True,True,60.0,1.0,0.581
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T026,omega-conotoxin CVIF,Cav2.2,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,True,True,32.6,0.8,0.554
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T026,omega-conotoxin CVIF,Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,False,True,84.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T026,omega-conotoxin CVIF,Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,True,True,84.0,1.0,0.667
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T026,omega-conotoxin CVIF,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.1,Pore,False,True,68.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T026,omega-conotoxin CVIF,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.2,Pore,True,True,68.0,1.0,0.705
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T026,omega-conotoxin CVIF,Cav2.2,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,True,True,96.0,1.0,0.78
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T026,omega-conotoxin CVIF,Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,80.0,1.0,0.707
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T027,omega-conotoxin TVIA,Cav2.2,Pore,T028,omega-conotoxin RVIA,Cav2.2,Pore,True,True,56.6,0.8,0.66
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T027,omega-conotoxin TVIA,Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,False,True,39.5,0.167,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T027,omega-conotoxin TVIA,Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,True,True,39.5,0.8,0.528
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T027,omega-conotoxin TVIA,Cav2.2,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,True,True,47.1,0.8,0.533
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T027,omega-conotoxin TVIA,Cav2.2,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,True,True,34.5,1.0,0.571
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T027,omega-conotoxin TVIA,Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,False,True,58.8,0.167,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T027,omega-conotoxin TVIA,Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,True,True,58.8,0.8,0.551
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T027,omega-conotoxin TVIA,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.1,Pore,False,True,51.0,0.167,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T027,omega-conotoxin TVIA,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.2,Pore,True,True,51.0,0.8,0.583
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T027,omega-conotoxin TVIA,Cav2.2,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,True,True,47.1,0.8,0.51
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T027,omega-conotoxin TVIA,Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,62.7,0.8,0.69
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T028,omega-conotoxin RVIA,Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,False,True,31.7,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T028,omega-conotoxin RVIA,Cav2.2,Pore,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,True,True,31.7,1.0,0.537
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T028,omega-conotoxin RVIA,Cav2.2,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,True,True,57.7,1.0,0.578
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T028,omega-conotoxin RVIA,Cav2.2,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,True,True,45.5,0.8,0.636
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T028,omega-conotoxin RVIA,Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,False,True,42.3,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T028,omega-conotoxin RVIA,Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,True,True,42.3,1.0,0.56
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T028,omega-conotoxin RVIA,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.1,Pore,False,True,57.7,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T028,omega-conotoxin RVIA,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.2,Pore,True,True,57.7,1.0,0.66
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T028,omega-conotoxin RVIA,Cav2.2,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,True,True,30.8,1.0,0.617
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T028,omega-conotoxin RVIA,Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,57.7,1.0,0.698
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,False,True,42.5,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,False,True,37.9,0.167,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,True,True,42.5,1.0,0.667
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,False,True,42.5,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,T037,conotoxin FVIA,Cav2.1,Pore,True,True,35.0,1.0,0.447
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,T037,conotoxin FVIA,Cav2.2,Pore,False,True,35.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,False,True,47.5,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.1,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,False,True,37.5,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,T032,omega-conotoxin SO-3,Cav2.2,Pore,True,True,42.5,1.0,0.345
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,True,True,37.9,0.8,0.55
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,False,True,42.5,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,True,True,42.5,1.0,0.473
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,T037,conotoxin FVIA,Cav2.1,Pore,False,True,35.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,T037,conotoxin FVIA,Cav2.2,Pore,True,True,35.0,1.0,0.558
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,True,True,47.5,1.0,0.519
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T031,omega-conotoxin-like CnVIIH (CnVIIA),Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,37.5,1.0,0.551
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T032,omega-conotoxin SO-3,Cav2.2,Pore,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,True,True,39.5,0.8,0.397
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T032,omega-conotoxin SO-3,Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,False,True,64.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T032,omega-conotoxin SO-3,Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,True,True,64.0,1.0,0.605
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T032,omega-conotoxin SO-3,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.1,Pore,False,True,88.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T032,omega-conotoxin SO-3,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.2,Pore,True,True,88.0,1.0,0.605
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T032,omega-conotoxin SO-3,Cav2.2,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,True,True,68.0,1.0,0.558
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T032,omega-conotoxin SO-3,Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,76.0,1.0,0.488
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.1,Pore,False,True,39.5,0.167,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,T034,omega-conotoxin Bu8,Cav2.2,Pore,True,True,39.5,0.8,0.443
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,T037,conotoxin FVIA,Cav2.1,Pore,False,True,37.2,0.167,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,T037,conotoxin FVIA,Cav2.2,Pore,True,True,37.2,0.8,0.571
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,True,True,32.6,0.8,0.483
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,32.6,0.8,0.566
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T034,omega-conotoxin Bu8,Cav2.1,Pore,T037,conotoxin FVIA,Cav2.1,Pore,True,True,68.0,1.0,0.472
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T034,omega-conotoxin Bu8,Cav2.1,Pore,T037,conotoxin FVIA,Cav2.2,Pore,False,True,68.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T034,omega-conotoxin Bu8,Cav2.1,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,False,True,84.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T034,omega-conotoxin Bu8,Cav2.1,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,False,True,76.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T034,omega-conotoxin Bu8,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.1,Pore,False,True,68.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T034,omega-conotoxin Bu8,Cav2.2,Pore,T037,conotoxin FVIA,Cav2.2,Pore,True,True,68.0,1.0,0.652
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T034,omega-conotoxin Bu8,Cav2.2,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,True,True,84.0,1.0,0.644
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T034,omega-conotoxin Bu8,Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,76.0,1.0,0.614
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T037,conotoxin FVIA,Cav2.1,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,False,True,72.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T037,conotoxin FVIA,Cav2.1,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,False,True,80.0,0.2,
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T037,conotoxin FVIA,Cav2.2,Pore,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,True,True,72.0,1.0,0.644
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T037,conotoxin FVIA,Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,80.0,1.0,0.614
+ICK: omega-Conotoxin (O1-superfamily),ICK / Knottin,T113,omega-conotoxin CVIE (CVIE),Cav2.2,Pore,T156,Omega-conotoxin-like Ac6.4 (P0C8V8),Cav2.2,Pore,True,True,80.0,1.0,0.643
+Scorpion CSab (Kurtoxin-like),CSab (Scorpion alpha-toxin-like),T095,Kurtoxin (Parabuthus transvaalicus),Cav2.2,Pore,T096,Kurtoxin-like peptide (P0C5F0; I/II assignment unresolved),Cav3.3,Other / Linker,False,False,91.2,0.0,
+Scorpion CSab (Kurtoxin-like),CSab (Scorpion alpha-toxin-like),T095,Kurtoxin (Parabuthus transvaalicus),Cav3.1,VSD-IV,T096,Kurtoxin-like peptide (P0C5F0; I/II assignment unresolved),Cav3.3,Other / Linker,False,False,91.2,0.333,
+Scorpion CSab (Kurtoxin-like),CSab (Scorpion alpha-toxin-like),T095,Kurtoxin (Parabuthus transvaalicus),Cav3.3,Other / Linker,T096,Kurtoxin-like peptide (P0C5F0; I/II assignment unresolved),Cav3.3,Other / Linker,True,True,91.2,1.0,0.843
+Snake 3FTx (Calciseptine-like),Three-finger toxin (3FTx),T001,Calciseptine,Cav1.2,Pore,T004,C10S2C2,Cav1.2,Pore,True,True,88.3,0.6,0.0
+Snake 3FTx (Calciseptine-like),Three-finger toxin (3FTx),T001,Calciseptine,Cav1.4,Outer-Turret / α2δ,T004,C10S2C2,Cav1.2,Pore,False,False,88.3,0.5,

@@ -1,0 +1,127 @@
+Unique_toxin_ID,Toxin_name,UniProt,Primary_seq_len,Toxin_structure_status,Experimental_PDB,Master_modeling_status,v5_pipeline_bucket,Reported_positive_CaV_targets,Done_in_predictions_channels,Wave10_active_channels,Quickwin_2026_11_24_channels,Hive_predictions_folders
+T001,Calciseptine,P22947,60,No direct coordinates retrieved,,model-ready,DONE_PLUS_QUICKWIN,Cav1.2,Cav1.2,,Cav1.3,T001__Cav1.2__onetemplate
+T002,FS2 (FS-2),P01414,60,Direct experimental coordinates reported,1TFS (NMR),model-ready,DONE_IN_PREDICTIONS,Cav1.1,Cav1.1,,,T002__Cav1.1
+T003,S4C8,P25683,60,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav1 (L-type; subtype not specified),,Cav1.2,,
+T004,C10S2C2,P25684,60,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav1 (L-type; subtype not specified),,Cav1.2,,
+T005,Calcicludine,P81658,60,Direct experimental coordinates reported,"1BF0 (NMR); 5YV7 (X-ray, 2.40 Å); 6KZF (X-ray, 2.52 Å)",model-ready,DONE_IN_PREDICTIONS,Cav1.2; Cav2.1,Cav1.2; Cav2.1,,,T005__Cav1.2__onetemplate; T005__Cav2.1__cav21_1817
+T006,Taicatoxin neurotoxin-like subunit (P0CJ35; complex component),P0CJ35,28,No direct coordinates retrieved,,model-ready,TROUBLESHOOT_NOT_YET_RUN,Cav HVA (subtype not specified); Cav1 (L-type; subtype not specified),,,,
+T007,Taicatoxin Kunitz-type subunit (B7S4N9; complex component),B7S4N9,62,No direct coordinates retrieved,,model-ready,TROUBLESHOOT_NOT_YET_RUN,Cav HVA (subtype not specified); Cav1 (L-type; subtype not specified),,,,
+T009,Poecitoxin-1a (PecTx-1a),(no verified accession),35,Direct experimental coordinates reported,9EP7 (NMR),model-ready,ACTIVE_QUICKWIN_2026-11-24,Cav1.2,,,Cav1.2,
+T010,alpha-Conotoxin Vt1.27,GenBank HM211180 (Vt1.27 precursor); no verified UniProt entry,17,Direct experimental coordinates reported,BMRB 51264; solution NMR toxin structure/chemical shifts,repair input before complex model,DONE_IN_PREDICTIONS,Cav2.2,Cav2.2,,,T010__Cav2.2
+T011,U1-poneritoxin-Ae1a (Ae1a; sometimes mislabelled poneratoxin),C0HJY4,16,Direct experimental coordinates reported,2NBC (NMR),model-ready,DONE_IN_PREDICTIONS,Cav1 (L-type; subtype not specified),Cav1.2,,,T011__Cav1.2
+T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",P05484,25,Direct experimental coordinates reported,1DW4 (NMR); 1DW5 (NMR); 1FEO (NMR); 1MVI (NMR); 1OMG (NMR); 1TT3 (NMR); 1TTK (NMR),model-ready,DONE_IN_PREDICTIONS,Cav2.2,Cav2.2,,,T014__Cav2.2__onetemplate
+T015,omega-conotoxin MVIIB,P05485,25,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav2.2,Cav2.2,,,T015__Cav2.2
+T016,omega-conotoxin MVIIC (SNX-230),P37300,26,Direct experimental coordinates reported,1CNN (NMR); 1OMN (NMR); 1V4Q (NMR),model-ready,DONE_IN_PREDICTIONS,Cav2.1; Cav2.2,Cav2.1; Cav2.2,,,T016__Cav2.1__cav21_1817; T016__Cav2.2
+T017,omega-conotoxin MVIID (SNX-238),Q26350,25,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav2.1; Cav2.2,Cav2.1; Cav2.2,,,T017__Cav2.1; T017__Cav2.2
+T018,omega-conotoxin GVIA,P01522,27,Direct experimental coordinates reported,1OMC (NMR); 1TR6 (NMR); 1TTL (NMR); 2CCO (NMR),model-ready,ACTIVE_QUICKWIN_2026-11-24,Cav2.2,,,Cav2.2,
+T019,omega-conotoxin GVIIA (P05483; GVIIB relationship unresolved),P05483,29,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav2.2,Cav2.2,,,T019__Cav2.2
+T020,omega-conotoxin SVIA,P28880,24,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav (subtype not specified),,Cav2.2,,
+T021,omega-conotoxin SVIB,P28881,26,Direct experimental coordinates reported,1MVJ (NMR),model-ready,DONE_IN_PREDICTIONS,Cav2.2,Cav2.2,,,T021__Cav2.2
+T022,omega-conotoxin CVID (leconotide),P58920,27,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav2.1; Cav2.2,Cav2.1; Cav2.2,,,T022__Cav2.1; T022__Cav2.2
+T023,omega-conotoxin CVIA,P58917,25,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav2.2,Cav2.2,,,T023__Cav2.2
+T024,omega-conotoxin CVIB,P58918,25,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav2.2,Cav2.2,,,T024__Cav2.2
+T025,omega-conotoxin CVIC,P58919,26,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav2.2,Cav2.2,,,T025__Cav2.2
+T026,omega-conotoxin CVIF,P0DQD4,25,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav2.2,Cav2.2,,,T026__Cav2.2
+T027,omega-conotoxin TVIA,P58915,26,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav2.2,Cav2.2,,,T027__Cav2.2
+T028,omega-conotoxin RVIA,P58914,27,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav (subtype not specified),,Cav2.2,,
+T029,omega-conotoxin PnVIA,P56712,31,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav (subtype not specified),,Cav2.2,,
+T030,omega-conotoxin PnVIB,P56713,30,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav (subtype not specified),,Cav2.2,,
+T031,omega-conotoxin-like CnVIIH (CnVIIA),P58916,27,No direct coordinates retrieved,,model-ready,TROUBLESHOOT_NOT_YET_RUN,Cav (subtype not specified),,,,
+T032,omega-conotoxin SO-3,Q9XZK2,25,Direct experimental coordinates reported,1FYG (NMR),model-ready,DONE_IN_PREDICTIONS,Cav2.2,Cav2.2,,,T032__Cav2.2
+T033,omega-conotoxin MoVIA/MoVIB (identical reported mature peptide),A0A384E129,31,Direct experimental coordinates reported,6CEG (NMR),model-ready,ACTIVE_QUICKWIN_2026-11-24,Cav2.2,,,Cav2.2,
+T034,omega-conotoxin Bu8,P0CY66,25,Direct experimental coordinates reported,5ZNU (NMR),model-ready,DONE_IN_PREDICTIONS,Cav (subtype not specified),Cav2.2,,,T034__Cav2.2
+T035,omega-conotoxin Eu1.6,F2XFS9,16,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav (subtype not specified),,Cav2.2,,
+T036,omega-conotoxin Cl16a,P0CI41,13,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav (subtype not specified),,Cav2.2,,
+T037,conotoxin FVIA,P0DW83,25,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav (subtype not specified),,Cav2.2,,
+T038,gamma-conotoxin PiVIIA,P0DOW6,25,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav (subtype not specified),,Cav2.2,,
+T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",P30288,48,Direct experimental coordinates reported,1IVA (NMR); 1OAV (NMR); 1OAW (NMR); 2NDB (NMR),model-ready,DONE_IN_PREDICTIONS,Cav2.1; Cav2.2,Cav2.1; Cav2.2,,,T040__Cav2.1__cav21_1817; T040__Cav2.2
+T041,"omega-agatoxin IVB (omega-Aga-IVB, Aa4b; D-Ser form = IVC)",P37045,48,Direct experimental coordinates reported,1AGG (NMR); 1OMA (NMR); 1OMB (NMR),model-ready,DONE_IN_PREDICTIONS,Cav2.1; Cav2.2,Cav2.1; Cav2.2,,,T041__Cav2.1__cav21_1817; T041__Cav2.2
+T042,omega-agatoxin IIIA (omega-agatoxin-Aa3a),P33034,76,No direct coordinates retrieved,,toxin-alone / no-site complex hold,DONE_IN_PREDICTIONS,Cav1 (L-type; subtype not specified); Cav2.2,Cav2.2,,,T042__Cav2.2__noBeta; T042_omega_agatoxin_IIIA__Cav2.2__noBeta
+T043,omega-agatoxin IIIB (omega-agatoxin-Aa3b),P81744,76,No direct coordinates retrieved,,toxin-alone / no-site complex hold,DONE_IN_PREDICTIONS,Cav1 (L-type; subtype not specified); Cav2.2,Cav2.2,,,T043__Cav2.2__noBeta
+T044,omega-agatoxin IIIC (Aa3c; sequence partly unresolved),P81745,43,No direct coordinates retrieved,,model-ready,TROUBLESHOOT_NOT_YET_RUN,Cav1 (L-type; subtype not specified); Cav2.2,,,,
+T045,omega-agatoxin IIID (Aa3d; sequence partly unresolved),P81746,37,No direct coordinates retrieved,,model-ready,TROUBLESHOOT_NOT_YET_RUN,Cav1 (L-type; subtype not specified); Cav2.2,,,,
+T046,omega-agatoxin IA (Aa1a; P15969),P15969,66,No direct coordinates retrieved,,model-ready,TROUBLESHOOT_NOT_YET_RUN,Cav1 (L-type; subtype not specified); Cav2.2,,,,
+T047,omega-agatoxin IB (Aa1b; P15970),P15970,36,No direct coordinates retrieved,,model-ready,TROUBLESHOOT_UNCONVERGED,Cav1 (L-type; subtype not specified); Cav2.2,,,,
+T048,omega-agatoxin IIA (Aa2a; P15971),P15971,28,No direct coordinates retrieved,,model-ready,TROUBLESHOOT_UNCONVERGED,Cav1 (L-type; subtype not specified); Cav2.2,,,,
+T049,SNX-482 (omega-theraphotoxin-Hg1a),P56854,41,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav2.2; Cav2.3,Cav2.1; Cav2.2; Cav2.3,,,T049__Cav2.1; T049__Cav2.2; T049__Cav2.3
+T050,"omega-grammotoxin SIA (GrTx SIA, omega-theraphotoxin-Gr1a)",P60590,36,Direct experimental coordinates reported,1KOZ (NMR),model-ready,DONE_IN_PREDICTIONS,Cav2.1; Cav2.2,Cav2.1; Cav2.2,,,T050__Cav2.1; T050__Cav2.2
+T052,omega-hexatoxin-Hv2a (omega-atracotoxin-Hv2a),P82852,45,Direct experimental coordinates reported,1G9P (NMR); 1HP3 (NMR),model-ready,DONE_IN_PREDICTIONS,Cav (subtype not specified),Cav2.2,,,T052__Cav2.2
+T053,omega-hexatoxin-Ar1a (P83580),P83580,37,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav HVA (subtype not specified); Cav3 (T-type; subtype not specified),,Cav3.1,,
+T054,omega-hexatoxin-Hv1b (P81595),P81595,37,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav HVA (subtype not specified); Cav3 (T-type; subtype not specified),,Cav3.1,,
+T055,omega-hexatoxin-Hi1a (P0C2L5),P0C2L5,36,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav HVA (subtype not specified); Cav3 (T-type; subtype not specified),,Cav3.1,,
+T056,omega-plectoxin Pt1a (PLTX-II),P34079,44,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav2 (subtype not specified),,Cav2.2,,
+T057,delta/omega-plectoxin-Pt1a,P0DL38,40,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav (subtype not specified),,Cav2.2,,
+T058,omega-ctenitoxin-Pn3a / PnTx3-4 / omega-phonetoxin-IIA (P81790; historical relationship disputed),P81790,76,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav2.1; Cav2.2; Cav2.3,Cav2.1; Cav2.2; Cav2.3,,,T058__Cav2.1; T058__Cav2.1__cav21_1817; T058__Cav2.1__noBeta; T058__Cav2.2__noBeta; T058__Cav2.3__noBeta
+T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),P81792,55,Direct experimental coordinates reported,8BWB (NMR),model-ready,DONE_IN_PREDICTIONS,Cav1.2; Cav2.1; Cav2.2; Cav2.3,Cav1.2; Cav2.1; Cav2.2; Cav2.3; Cav3.1,,,T059_Pn4a_PnTx3-6__Cav3.1; T059__Cav1.2; T059__Cav2.1__cav21_1817; T059__Cav2.1__noBeta; T059__Cav2.2__noBeta; T059__Cav2.3__noBeta; T059__Cav3.1
+T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),P81789,34,No direct coordinates retrieved,,sequence-gated; do not model,BLOCKED_SEQUENCE_OR_IDENTITY,Cav1 (L-type; subtype not specified); Cav2.1; Cav2.2; Cav2.3,,,,
+T062,omega-theraphotoxin-Ba1a (P85497),P85497,39,No direct coordinates retrieved,,model-ready,ACTIVE_QUICKWIN_2026-11-24,Cav (subtype not specified),,,Cav2.2,
+T063,omega-theraphotoxin-Ba1b (P85504),P85504,39,Direct experimental coordinates reported,2KGH (NMR),model-ready,DONE_IN_PREDICTIONS,Cav (subtype not specified),Cav2.2,,,T063__Cav2.2
+T064,omega-theraphotoxin-Avsp1a,P0DW96,36,Direct experimental coordinates reported,7LVN (NMR),model-ready,DONE_IN_PREDICTIONS,Cav3.1; Cav3.2; Cav3.3,Cav2.2; Cav3.1; Cav3.2; Cav3.3,,,T064__Cav2.2; T064__Cav3.1; T064__Cav3.2; T064__Cav3.3
+T065,"omega-theraphotoxin-Hs2a (Hs2a, 'Huwentoxin-V' related)",P61104,35,No direct coordinates retrieved,,model-ready,TROUBLESHOOT_NOT_YET_RUN,Cav (subtype not specified),,,,
+T066,Ectatomin component P49343 (Et1a; chain assignment unresolved),P49343,37,Direct experimental coordinates reported,1ECI (NMR),model-ready,DONE_IN_PREDICTIONS,Cav1.2,Cav1.2,,,T066__Cav1.2
+T067,Ectatomin component P49344 (Et1a; chain assignment unresolved),P49344,34,Direct experimental coordinates reported,1ECI (NMR),model-ready,DONE_IN_PREDICTIONS,Cav1.2,Cav1.2,,,T067__Cav1.2
+T068,omega-actinopoditoxin-Mb1a,P83588,39,No direct coordinates retrieved,,model-ready,TROUBLESHOOT_UNCONVERGED,Cav (subtype not specified),,,,
+T069,omega-filistatoxin-Kh1a (DW13.3),P60979,74,No direct coordinates retrieved,,topology-gated toxin-alone first,DONE_IN_PREDICTIONS,Cav1.2; Cav2.1; Cav2.2; Cav2.3; Cav3 (T-type; subtype not specified),Cav1.2,,,T069__Cav1.2
+T070,omega-segestritoxin-Sf1a (SNX-325),P58605,49,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav1.2; Cav2.1; Cav2.2,Cav1.2; Cav2.1; Cav2.2,,,T070__Cav1.2; T070__Cav2.1__cav21_1817; T070__Cav2.1__noBeta; T070__Cav2.2__noBeta
+T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),P83288,69,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav (subtype not specified),,Cav2.2,,
+T072,omega-phylotoxin-To1a (omega-Tbo-IT1),A0A0G3F8Z3,41,Direct experimental coordinates reported,2MYH (NMR),model-ready,DONE_IN_PREDICTIONS,Cav2 (subtype not specified),Cav2.2,,,T072__Cav2.2
+T073,Ptu1 (Peirates turpis),P58606,34,Direct experimental coordinates reported,1I26 (NMR),model-ready,DONE_IN_PREDICTIONS,Cav2.2,Cav2.2,,,T073__Cav2.2
+T074,Ado1 (P58608),P58608,35,Direct experimental coordinates reported,1LMR (NMR),model-ready,DONE_IN_PREDICTIONS,Cav2.1; Cav2.2,Cav2.1; Cav2.2,,,T074__Cav2.1; T074__Cav2.2__noBeta
+T075,Iob1 (P58609),P58609,36,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav2.1; Cav2.2,Cav2.1; Cav2.2,,,T075__Cav2.1; T075__Cav2.2; T075__Cav2.2__wave4
+T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",P58426,30,Direct experimental coordinates reported,1EMX (NMR),model-ready,DONE_IN_PREDICTIONS,Cav (subtype not specified),Cav2.2,,,T076__Cav2.2
+T077,omega-sparatoxin-Hv1b (AU5B; P61790),P61790,36,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav (subtype not specified),,Cav2.2,,
+T080,omega-lycotoxin-Am1a (Lsp-IA),P85079,47,No direct coordinates retrieved,,not promoted (atlas-only),ATLAS_ONLY_NOT_PROMOTED,Cav (subtype not specified),,,,
+T081,omega-theraphotoxin-Hh1a / Huwentoxin-X (HWTX-X),P68424,28,Direct experimental coordinates reported,1Y29 (NMR toxin alone),model-ready,DONE_IN_PREDICTIONS,Cav2.2,Cav2.2,,,T081__Cav2.2; T081__Cav2.2__noBeta
+T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),P83480,35,Direct experimental coordinates reported,2M9L (NMR),model-ready,DONE_IN_PREDICTIONS,Cav3.1; Cav3.2; Cav3.3,Cav3.1; Cav3.2; Cav3.3,,,37_bp1a_beta_omega_trtx_bp1a_bumba_pulcherrimaklaasi_protx_i_sequence__cav3.1; T082__Cav3.2; T082__Cav3.3
+T083,ProTx-II (beta/omega-TRTX-Tp2a),P83476,30,Direct experimental coordinates reported,"2N9T (NMR); 5O0U (X-ray, 0.99 Å); 5TCZ (NMR); 6MK4 (NMR)",model-ready,DONE_IN_PREDICTIONS,Cav1.2; Cav3.1; Cav3.2,Cav1.2; Cav3.1; Cav3.2,,,T083__Cav1.2__noBeta; T083__Cav3.1; T083__Cav3.2
+T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),P0DL72,34,Direct experimental coordinates reported,6MK5 (NMR),model-ready,DONE_IN_PREDICTIONS,Cav1.2; Cav2.1; Cav3.1; Cav3.2,Cav1.2; Cav2.1; Cav3.1; Cav3.2,,,T084__Cav1.2; T084__Cav2.1__cav21_1817; T084__Cav3.1; T084__Cav3.2
+T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",P0DQZ2,36,Direct experimental coordinates reported,8FEY (NMR),model-ready,DONE_IN_PREDICTIONS,Cav3.1; Cav3.2; Cav3.3,Cav3.1; Cav3.2; Cav3.3,,,T085__Cav3.1; T085__Cav3.2; T085__Cav3.3
+T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",P0DQO3,35,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav3.1; Cav3.2,Cav3.1; Cav3.2,,,T086__Cav3.1; T086__Cav3.2
+T087,Tap2a (mu/omega-TRTX-Tap2a),P0DQO4,33,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav3.1; Cav3.2,Cav3.1; Cav3.2,,,T087__Cav3.1; T087__Cav3.2
+T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",P0DPC2,34,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav3.1; Cav3.2; Cav3.3,Cav3.1; Cav3.2; Cav3.3,,,T088__Cav3.1; T088__Cav3.2; T088__Cav3.3
+T089,mu/omega-TRTX-Mb1a (P0DUC1),P0DUC1,38,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav3 (T-type; subtype not specified),,Cav3.1,,
+T090,mu/omega-TRTX-Mb1b (P0DUC2),P0DUC2,38,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav3 (T-type; subtype not specified),,Cav3.1,,
+T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",P0DL84,33,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav2.2,Cav1.3; Cav2.2; Cav3.1,,,T091__Cav1.3; T091__Cav2.2; T091__Cav3.1
+T092,beta-TRTX-Cm1a (CcoTx-I; P84507),P84507,33,Direct experimental coordinates reported,6BR0 (NMR),model-ready,DONE_IN_PREDICTIONS,Cav2.2; Cav3 (T-type; subtype not specified),Cav2.2; Cav3.1,,,T092__Cav2.2; T092__Cav3.1
+T093,beta-TRTX-Cm1b (CcoTx-II; P84508),P84508,33,Direct experimental coordinates reported,6BTV (NMR),model-ready,DONE_IN_PREDICTIONS,Cav2.2; Cav3 (T-type; subtype not specified),Cav2.2; Cav3.1,,,T093__Cav2.2; T093__Cav3.1
+T094,"Hs1a (huwentoxin-I, HWTX-I; mu/omega-TRTX-Hs1a)",P56676,33,Direct experimental coordinates reported,1QK6 (NMR),model-ready,DONE_IN_PREDICTIONS,Cav2.2; Cav3 (T-type; subtype not specified),Cav2.2; Cav3.1,,,T094__Cav2.2; T094__Cav3.1
+T095,Kurtoxin (Parabuthus transvaalicus),P58910,63,Direct experimental coordinates reported,1T1T (NMR),model-ready,DONE_IN_PREDICTIONS,Cav1 (L-type; subtype not specified); Cav3.1; Cav3.2; Cav3.3,Cav1.2; Cav3.1; Cav3.2; Cav3.3,,,T095__Cav1.2; T095__Cav3.1; T095__Cav3.2; T095__Cav3.3
+T096,Kurtoxin-like peptide (P0C5F0; I/II assignment unresolved),P0C5F0,62,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav3.1; Cav3.3,Cav3.1; Cav3.3,,,T096__Cav3.1; T096__Cav3.3
+T097,BmCa-1 (Mesobuthus martensii),Q8I6X9,37,No direct coordinates retrieved,,model-ready,TROUBLESHOOT_UNCONVERGED,Cav (subtype not specified),,,,
+T098,Maurocalcin (Scorpio palmatus),P60254,33,Direct experimental coordinates reported,1C6W (NMR),model-ready,DONE_IN_PREDICTIONS,Cav (subtype not specified),Cav2.2,,,T098__Cav2.2
+T099,Imperacalcin (imperatoxin A; Pandinus imperator),P59868,33,Direct experimental coordinates reported,1IE6 (NMR),model-ready,DONE_IN_PREDICTIONS,Cav (subtype not specified),Cav2.2,,,T099__Cav2.2
+T100,Hadrucalcin (Hoffmannihadrurus gertschi),B8QG00,35,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav (subtype not specified),,Cav2.2,,
+T101,Omega-scoloptoxin(13)-Ssm2a (Scolopendra mutilans),I6S390,54,No direct coordinates retrieved,,model-ready,TROUBLESHOOT_UNCONVERGED,Cav (subtype not specified),,,,
+T102,Omega-scoloptoxin(05)-Ssm1a (Scolopendra mutilans) - ACTIVATOR,I6R1R5,83,No direct coordinates retrieved,,model-ready,TROUBLESHOOT_UNCONVERGED,Cav (subtype not specified),,,,
+T103,Omega-scoloptoxin(15)-Ssd3c (P0DPT6),P0DPT6,53,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav (subtype not specified),,Cav2.2,,
+T104,Omega-scoloptoxin(10)-Ssd1b (P0DPV0),P0DPV0,78,No direct coordinates retrieved,,model-ready,TROUBLESHOOT_UNCONVERGED,Cav (subtype not specified),,,,
+T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),P0DM12,35,Direct experimental coordinates reported,5T4R,model-ready,DONE_IN_PREDICTIONS,Cav1.2; Cav1.3; Cav3.3,Cav1.2; Cav1.3; Cav3.1; Cav3.3,,,T106__Cav1.2; T106__Cav1.3; T106__Cav3.1; T106__Cav3.3
+T107,omega-buthitoxin-Hf1a (Hf1a; Hottentotta franzwerneri),P0DXZ7,10,No direct coordinates retrieved,,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav3.2; Cav3.3,,Cav3.3,,
+T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),P61408,29,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav3.1,Cav3.1,,,T108__Cav3.1
+T110,omega-theraphotoxin-Cc1a (omega-TRTX-Cc1a; Cc1a),D5J6X1,39,No direct coordinates retrieved,none found,model-ready,DONE_IN_PREDICTIONS,Cav1.2; Cav1.3,Cav1.2; Cav1.3,,,T110__Cav1.2; T110__Cav1.3
+T111,Glacontryphan-M (contryphan-M),P62903,36,Direct experimental coordinates reported,Published solution NMR structures in apo and Ca2+-bound states; no PDB identifier verified in this curation.,model-ready,SPECIAL_CHEMISTRY_T111,Cav1 (L-type; subtype not specified),,,,
+T112,pi-AnmTX Hcr 1b-2 (Hcr 1b-2),C0HL52,41,No direct coordinates retrieved,None found.,model-ready,DONE_IN_PREDICTIONS,Cav3.2; Cav3.3,Cav3.1; Cav3.2; Cav3.3,,,T112__Cav3.1; T112__Cav3.2; T112__Cav3.3
+T113,omega-conotoxin CVIE (CVIE),Q9N633,25,No direct coordinates retrieved,none found,model-ready,DONE_IN_PREDICTIONS,Cav2.2,Cav2.2,,,T113__Cav2.2
+T114,conotoxin Vr3a (Vr3a),H2BK78,21,No direct coordinates retrieved,none found,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav1.2; Cav2.2,,Cav2.2,,
+T115,omega-ctenitoxin-Pr1a (PRTx3-7; Tx3-7; PRTx17C3),P83911,43,No direct coordinates retrieved,none found,model-ready,DONE_IN_PREDICTIONS,Cav1 (L-type; subtype not specified); Cav2.1; Cav2.2; Cav2.3,Cav1.2; Cav2.1; Cav2.2; Cav2.3,,,T115__Cav1.2; T115__Cav2.1; T115__Cav2.2; T115__Cav2.3
+T116,omega-ctenitoxin-Pn1a (legacy synonym: Tx3-2; PnTx3-2),O76201,34,No direct coordinates retrieved,none found,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav1 (L-type; subtype not specified),,Cav1.2,,
+T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),not retrieved,39,No direct coordinates retrieved,none found,model-ready,DONE_IN_PREDICTIONS,Cav2.2,Cav2.2,,,T117__Cav2.2
+T118,omega-conotoxin RsXXVIA (original literature name: RsXXIVA),P0DL31,40,No direct coordinates retrieved,none found,topology-gated toxin-alone first,TROUBLESHOOT_NOT_YET_RUN,Cav2.2,,,,
+T119,CSTX-1 (omega-ctenitoxin-Cs1a),P81694,74,No direct coordinates retrieved,none found,model-ready,TROUBLESHOOT_UNCONVERGED,Cav1 (L-type; subtype not specified),,,,
+T120,kappa-LhTx-1 (k-LhTx-1),A0A8F4X4H7,32,No direct coordinates retrieved,none found,model-ready,ACTIVE_WAVE10_TEMPLATES,Cav1 (L-type; subtype not specified),,Cav1.2,,
+T123,macroconotoxin Mu8.1 (Conus mucronatus),P0DRC4,89,Direct experimental coordinates reported,7PX1; 7PX2; 8AMY (toxin alone),model-ready,DONE_IN_PREDICTIONS,Cav2.3,Cav2.3,,,T123__Cav2.3__noBeta
+T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,D2Y232,35,Direct experimental coordinates reported,1NIY (native); 1RYG (R29A); 1RYV (K27A),model-ready,DONE_IN_PREDICTIONS,Cav (native DRG total voltage-gated Ca current; subtype not specified),Cav2.2,,,T124__Cav2.2
+T125,HN-O38 (Haplopelma hainanum screen peptide; sequence pending),(no verified accession retrieved),0,No direct coordinates retrieved,None found.,sequence unresolved,BLOCKED_SEQUENCE_OR_IDENTITY,Cav (native DRG total voltage-gated Ca current; subtype not specified),,,,
+T128,omega-phonetoxin-IIA (PhTx-IIA; Pn3c per user; sequence unresolved),unresolved,0,No direct coordinates retrieved,,identity/sequence-gated; do not model,BLOCKED_SEQUENCE_OR_IDENTITY,Cav1 (L-type; subtype not specified); Cav2.2,,,,
+T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),P61409,31,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav3.1,Cav3.1,,,T129__Cav3.1
+T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),P61230,29,Direct experimental coordinates reported,"1V7F (NMR, toxin alone)",model-ready,DONE_IN_PREDICTIONS,Cav3.1,Cav3.1,,,T130__Cav3.1
+T131,Hanatoxin-1 (kappa-TRTX-Gr1a; HaTx1; Grammostola rosea),P56852,35,Direct experimental coordinates reported,1D1H (NMR),model-ready,DONE_IN_PREDICTIONS,Cav2.1,Cav2.1,,,T131__Cav2.1
+T132,Diapause-specific peptide (DSP; diapausin; Gastrophysa atrocyanea) - non-venom,Q8T0W8,41,Direct experimental coordinates reported,2E2F (NMR),model-ready,DONE_IN_PREDICTIONS,Cav2.2,Cav2.2,,,T132__Cav2.2
+T133,GsAF-II-like peptide (C-terminal-Trp variant; Cav1.2/L-type) - SEQUENCE UNRESOLVED,(none; related to P61409),0,No direct coordinates retrieved,,sequence unresolved,BLOCKED_SEQUENCE_OR_IDENTITY,Cav1.2,,,,
+T134,omega-TRTX-Ap2 (Acanthoscurria paulensis),P0DV31,42,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav2.1,Cav2.1,,,T134__Cav2.1
+T135,omega-TRTX-Ap3 (Acanthoscurria paulensis),P0DV32 (Ap3 chain 58-98),41,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav2.1,Cav2.1,,,T135__Cav2.1
+T136,omega-TRTX-Ap5 (Acanthoscurria paulensis),P0DV32 (Ap5 chain 58-103),46,No direct coordinates retrieved,,model-ready,DONE_IN_PREDICTIONS,Cav2.1,Cav2.1,,,T136__Cav2.1
+T154,BPP2 (Blarina paralytic peptide 2; Blarina brevicauda),(no UniProt accession),52,No direct coordinates retrieved,,model-ready,Toxin-first (de novo chain-A -> Cav3.2),Cav3.2,,,Cav3.2 (new 2026-11-26),
+T155,Omega-agatoxin-Aa5a (P0DL48),P0DL48,48,No direct coordinates retrieved,,model-ready,Toxin-first (chain-A SS triage C37-C43; subtype unspecified),Cav (subtype not specified),,,,
+T156,Omega-conotoxin-like Ac6.4 (P0C8V8),P0C8V8,25,No direct coordinates retrieved (MVIIA 7MIX/7VFU 80% template),,model-ready,NEW_2026-11-28_TO_QUEUE,Cav2.2,,,,
+T158,O1-conotoxin Tx6.7 (Conus textile),(no UniProt accession),31,No direct coordinates retrieved (muO-conotoxin family cousin MrVIB 1RMK),,model-ready,NEW_2026-11-28_TO_QUEUE,Cav1.2; Cav2.2,,,,

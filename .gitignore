@@ -1,0 +1,28 @@
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.mplconfig/
+
+# Large synced structures and raw predictions stay untracked;
+# keep small summary CSVs/manifests tracked if desired.
+outputs/v5/04_representatives/*.pdb
+outputs/v5/04_representatives/*.cif
+outputs/v5/05_figures/*.png
+outputs/v5/05_figures/*.pdf
+outputs/v5/05_figures/*.svg
+outputs/v5/08_flexpepdock/figures/*.png
+outputs/v5/08_flexpepdock/figures/*.pdf
+data/opm/*.pdb
+data/references/alpha2delta_full/*.pdb
+*.log
+*.err
+*.out
+
+# Heavy binary outputs (stored in ~/LabNotebook/26-12/CaV_Tox/)
+*.cxs
+*.mp4
+*.mov
+outputs/v5/04_representatives/*.pdb
+outputs/v5/07_chimerax_sessions/
+outputs/v5/08_movies/

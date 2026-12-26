@@ -1,0 +1,7 @@
+pdb_id,channel,channel_label,alpha1_chain,toxin_chain,toxin_id,short_label,resolution_A,v5_complex_id,toxin_name,site_class,hex_code,n_aligned_ca,opm_fit_rmsd_A,opm_x_A,opm_y_A,opm_z_A,opm_r_A,v5_medoid_xyz_A,delta_COM_vs_v5_A
+8WE8,Cav1.2,CaV1.2,A,B,T001,"T001 Calciseptine
+(CaV1.2, 8WE8)",2.9,T001__Cav1.2__onetemplate,Calciseptine,Allosteric,#cc5a8b,1235,5.27,-21.66,19.83,31.05,29.37,"(-16.9, 23.0, 31.52)",5.74
+7MIX,Cav2.2,CaV2.2,A,B,T014,"T014 MVIIA
+(CaV2.2, 7MIX)",3.0,T014__Cav2.2__onetemplate,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Pore,#2d1161,1327,0.0,-3.26,-0.15,27.08,3.26,"(-2.78, -0.27, 26.1)",1.09
+8X91,Cav2.1,CaV2.1,A,X,T016,"T016 MVIIC
+(CaV2.1, 8X91)",3.11,T016__Cav2.1__fixedD,omega-conotoxin MVIIC (SNX-230),Pore,#3d0f71,1303,3.69,-2.82,-0.53,27.4,2.87,"(-4.06, -0.26, 26.44)",1.59

@@ -1,0 +1,64 @@
+query_id,query_toxin,candidate_id,candidate_toxin,candidate_family,identity,query_coverage,aligned_length,length_delta,same_family,pdb,screen
+T042,omega-agatoxin IIIA (omega-agatoxin-Aa3a),T043,omega-agatoxin IIIB (omega-agatoxin-Aa3b),Type-III omega-agatoxin; 76-aa 12-Cys disulfide-rich peptide,0.868421052631579,1.0,76,0,True,,isoform-like screen
+T042,omega-agatoxin IIIA (omega-agatoxin-Aa3a),T045,omega-agatoxin IIID (Aa3d; sequence partly unresolved),ICK/knottin: ω-agatoxin (neurotoxin 04),0.8378378378378378,0.4868421052631579,37,39,False,,sequence neighbor
+T042,omega-agatoxin IIIA (omega-agatoxin-Aa3a),T044,omega-agatoxin IIIC (Aa3c; sequence partly unresolved),ICK/knottin,0.8372093023255814,0.5657894736842105,43,33,False,,sequence neighbor
+T043,omega-agatoxin IIIB (omega-agatoxin-Aa3b),T042,omega-agatoxin IIIA (omega-agatoxin-Aa3a),Type-III omega-agatoxin; 76-aa 12-Cys disulfide-rich peptide,0.868421052631579,1.0,76,0,True,,isoform-like screen
+T043,omega-agatoxin IIIB (omega-agatoxin-Aa3b),T044,omega-agatoxin IIIC (Aa3c; sequence partly unresolved),ICK/knottin,0.8837209302325582,0.5657894736842105,43,33,False,,sequence neighbor
+T043,omega-agatoxin IIIB (omega-agatoxin-Aa3b),T045,omega-agatoxin IIID (Aa3d; sequence partly unresolved),ICK/knottin: ω-agatoxin (neurotoxin 04),0.8108108108108109,0.4868421052631579,37,39,False,,sequence neighbor
+T049,SNX-482 (omega-theraphotoxin-Hg1a),T089,mu/omega-TRTX-Mb1a (P0DUC1),ICK/knottin,0.7105263157894737,0.926829268292683,38,3,True,,same-family relative
+T049,SNX-482 (omega-theraphotoxin-Hg1a),T090,mu/omega-TRTX-Mb1b (P0DUC2),ICK/knottin,0.7105263157894737,0.926829268292683,38,3,True,,same-family relative
+T049,SNX-482 (omega-theraphotoxin-Hg1a),T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",ICK/knottin,0.6,0.7317073170731707,30,5,True,8FEY (NMR),same-family relative
+T056,omega-plectoxin Pt1a (PLTX-II),T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",ICK/knottin,0.7058823529411765,0.38636363636363635,17,8,True,8FEY (NMR),same-family relative
+T056,omega-plectoxin Pt1a (PLTX-II),T058,omega-ctenitoxin-Pn3a / PnTx3-4 / omega-phonetoxin-IIA (P81790; historical relationship disputed),ICK/knottin,0.65,0.9090909090909091,40,32,True,,same-family relative
+T056,omega-plectoxin Pt1a (PLTX-II),T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),ICK/knottin,0.625,0.5454545454545454,24,10,True,6MK5 (NMR),same-family relative
+T057,delta/omega-plectoxin-Pt1a,T100,Hadrucalcin (Hoffmannihadrurus gertschi),ICK/knottin,0.6666666666666666,0.6,24,5,True,,same-family relative
+T057,delta/omega-plectoxin-Pt1a,T058,omega-ctenitoxin-Pn3a / PnTx3-4 / omega-phonetoxin-IIA (P81790; historical relationship disputed),ICK/knottin,0.6571428571428571,0.875,35,36,True,,same-family relative
+T057,delta/omega-plectoxin-Pt1a,T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),ICK/knottin,0.5925925925925926,0.675,27,6,True,,same-family relative
+T058,omega-ctenitoxin-Pn3a / PnTx3-4 / omega-phonetoxin-IIA (P81790; historical relationship disputed),T078,Purotoxin-1 (omicron-lycotoxin-Am1a; P86269),ICK/knottin,0.7142857142857143,0.3684210526315789,28,41,True,2KGU (NMR),same-family relative
+T058,omega-ctenitoxin-Pn3a / PnTx3-4 / omega-phonetoxin-IIA (P81790; historical relationship disputed),T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",ICK/knottin,0.6785714285714286,0.3684210526315789,28,46,True,1EMX (NMR),same-family relative
+T058,omega-ctenitoxin-Pn3a / PnTx3-4 / omega-phonetoxin-IIA (P81790; historical relationship disputed),T057,delta/omega-plectoxin-Pt1a,ICK/knottin,0.6571428571428571,0.4605263157894737,35,36,True,,same-family relative
+T070,omega-segestritoxin-Sf1a (SNX-325),T055,omega-hexatoxin-Hi1a (P0C2L5),ICK/knottin,0.75,0.40816326530612246,20,13,True,,same-family relative
+T070,omega-segestritoxin-Sf1a (SNX-325),T090,mu/omega-TRTX-Mb1b (P0DUC2),ICK/knottin,0.6666666666666666,0.5510204081632653,27,11,True,,same-family relative
+T070,omega-segestritoxin-Sf1a (SNX-325),T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",ICK/knottin,0.6666666666666666,0.42857142857142855,21,19,True,1EMX (NMR),same-family relative
+T080,omega-lycotoxin-Am1a (Lsp-IA),T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",ICK/knottin,0.6086956521739131,0.48936170212765956,23,17,True,1EMX (NMR),same-family relative
+T080,omega-lycotoxin-Am1a (Lsp-IA),T087,Tap2a (mu/omega-TRTX-Tap2a),ICK/knottin,0.5925925925925926,0.574468085106383,27,14,True,,same-family relative
+T080,omega-lycotoxin-Am1a (Lsp-IA),T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",ICK/knottin,0.5625,0.6808510638297872,32,1,True,1IVA (NMR); 1OAV (NMR); 1OAW (NMR); 2NDB (NMR),same-family relative
+T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),ICK/knottin,0.7419354838709677,0.8857142857142857,31,34,True,,same-family relative
+T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",ICK/knottin,0.7272727272727273,0.9428571428571428,33,2,True,,same-family relative
+T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",T092,beta-TRTX-Cm1a (CcoTx-I; P84507),ICK/knottin,0.7272727272727273,0.9428571428571428,33,2,True,6BR0 (NMR),same-family relative
+T087,Tap2a (mu/omega-TRTX-Tap2a),T065,"omega-theraphotoxin-Hs2a (Hs2a, 'Huwentoxin-V' related)",ICK/knottin,0.68,0.7575757575757576,25,38,True,,same-family relative
+T087,Tap2a (mu/omega-TRTX-Tap2a),T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",ICK/knottin,0.6296296296296297,0.8181818181818182,27,3,True,1EMX (NMR),same-family relative
+T087,Tap2a (mu/omega-TRTX-Tap2a),T080,omega-lycotoxin-Am1a (Lsp-IA),ICK/knottin,0.5925925925925926,0.8181818181818182,27,14,True,,same-family relative
+T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),ICK/knottin,0.7352941176470589,1.0,34,1,True,2M9L (NMR),same-family relative
+T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",T065,"omega-theraphotoxin-Hs2a (Hs2a, 'Huwentoxin-V' related)",ICK/knottin,0.7272727272727273,0.9705882352941176,33,37,True,,same-family relative
+T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",T050,"omega-grammotoxin SIA (GrTx SIA, omega-theraphotoxin-Gr1a)",ICK/knottin,0.6333333333333333,0.8823529411764706,30,2,True,1KOZ (NMR),same-family relative
+T096,Kurtoxin-like I / II (Parabuthus granulatus),T095,Kurtoxin (Parabuthus transvaalicus),Scorpion (calcin/ICK or other),0.9193548387096774,1.0,62,1,True,1T1T (NMR),isoform-like screen
+T096,Kurtoxin-like I / II (Parabuthus granulatus),T034,omega-conotoxin Bu8,ICK/knottin (O-superfamily conotoxin),0.7894736842105263,0.3064516129032258,19,37,False,5ZNU (NMR),sequence neighbor
+T096,Kurtoxin-like I / II (Parabuthus granulatus),T011,U1-poneritoxin-Ae1a (Ae1a; sometimes mislabelled poneratoxin),Ant (poneritoxin),0.7333333333333333,0.24193548387096775,15,46,False,2NBC (NMR),sequence neighbor
+T097,BmCa-1 (Mesobuthus martensii),T056,omega-plectoxin Pt1a (PLTX-II),ICK/knottin,0.6206896551724138,0.7837837837837838,29,7,True,,same-family relative
+T097,BmCa-1 (Mesobuthus martensii),T072,omega-phylotoxin-To1a (omega-Tbo-IT1),ICK/knottin,0.5925925925925926,0.7297297297297297,27,4,True,2MYH (NMR),same-family relative
+T097,BmCa-1 (Mesobuthus martensii),T065,"omega-theraphotoxin-Hs2a (Hs2a, 'Huwentoxin-V' related)",ICK/knottin,0.5882352941176471,0.918918918918919,34,34,True,,same-family relative
+T107,omega-buthitoxin-Hf1a (Hf1a; Hottentotta franzwerneri),T038,gamma-conotoxin PiVIIA,ICK/knottin (O-superfamily conotoxin),0.8888888888888888,0.9,9,15,False,,sequence neighbor
+T107,omega-buthitoxin-Hf1a (Hf1a; Hottentotta franzwerneri),T046,omega-agatoxin IA (Aa1a; P15969),ICK/knottin: ω-agatoxin (neurotoxin 04),0.875,0.8,8,62,False,,sequence neighbor
+T107,omega-buthitoxin-Hf1a (Hf1a; Hottentotta franzwerneri),T058,omega-ctenitoxin-Pn3a / PnTx3-4 / omega-phonetoxin-IIA (P81790; historical relationship disputed),ICK/knottin,0.875,0.8,8,66,False,,sequence neighbor
+T110,omega-theraphotoxin-Cc1a (omega-TRTX-Cc1a; Cc1a),T116,omega-ctenitoxin-Pn1a (legacy synonym: Tx3-2; PnTx3-2),"ICK; Phoneutria Tx3 family (omega-ctenitoxin); 8 Cys, 4 disulfides",0.8333333333333334,0.46153846153846156,18,5,False,none found,sequence neighbor
+T110,omega-theraphotoxin-Cc1a (omega-TRTX-Cc1a; Cc1a),T121,helothermine (HLTx; CRVP),"CRISP (CAP superfamily) protein; 223-aa mature chain, 16 Cys, 8 disulfides; NOT a normal peptide toxin",0.7575757575757576,0.8461538461538461,33,184,False,none found,sequence neighbor
+T110,omega-theraphotoxin-Cc1a (omega-TRTX-Cc1a; Cc1a),T112,pi-AnmTX Hcr 1b-2 (Hcr 1b-2),"APETx-like sea-anemone peptide, class 1b (3 disulfides; NOT canonical ShK/type-I; label ""APETx-like / ShK-adjacent"")",0.7222222222222222,0.46153846153846156,18,2,False,None found.,sequence neighbor
+T112,pi-AnmTX Hcr 1b-2 (Hcr 1b-2),T121,helothermine (HLTx; CRVP),"CRISP (CAP superfamily) protein; 223-aa mature chain, 16 Cys, 8 disulfides; NOT a normal peptide toxin",0.7894736842105263,0.926829268292683,38,182,False,none found,sequence neighbor
+T112,pi-AnmTX Hcr 1b-2 (Hcr 1b-2),T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),ICK knottin (ProTx-II homolog),0.6666666666666666,0.43902439024390244,18,10,False,,sequence neighbor
+T112,pi-AnmTX Hcr 1b-2 (Hcr 1b-2),T011,U1-poneritoxin-Ae1a (Ae1a; sometimes mislabelled poneratoxin),Ant (poneritoxin),0.6666666666666666,0.2926829268292683,12,25,False,2NBC (NMR),sequence neighbor
+T114,conotoxin Vr3a (Vr3a),T121,helothermine (HLTx; CRVP),"CRISP (CAP superfamily) protein; 223-aa mature chain, 16 Cys, 8 disulfides; NOT a normal peptide toxin",0.8947368421052632,0.9047619047619048,19,202,False,none found,sequence neighbor
+T114,conotoxin Vr3a (Vr3a),T105,Scolopendra dehaani toxin P0DPU1 (Ssd3c/Ssd1b/SSD976 mapping unresolved),CRISP/CAP protein (no canonical peptide; weak Cav evidence),0.8095238095238095,1.0,21,166,False,,sequence neighbor
+T114,conotoxin Vr3a (Vr3a),T035,omega-conotoxin Eu1.6,Conotoxin (other superfamily),0.75,0.5714285714285714,12,5,False,,sequence neighbor
+T115,omega-ctenitoxin-Pr1a (PRTx3-7; Tx3-7; PRTx17C3),T116,omega-ctenitoxin-Pn1a (legacy synonym: Tx3-2; PnTx3-2),"ICK; Phoneutria Tx3 family (omega-ctenitoxin); 8 Cys, 4 disulfides",0.8823529411764706,0.7906976744186046,34,9,True,none found,same-family relative
+T115,omega-ctenitoxin-Pr1a (PRTx3-7; Tx3-7; PRTx17C3),T113,omega-conotoxin CVIE (CVIE),"ICK; omega-conotoxin (O1-superfamily, pore blocker); 6 Cys, 3 disulfides",0.4583333333333333,0.5581395348837209,24,18,True,none found,sequence neighbor
+T115,omega-ctenitoxin-Pr1a (PRTx3-7; Tx3-7; PRTx17C3),T015,omega-conotoxin MVIIB,ICK/knottin (O-superfamily conotoxin),0.75,0.37209302325581395,16,18,False,,sequence neighbor
+T116,omega-ctenitoxin-Pn1a (legacy synonym: Tx3-2; PnTx3-2),T115,omega-ctenitoxin-Pr1a (PRTx3-7; Tx3-7; PRTx17C3),"ICK; Phoneutria Tx3 family (omega-ctenitoxin); 8 Cys, 4 disulfides",0.8823529411764706,1.0,34,9,True,none found,same-family relative
+T116,omega-ctenitoxin-Pn1a (legacy synonym: Tx3-2; PnTx3-2),T113,omega-conotoxin CVIE (CVIE),"ICK; omega-conotoxin (O1-superfamily, pore blocker); 6 Cys, 3 disulfides",0.5909090909090909,0.6470588235294118,22,9,True,none found,same-family relative
+T116,omega-ctenitoxin-Pn1a (legacy synonym: Tx3-2; PnTx3-2),T110,omega-theraphotoxin-Cc1a (omega-TRTX-Cc1a; Cc1a),ICK/knottin (tarantula; 39 residues; 3 disulfides),0.8333333333333334,0.5294117647058824,18,5,False,none found,sequence neighbor
+T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),T105,Scolopendra dehaani toxin P0DPU1 (Ssd3c/Ssd1b/SSD976 mapping unresolved),CRISP/CAP protein (no canonical peptide; weak Cav evidence),0.7297297297297297,0.9487179487179487,37,148,False,,sequence neighbor
+T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),T035,omega-conotoxin Eu1.6,Conotoxin (other superfamily),0.7142857142857143,0.358974358974359,14,23,False,,sequence neighbor
+T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),T134,omega-TRTX-Ap2 (Acanthoscurria paulensis),ICK knottin (omega-theraphotoxin-like),0.6666666666666666,1.0,39,3,False,,sequence neighbor
+T119,CSTX-1 (omega-ctenitoxin-Cs1a),T020,omega-conotoxin SVIA,ICK/knottin (O-superfamily conotoxin),0.7142857142857143,0.28378378378378377,21,50,False,,sequence neighbor
+T119,CSTX-1 (omega-ctenitoxin-Cs1a),T029,omega-conotoxin PnVIA,ICK/knottin (O-superfamily conotoxin),0.7142857142857143,0.28378378378378377,21,43,False,,sequence neighbor
+T119,CSTX-1 (omega-ctenitoxin-Cs1a),T035,omega-conotoxin Eu1.6,Conotoxin (other superfamily),0.6875,0.21621621621621623,16,58,False,,sequence neighbor

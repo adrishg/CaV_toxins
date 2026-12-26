@@ -1,0 +1,23 @@
+{
+  "n_converged_toxins_evaluated": 60,
+  "n_10ch_offtarget_pairs": 492,
+  "n_labeled_active": 15,
+  "n_labeled_inactive": 10,
+  "n_uncurated_unknowns": 465,
+  "mode1_biophys_roc_auc": 0.607,
+  "mode1_loto_logreg_roc_auc": 0.487,
+  "mode1_combined_loto_roc_auc": 0.58,
+  "mode1_feature_weights_std": {
+    "persistent_chemistry_score": 0.044,
+    "critical_contact_score": 0.016,
+    "mapped_contact_fraction": -0.013,
+    "charge_flip_frac": -0.076,
+    "gap_frac": 0.013,
+    "a2d_steric_blocked": 0.122,
+    "same_family": 0.146
+  },
+  "mode2_n_paired_contrasts": 226,
+  "mode2_n_directional_benchmarks": 45,
+  "mode2_exact_call_accuracy": 0.644,
+  "mode2_sign_accuracy": 0.733
+}

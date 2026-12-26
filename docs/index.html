@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Human CaV Peptide Toxin Structural Atlas</title>
+  <link rel="stylesheet" href="css/styles.css?v=20261212b" />
+  <script src="vendor/3Dmol-min.js"></script>
+</head>
+<body>
+  <!-- Centered Editorial Masthead & Menu Below Title -->
+  <header class="atlas-header">
+    <div class="header-inner">
+      <div class="header-top-bar">
+        <div class="header-kicker-left">Structural atlas · Preview</div>
+        <div class="header-actions">
+          <button type="button" id="btn-download-csv-top" class="btn-header" title="Export currently filtered table rows to CSV">
+            Export CSV
+          </button>
+          <button type="button" id="btn-reset-all" class="btn-header" title="Reset filters and camera to default Extracellular (+z) UP view">
+            Reset View
+          </button>
+        </div>
+      </div>
+
+      <div class="header-center">
+        <div class="atlas-logo-mark" aria-hidden="true" title="Logo placeholder">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="14" cy="14" r="11.5" stroke="#18181b" stroke-width="1.4" stroke-dasharray="3 2.5"/>
+            <circle cx="14" cy="14" r="5" fill="#721f81" fill-opacity="0.16" stroke="#721f81" stroke-width="1.5"/>
+            <circle cx="21" cy="9" r="2.6" fill="#0D6E7A"/>
+            <circle cx="8" cy="19" r="2.2" fill="#f1605d"/>
+          </svg>
+        </div>
+        <h1 class="atlas-title">Human Ca<sub>V</sub> Peptide Toxin Structural Atlas</h1>
+        <p class="atlas-subtitle">
+          Membrane-oriented 3D complexes (<em>z</em> = ±15 Å bilayer) ·
+          Boltz-2 convergence &amp; Rosetta FlexPepDock refinement across Ca<sub>V</sub>1.1–3.3
+        </p>
+
+        <nav class="view-nav view-nav-centered" aria-label="Primary Views">
+          <button type="button" class="nav-tab active" id="nav-tab-overview" data-view="overview">Overview</button>
+          <button type="button" class="nav-tab" id="nav-tab-explorer" data-view="explorer">3D Explorer</button>
+          <button type="button" class="nav-tab" id="nav-tab-taxonomy" data-view="taxonomy">Taxonomy</button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 1: MAIN OVERVIEW PAGE                                            -->
+  <!-- ===================================================================== -->
+  <section id="view-overview" class="overview-container">
+    <div class="overview-hero card">
+      <div class="overview-hero-body">
+        <div class="overview-eyebrow">Human Ca<sub>V</sub>1.1–3.3 × Curated Venom Peptide Atlas</div>
+        <h2 class="overview-heading">
+          A unified 3D structural framework for voltage-gated calcium channel pharmacology
+        </h2>
+        <p class="overview-lead">
+          Explore 158 Stage-1 converged representatives and 112 Stage-2 FlexPepDock-refined toxin–channel poses across all ten human
+          Ca<sub>V</sub>1.1–3.3 isoforms. Every complex is oriented in a shared membrane frame (<em>z</em> = ±15 Å hydrophobic boundaries),
+          enabling direct visual comparison of pore blockade, VSD switching, α<sub>2</sub>δ steric selectivity, and membrane-inserting toxin loops.
+        </p>
+        <div class="overview-cta-row">
+          <button type="button" class="btn-launch-primary" id="btn-launch-explorer">
+            Open Interactive 3D Explorer &rarr;
+          </button>
+          <a href="#hf-placeholder" class="btn-header" id="btn-hf-placeholder" title="Full 534-complex Boltz-2 ensembles repository (link placeholder)">
+            HuggingFace Full Ensembles (Coming Soon)
+          </a>
+          <div class="overview-palette-legend">
+            <span class="pal-chip"><i class="hud-dot" style="background:#3B66B2;"></i>Ca<sub>V</sub>1</span>
+            <span class="pal-chip"><i class="hud-dot" style="background:#0D6E7A;"></i>Ca<sub>V</sub>2</span>
+            <span class="pal-chip"><i class="hud-dot" style="background:#1A7A58;"></i>Ca<sub>V</sub>3</span>
+            <span class="pal-chip"><i class="hud-dot" style="background:#721f81;"></i>Toxin (Pastel-Magma)</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="overview-funnel-grid">
+        <button type="button" class="funnel-step" data-ov-tier="catalog">
+          <div class="funnel-num">01 · CATALOG</div>
+          <div class="funnel-title">Curated Active Toxins</div>
+          <div class="funnel-stat">205 active toxins</div>
+          <div class="funnel-desc">145 mammalian · 39 insect · 21 held · 99.5% SS · 31.7% PTMs</div>
+        </button>
+        <div class="funnel-step funnel-static">
+          <div class="funnel-num">02 · BOLTZ-2 (HUGGINGFACE)</div>
+          <div class="funnel-title">Proposed Complex Models</div>
+          <div class="funnel-stat">534 complexes</div>
+          <div class="funnel-desc">159 unique toxins (154 active) · full multi-seed ensembles on HuggingFace</div>
+        </div>
+        <button type="button" class="funnel-step" data-ov-tier="stage1">
+          <div class="funnel-num">03 · STAGE 1 (IN 3D EXPLORER)</div>
+          <div class="funnel-title">Boltz-2 Converged</div>
+          <div class="funnel-stat">151 complexes · 158 representatives</div>
+          <div class="funnel-desc">140 dominant + 11 bimodal · disulfide, topology &amp; clash QC</div>
+        </button>
+        <button type="button" class="funnel-step" data-ov-tier="stage2">
+          <div class="funnel-num">04 · STAGE 2 (IN 3D EXPLORER)</div>
+          <div class="funnel-title">FlexPepDock Refined</div>
+          <div class="funnel-stat">106 complexes · 112 poses</div>
+          <div class="funnel-desc">76 strong (&le; -40.0 REU) · 66 unique toxins (64 active)</div>
+        </button>
+      </div>
+    </div>
+
+    <div class="overview-section-header">
+      <div>
+        <h3 class="overview-section-title">Featured Structural Stories</h3>
+        <p class="overview-section-sub">Select any manuscript spotlight to launch directly into its 3D scene, overlays, and bilayer frame</p>
+      </div>
+    </div>
+
+    <div class="overview-spotlights-grid" id="overview-spotlights-grid">
+      <!-- Populated dynamically from atlas_index.json -->
+    </div>
+
+    <div class="card overview-refs-card" id="hf-placeholder">
+      <div class="overview-refs-grid">
+        <div>
+          <h4 class="overview-refs-title">Data Hosting &amp; Repository Scope</h4>
+          <p class="overview-refs-text">
+            This portal hosts the <strong>Stage-1 converged representatives (158)</strong> and
+            <strong>Stage-2 FlexPepDock refined poses (112)</strong>. Full multi-seed Boltz-2 ensembles across all 534 modeled complexes
+            will be archived on <strong>HuggingFace Datasets</strong> upon manuscript submission.
+          </p>
+        </div>
+        <div>
+          <h4 class="overview-refs-title">Key Structural &amp; Methodological References</h4>
+          <ul class="overview-refs-list">
+            <li><strong>Membrane Frame:</strong> Human Ca<sub>V</sub>1.2 (PDB <code>8FD7</code>, <em>z</em> = ±15 Å bilayer) &amp; Ca<sub>V</sub>3.3 (PDB <code>7WLL</code>).</li>
+            <li><strong>Co-folding &amp; Docking:</strong> Boltz-2 multi-seed structure prediction + Rosetta FlexPepDock refinement.</li>
+            <li><strong>Cryo-EM Benchmarks:</strong> Ca<sub>V</sub>1.2 + Calciseptine (PDB <code>8WE8</code>), Ca<sub>V</sub>2.2 + ω-MVIIA (PDB <code>7MIX</code>), Ca<sub>V</sub>3.1 + ProTx-II.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 2: INTERACTIVE 3D EXPLORER                                       -->
+  <!-- ===================================================================== -->
+  <div id="view-explorer" style="display:none;">
+    <!-- 1-Click Reviewer Spotlight Presets Bar -->
+    <section class="spotlight-bar" aria-label="Reviewer Spotlight Presets">
+      <div class="spotlight-inner" id="spotlight-bar-pills">
+        <span class="spotlight-label">Spotlights</span>
+        <!-- Populated dynamically from atlas_index.json -->
+      </div>
+    </section>
+
+    <!-- Main Interactive Workspace -->
+    <main class="workspace-container">
+      <!-- Top Row: 3D Viewport (Left) + Detail Inspector (Right) -->
+      <div class="workspace-top">
+        <!-- Interactive 3D Viewport Card -->
+        <section class="card viewer-card" aria-label="Interactive 3D Complex Viewer">
+          <div class="story-banner" id="story-banner">
+            <div>
+              <div class="story-title" id="story-title"></div>
+              <div class="story-text" id="story-text"></div>
+            </div>
+            <button type="button" class="story-close" id="story-close" title="Dismiss spotlight note">&times;</button>
+          </div>
+
+          <div class="viewport-header">
+            <div class="viewport-pose-title">
+              <span class="toxin-swatch-lg" id="vp-swatch"></span>
+              <div>
+                <div class="viewport-heading-text" id="vp-title">Loading structure...</div>
+                <div class="viewport-subheading-text" id="vp-subtitle">Membrane-oriented 3D Complex</div>
+              </div>
+            </div>
+            <div id="vp-badges" class="vp-badges"></div>
+          </div>
+
+          <div class="viewport-toolbar">
+            <div class="toolbar-row">
+              <div class="tool-group" role="group" aria-label="Channel Coloring">
+                <span class="tool-group-label">α1 Color</span>
+                <button type="button" class="btn-tool active" data-ch-style="neutral">Neutral</button>
+                <button type="button" class="btn-tool" data-ch-style="domains">Pore vs VSD</button>
+                <button type="button" class="btn-tool" data-ch-style="repeats">Repeats I–IV</button>
+              </div>
+
+              <div class="tool-divider"></div>
+
+              <button type="button" class="btn-toggle" id="btn-toggle-surface" title="Toggle translucent molecular surface on CaV alpha1">
+                α1 Surface
+              </button>
+              <button type="button" class="btn-toggle active" id="btn-toggle-a2d" title="Show or hide auxiliary alpha2delta subunit when present">
+                α2δ
+              </button>
+              <button type="button" class="btn-toggle" id="btn-toggle-contacts" title="Highlight < 4.5 A toxin paratope and channel epitope contacts (heteroatom colors)">
+                Contacts (&lt;4.5 Å)
+              </button>
+              <button type="button" class="btn-toggle active" id="btn-toggle-membrane" title="Toggle hydrophobic membrane planes at z = +15 A and z = -15 A">
+                Bilayer (±15 Å)
+              </button>
+
+              <div class="tool-group camera-group" role="group" aria-label="Camera Orientation">
+                <span class="tool-group-label">View</span>
+                <button type="button" class="btn-tool" id="btn-view-side" title="Extracellular (+z) up, Intracellular (-z) down">Side (+z up)</button>
+                <button type="button" class="btn-tool" id="btn-view-top" title="Look down pore axis from extracellular side">Top</button>
+                <button type="button" class="btn-tool" id="btn-view-toxin" title="Zoom to toxin">Toxin</button>
+                <button type="button" class="btn-tool" id="btn-snapshot" title="Download the current 3D view as PNG">PNG</button>
+                <button type="button" class="btn-tool" id="btn-copy-link" title="Copy a link that opens this exact pose">Copy link</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="viewer-stage-wrap">
+            <div id="mol-viewer"></div>
+            <div class="viewer-loading" id="viewer-loading">Decompressing 3D coordinates...</div>
+            <div class="viewer-hud-legend" id="viewer-legend"></div>
+            <div class="viewer-hud-coords" id="viewer-coords">COM: (0.0, 0.0, 0.0) Å</div>
+          </div>
+
+          <!-- Multi-Channel Isoform & Benchmark Superposition Bar -->
+          <div class="overlay-strip" id="overlay-strip">
+            <span class="overlay-strip-title">Overlay Isoforms</span>
+            <div id="overlay-chips" class="overlay-chips"></div>
+          </div>
+        </section>
+
+        <!-- Detail Inspector Panel -->
+        <aside class="card inspector-card" aria-label="Pose and Toxin Detail Inspector">
+          <div class="inspector-header">
+            <div class="inspector-top">
+              <div class="inspector-title-wrap">
+                <h2 class="inspector-title" id="insp-title">
+                  <span class="toxin-swatch-lg" id="insp-swatch"></span>
+                  <span id="insp-name">Select a pose</span>
+                </h2>
+                <div class="inspector-meta-line" id="insp-meta"></div>
+              </div>
+              <span class="badge badge-strong" id="insp-evidence-badge" style="display:none;">Tier A</span>
+            </div>
+
+            <div class="inspector-actions">
+              <button type="button" class="btn-action" id="btn-download-pdb">
+                Download PDB
+              </button>
+              <button type="button" class="btn-action secondary" id="btn-overlay-all-isoforms" style="display:none;">
+                Toggle All Isoforms
+              </button>
+            </div>
+          </div>
+
+          <div class="inspector-scroll-body">
+            <!-- Quantitative Metrics Grid -->
+            <div class="metrics-grid" id="insp-metrics-grid">
+              <div class="metric-box">
+                <div class="metric-label">FlexPepDock I_sc</div>
+                <div class="metric-value" id="m-isc">--</div>
+                <div class="metric-note" id="m-isc-note">med10 REU</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-label">Interface RMSD</div>
+                <div class="metric-value" id="m-rmsbb">--</div>
+                <div class="metric-note" id="m-rmsbb-note">med10 rmsBB_if (Å)</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-label">Buried Surface</div>
+                <div class="metric-value" id="m-bsa">--</div>
+                <div class="metric-note" id="m-bsa-note">med10 I_bsa (Å²)</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-label">Boltz-2 ipTM</div>
+                <div class="metric-value" id="m-iptm">--</div>
+                <div class="metric-note" id="m-iptm-note">interface pTM</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-label">Stage-1 Cluster</div>
+                <div class="metric-value" id="m-cfrac">--</div>
+                <div class="metric-note" id="m-cfrac-note">retained fraction</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-label">Min Toxin z</div>
+                <div class="metric-value" id="m-minz">--</div>
+                <div class="metric-note" id="m-minz-note">bilayer = ±15.0 Å</div>
+              </div>
+            </div>
+
+            <!-- Mature Sequence, Disulfides, PTMs & Paratope Map -->
+            <div class="inspector-section">
+              <div class="section-header">
+                <h3 class="section-title">Toxin Sequence, Disulfides &amp; Paratope</h3>
+                <div class="seq-legend">
+                  <span><i class="hud-dot" style="background:#fef3c7; border-color:#d99b00;"></i>Cys SS</span>
+                  <span><i class="hud-dot" style="background:#f3e8ff; border-color:#721f81;"></i>&lt;4.5 Å Contact</span>
+                  <span><i class="hud-dot" style="background:#0d9488; height:4px;"></i>z &lt; +15 Å</span>
+                </div>
+              </div>
+              <div class="seq-tiles" id="insp-seq-tiles"></div>
+              <div class="disulfide-strip" id="insp-disulfide-strip"></div>
+
+              <div class="meta-kv-list" id="insp-curated-kv"></div>
+            </div>
+
+            <!-- Interactive Residue Contact Network Table -->
+            <div class="inspector-section">
+              <div class="section-header">
+                <h3 class="section-title" id="contacts-section-title">Residue Contact Network (&lt; 4.5 Å)</h3>
+                <button type="button" class="btn-tool" id="btn-clear-contact-zoom" style="display:none;">
+                  Clear Pair Zoom
+                </button>
+              </div>
+              <div id="insp-contacts-container"></div>
+            </div>
+
+            <!-- Curated Literature References -->
+            <div class="inspector-section" id="insp-refs-section" style="display:none;">
+              <div class="section-header">
+                <h3 class="section-title" id="refs-section-title">Literature References (PubMed)</h3>
+              </div>
+              <div id="insp-refs-list" class="refs-list"></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Relational Explorer Panel (Cross-channel & Same-site connections) -->
+      <section class="card relational-section" aria-label="Relational Connections">
+        <div class="relational-header">
+          <div>
+            <h3 class="relational-title">Relational Explorer</h3>
+            <div class="relational-sub" id="relational-subtitle">Select a pose to explore cross-channel and shared-site relationships</div>
+          </div>
+        </div>
+        <div class="relational-grid" id="relational-panel-grid"></div>
+      </section>
+
+      <!-- Bottom Row: Full-Width Filterable Master Atlas Table -->
+      <section class="card workspace-table-section" aria-label="Filterable Master Atlas Table">
+        <div class="table-controls">
+          <div class="table-controls-top">
+            <div class="tier-tabs" id="tier-tabs">
+              <button type="button" class="tier-tab" data-tier="strong">Stage 2 Strong (76)</button>
+              <button type="button" class="tier-tab active" data-tier="stage2">Stage 2 Refined (112)</button>
+              <button type="button" class="tier-tab" data-tier="stage1">Stage 1 Converged (158)</button>
+              <button type="button" class="tier-tab" data-tier="catalog">Full Active Catalog (205)</button>
+            </div>
+            <div class="table-status-bar">
+              <span id="table-count-label">Showing 112 poses</span>
+              <span class="status-sep">·</span>
+              <span id="table-mode-hint">Click any row to load in 3D viewer and inspect contacts</span>
+            </div>
+          </div>
+
+          <div class="filter-grid filter-grid-6">
+            <input
+              type="search"
+              id="search-input"
+              class="input-search"
+              placeholder="Search T###, toxin name, organism, channel, site, UniProt..."
+              aria-label="Search atlas"
+            />
+            <select id="filter-channel" class="select-filter" aria-label="Filter by Channel Family or Isoform">
+              <option value="ALL">All Channels (CaV1–3)</option>
+              <option value="FAM:Cav1">CaV1 Family (1.1–1.4)</option>
+              <option value="FAM:Cav2">CaV2 Family (2.1–2.3)</option>
+              <option value="FAM:Cav3">CaV3 Family (3.1–3.3)</option>
+              <option value="Cav1.1">CaV1.1</option>
+              <option value="Cav1.2">CaV1.2</option>
+              <option value="Cav1.3">CaV1.3</option>
+              <option value="Cav1.4">CaV1.4</option>
+              <option value="Cav2.1">CaV2.1</option>
+              <option value="Cav2.2">CaV2.2</option>
+              <option value="Cav2.3">CaV2.3</option>
+              <option value="Cav3.1">CaV3.1</option>
+              <option value="Cav3.2">CaV3.2</option>
+              <option value="Cav3.3">CaV3.3</option>
+            </select>
+
+            <select id="filter-site" class="select-filter" aria-label="Filter by Canonical Binding Site">
+              <option value="ALL">All Binding Sites</option>
+              <option value="Pore">Pore</option>
+              <option value="Pore-shoulder">Pore-shoulder</option>
+              <option value="VSD-I">VSD-I</option>
+              <option value="VSD-II">VSD-II</option>
+              <option value="VSD-III">VSD-III</option>
+              <option value="VSD-IV">VSD-IV</option>
+            </select>
+
+            <select id="filter-scaffold" class="select-filter" aria-label="Filter by Toxin Scaffold or Fold">
+              <option value="ALL">All Scaffolds / Folds</option>
+              <option value="Spider ICK">Spider ICK</option>
+              <option value="Conotoxin">Conotoxin</option>
+              <option value="3FTx">3FTx</option>
+              <option value="Scorpion">Scorpion</option>
+              <option value="Kunitz/Other">Kunitz/Other</option>
+            </select>
+
+            <select id="filter-animal" class="select-filter" aria-label="Filter by Venom Animal Group">
+              <option value="ALL">All Animals</option>
+              <option value="Spider">Spider</option>
+              <option value="Cone snail">Cone snail</option>
+              <option value="Snake">Snake</option>
+              <option value="Scorpion">Scorpion</option>
+              <option value="Other">Other</option>
+            </select>
+
+            <button type="button" id="btn-download-csv" class="btn-action secondary" title="Download filtered rows as CSV">
+              Export CSV
+            </button>
+          </div>
+        </div>
+
+        <div class="atlas-table-wrap">
+          <table class="atlas-table" id="atlas-table">
+            <thead id="atlas-thead"></thead>
+            <tbody id="atlas-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- VIEW 3: DYNAMIC TAXONOMIC TREE & CATALOG VIEWER                       -->
+  <!-- ===================================================================== -->
+  <section id="view-taxonomy" class="overview-container" style="display:none;">
+    <div class="overview-section-header">
+      <div>
+        <h3 class="overview-section-title">Human Ca<sub>V</sub>1.1–3.3 Channel Phylogenetic Tree</h3>
+        <p class="overview-section-sub">Hover or click any of the 10 channel isoforms to inspect its converged Stage-2 / Stage-1 poses and binding sites</p>
+      </div>
+    </div>
+
+    <div class="card tax-tree-shell">
+      <div class="tax-tree-canvas" id="taxonomy-channel-tree"></div>
+      <div class="tax-tree-drawer" id="taxonomy-channel-drawer">
+        <div class="empty-notice">Hover or click any Ca<sub>V</sub> channel node to explore its converged poses.</div>
+      </div>
+    </div>
+
+    <div class="overview-section-header" style="margin-top:28px;">
+      <div>
+        <h3 class="overview-section-title">Toxin Taxonomy by Animal &amp; Fold (205 Active Catalog)</h3>
+        <p class="overview-section-sub">Filter by animal clade or venom scaffold; click any converged toxin chip to open its 3D complex</p>
+      </div>
+      <div class="tax-animal-pills" id="tax-animal-pills">
+        <button type="button" class="tier-tab active" data-tax-animal="ALL">All Animals (205)</button>
+        <button type="button" class="tier-tab" data-tax-animal="Spider">Spiders</button>
+        <button type="button" class="tier-tab" data-tax-animal="Cone snail">Cone snails</button>
+        <button type="button" class="tier-tab" data-tax-animal="Snake">Snakes</button>
+        <button type="button" class="tier-tab" data-tax-animal="Scorpion">Scorpions</button>
+        <button type="button" class="tier-tab" data-tax-animal="Other">Other</button>
+      </div>
+    </div>
+    <div id="taxonomy-toxins-grid" class="tax-toxins-grid"></div>
+  </section>
+
+  <script src="js/app.js?v=20261212a"></script>
+</body>
+</html>

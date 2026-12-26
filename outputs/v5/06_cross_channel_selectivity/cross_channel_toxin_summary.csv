@@ -1,0 +1,90 @@
+toxin_id,toxin_name,site_class,evidence_tier,n_channels_modeled,n_channels_converged,has_site_switch_flag,has_same_pose_pair,has_unconv_seed_match,channel_breakdown
+T095,Kurtoxin (Parabuthus transvaalicus),VSD,C — functional mechanism; site unresolved,8,6,1,1,1,Cav1.1:CONV:Pore | Cav1.2:unconv(1):Pore-shoulder | Cav1.3:CONV:Pore-shoulder | Cav1.4:CONV:Pore | Cav2.2:CONV:Pore-shoulder | Cav3.1:CONV:VSD-IV | Cav3.2:unconv(18):Pore | Cav3.3:CONV:Pore
+T009,Poecitoxin-1a (PecTx-1a),Undefined/other,"E — unresolved, mixed, or indirect",5,4,1,1,1,Cav1.1:CONV:VSD-IV | Cav1.2:CONV:Pore-shoulder | Cav1.3:CONV:Pore-shoulder | Cav1.4:CONV:Pore-shoulder | Cav2.2:unconv(3):Pore-shoulder
+T082,ProTx-I (beta/omega-TRTX-Tp1a; Thrixopelma pruriens),VSD,B — CaV site mapping,6,4,1,1,1,Cav1.2:unconv(3):Pore-shoulder | Cav2.2:CONV:Pore-shoulder | Cav2.3:unconv(7):Pore-shoulder | Cav3.1:CONV:VSD-I | Cav3.2:CONV:VSD-I | Cav3.3:CONV:VSD-I
+T091,"Cd1a (beta-TRTX-Cd1a, Ceratogyrus darlingi)",Allosteric,B — CaV site mapping,5,4,1,1,0,Cav1.3:0ret:Intracellular | Cav2.2:CONV:VSD-IV | Cav3.1:CONV:VSD-I | Cav3.2:CONV:VSD-I | Cav3.3:CONV:VSD-I
+T093,beta-TRTX-Cm1b (CcoTx-II; P84508),Undefined/other,"E — unresolved, mixed, or indirect",4,4,1,1,0,Cav2.2:CONV:VSD-IV | Cav3.1:CONV:VSD-I | Cav3.2:CONV:VSD-I | Cav3.3:CONV:VSD-I
+T106,mu-theraphotoxin-Pn3a (Pn3a; Pamphobeteus nigricolor),VSD,B — CaV site mapping,7,4,1,1,1,Cav1.1:unconv(10):Pore-shoulder | Cav1.2:unconv(8):VSD-IV | Cav1.3:CONV:Pore-shoulder | Cav1.4:CONV:VSD-IV | Cav3.1:CONV:VSD-I | Cav3.2:unconv(2):VSD-I | Cav3.3:CONV:VSD-I
+T054,omega-hexatoxin-Hv1b (P81595),Undefined/other,"E — unresolved, mixed, or indirect",5,3,1,0,0,Cav1.2:unconv(10):Pore | Cav2.2:CONV:VSD-IV | Cav3.1:CONV:Pore-shoulder | Cav3.2:unconv(19):Pore | Cav3.3:CONV:Pore
+T083,ProTx-II (beta/omega-TRTX-Tp2a),VSD,B — CaV site mapping,4,3,1,1,0,Cav1.2:unconv(20):Pore-shoulder | Cav3.1:CONV:VSD-III | Cav3.2:CONV:VSD-I | Cav3.3:CONV:VSD-I
+T085,"Pmu1a (mu/omega-TRTX-Pmu1a, Pterinochilus murinus)",VSD,C — functional mechanism; site unresolved,3,3,1,1,0,Cav3.1:CONV:Pore | Cav3.2:CONV:VSD-IV | Cav3.3:CONV:VSD-I
+T110,omega-theraphotoxin-Cc1a (omega-TRTX-Cc1a; Cc1a),Undefined/other,"E — unresolved, mixed, or indirect",4,3,1,0,0,Cav1.1:unconv(1):VSD-I | Cav1.2:CONV:Pore-shoulder | Cav1.3:CONV:VSD-II | Cav1.4:CONV:VSD-IV
+T130,PaTx-1 (phrixotoxin-1; kappa-TRTX-Ps1a; Paraphysa/Phrixotrichus auratus),VSD,B — CaV site mapping,3,3,1,1,0,Cav3.1:CONV:VSD-I | Cav3.2:CONV:VSD-II | Cav3.3:CONV:VSD-I
+T089,mu/omega-TRTX-Mb1a (P0DUC1),Undefined/other,"E — unresolved, mixed, or indirect",3,2,1,0,0,Cav3.1:CONV:VSD-IV | Cav3.2:unconv(2):Pore-shoulder | Cav3.3:CONV:VSD-I
+T171,nan,Undefined/other,nan,3,2,1,0,0,Cav2.1:CONV:Pore-shoulder | Cav2.2:unconv(5):Pore-shoulder | Cav2.3:CONV:VSD-II
+T059,omega-ctenitoxin-Pn4a / PnTx3-6 / Phalpha1beta (CTK 01512-2),Undefined/other,"E — unresolved, mixed, or indirect",8,5,0,1,1,Cav1.1:CONV:Pore-shoulder | Cav1.2:CONV:Pore-shoulder | Cav1.3:CONV:Pore-shoulder | Cav1.4:unconv(6):Pore-shoulder | Cav2.1:CONV:Pore-shoulder | Cav2.2:unconv(23):Pore-shoulder | Cav2.3:CONV:Pore-shoulder | Cav3.1:0ret:Pore-shoulder/VSD-I
+T014,"omega-conotoxin MVIIA (ziconotide, SNX-111, Prialt)",Pore,A — direct CaV complex/site,3,3,0,1,0,Cav2.1:CONV:Pore-shoulder | Cav2.2:CONV:Pore | Cav2.3:CONV:Pore
+T018,omega-conotoxin GVIA,Pore,D — educated inference/model/analogy,3,3,0,1,0,Cav2.1:CONV:Pore-shoulder | Cav2.2:CONV:Pore | Cav2.3:CONV:Pore
+T022,omega-conotoxin CVID (leconotide),Pore,D — educated inference/model/analogy,4,3,0,1,0,Cav1.2:unconv(2):Pore | Cav2.1:CONV:Pore | Cav2.2:CONV:Pore | Cav2.3:CONV:Pore-shoulder
+T055,omega-hexatoxin-Hi1a (P0C2L5),Undefined/other,"E — unresolved, mixed, or indirect",5,3,0,0,0,Cav1.2:unconv(9):Pore | Cav2.2:unconv(4):Pore-shoulder | Cav3.1:CONV:Pore | Cav3.2:CONV:Pore | Cav3.3:CONV:Pore
+T086,"Tap1a (mu/omega-TRTX-Tap1a, Theraphosa apophysis)",VSD,C — functional mechanism; site unresolved,3,3,0,1,0,Cav3.1:CONV:VSD-I | Cav3.2:CONV:VSD-I | Cav3.3:CONV:VSD-I
+T087,Tap2a (mu/omega-TRTX-Tap2a),VSD,C — functional mechanism; site unresolved,3,3,0,1,0,Cav3.1:CONV:VSD-I | Cav3.2:CONV:VSD-I | Cav3.3:CONV:VSD-I
+T100,Hadrucalcin (Hoffmannihadrurus gertschi),Undefined/other,"E — unresolved, mixed, or indirect",3,3,0,0,0,Cav1.2:CONV:Pore | Cav1.3:CONV:Pore-shoulder | Cav2.2:CONV:Pore
+T108,GsAF-I (beta-TRTX-Gr1b; Grammostola rosea),VSD,B — CaV site mapping,3,3,0,1,0,Cav3.1:CONV:VSD-I | Cav3.2:CONV:VSD-I | Cav3.3:CONV:VSD-I
+T112,pi-AnmTX Hcr 1b-2 (Hcr 1b-2),Pore,C — functional mechanism; site unresolved,3,3,0,1,0,Cav3.1:CONV:Pore | Cav3.2:CONV:Pore | Cav3.3:CONV:Pore
+T117,huwentoxin-XVI (HwTx-XVI; Hwtx-16),Undefined/other,"E — unresolved, mixed, or indirect",3,3,0,1,0,Cav2.1:CONV:VSD-II | Cav2.2:CONV:VSD-II | Cav2.3:CONV:VSD-II
+T001,Calciseptine,Allosteric,A — direct CaV complex/site,5,2,0,0,1,Cav1.1:unconv(7):Pore | Cav1.2:CONV:Pore-shoulder | Cav1.3:unconv(11):Pore-shoulder | Cav1.4:CONV:Pore | Cav2.2:unconv(7):Pore-shoulder
+T004,C10S2C2,Undefined/other,"E — unresolved, mixed, or indirect",4,2,0,0,0,Cav1.1:unconv(9):Pore | Cav1.2:CONV:Pore-shoulder | Cav1.3:unconv(12):Pore-shoulder | Cav1.4:CONV:Pore
+T016,omega-conotoxin MVIIC (SNX-230),Pore,A — direct CaV complex/site,4,2,0,1,0,Cav1.2:unconv(1):Pore | Cav2.1:CONV:Pore | Cav2.2:CONV:Pore | Cav2.3:unconv(3):Pore
+T017,omega-conotoxin MVIID (SNX-238),Undefined/other,"E — unresolved, mixed, or indirect",2,2,0,1,0,Cav2.1:CONV:Pore | Cav2.2:CONV:Pore
+T031,omega-conotoxin-like CnVIIH (CnVIIA),Undefined/other,"E — unresolved, mixed, or indirect",2,2,0,0,0,Cav2.1:CONV:Pore-shoulder | Cav2.2:CONV:Pore
+T034,omega-conotoxin Bu8,Undefined/other,"E — unresolved, mixed, or indirect",2,2,0,0,0,Cav2.1:CONV:Pore-shoulder | Cav2.2:CONV:Pore
+T037,conotoxin FVIA,Undefined/other,"E — unresolved, mixed, or indirect",2,2,0,0,0,Cav2.1:CONV:Pore-shoulder | Cav2.2:CONV:Pore
+T040,"omega-agatoxin IVA (omega-Aga-IVA, Aa4a)",VSD,B — CaV site mapping,4,2,0,1,1,Cav1.2:unconv(4):Pore-shoulder | Cav2.1:CONV:Pore | Cav2.2:CONV:VSD-IV | Cav2.3:unconv(9):Pore
+T057,delta/omega-plectoxin-Pt1a,Undefined/other,"E — unresolved, mixed, or indirect",3,2,0,0,0,Cav2.1:unconv(19):Pore-shoulder | Cav2.2:CONV:Pore-shoulder | Cav2.3:CONV:Pore
+T060,omega-ctenitoxin-Pn2a / PnTx3-3 / Tx3-3 (Phoneutria nigriventer),Undefined/other,C — functional mechanism; site unresolved,7,2,0,0,1,Cav1.1:unconv(10):Pore | Cav1.2:unconv(10):Pore-shoulder | Cav1.3:CONV:Pore-shoulder | Cav1.4:unconv(8):Pore-shoulder | Cav2.1:unconv(2):Pore | Cav2.2:CONV:Pore | Cav2.3:unconv(2):Pore
+T076,"kappa-sparatoxin-Hv1b (heteropodatoxin-2, HpTx2; P58426)",Undefined/other,"E — unresolved, mixed, or indirect",3,2,0,0,0,Cav2.1:CONV:Pore | Cav2.2:CONV:Pore-shoulder | Cav2.3:unconv(13):Pore-shoulder
+T090,mu/omega-TRTX-Mb1b (P0DUC2),Undefined/other,"E — unresolved, mixed, or indirect",3,2,0,1,1,Cav3.1:CONV:VSD-I | Cav3.2:unconv(2):VSD-I | Cav3.3:CONV:VSD-I
+T092,beta-TRTX-Cm1a (CcoTx-I; P84507),Undefined/other,"E — unresolved, mixed, or indirect",4,2,0,0,1,Cav2.2:unconv(6):VSD-IV | Cav3.1:CONV:Pore-shoulder | Cav3.2:unconv(8):Pore | Cav3.3:CONV:Pore
+T098,Maurocalcin (Scorpio palmatus),Undefined/other,"E — unresolved, mixed, or indirect",3,2,0,0,0,Cav1.2:CONV:Pore | Cav1.3:unconv(9):Pore-shoulder | Cav2.2:CONV:Pore
+T099,Imperacalcin (imperatoxin A; Pandinus imperator),Undefined/other,"E — unresolved, mixed, or indirect",3,2,0,0,0,Cav1.2:CONV:Pore | Cav1.3:unconv(8):VSD-II | Cav2.2:CONV:Pore
+T113,omega-conotoxin CVIE (CVIE),Pore,C — functional mechanism; site unresolved,3,2,0,1,1,Cav2.1:CONV:Pore | Cav2.2:CONV:Pore | Cav2.3:unconv(7):Pore
+T209,nan,Undefined/other,nan,4,2,0,0,1,Cav1.1:CONV:Pore-shoulder | Cav1.2:CONV:Pore-shoulder | Cav1.3:0ret:Pore-shoulder/VSD-II | Cav1.4:unconv(5):Pore-shoulder
+T213,nan,Undefined/other,nan,4,2,0,1,0,Cav1.1:CONV:Pore | Cav1.2:CONV:Pore | Cav1.3:0ret:Pore | Cav1.4:unconv(6):Pore
+T028,omega-conotoxin RVIA,Undefined/other,"E — unresolved, mixed, or indirect",2,1,0,0,0,Cav2.1:unconv(8):Pore-shoulder | Cav2.2:CONV:Pore
+T041,"omega-agatoxin IVB (omega-Aga-IVB, Aa4b; D-Ser form = IVC)",VSD,D — educated inference/model/analogy,3,1,0,0,0,Cav2.1:unconv(3):VSD-II | Cav2.2:CONV:VSD-IV | Cav2.3:unconv(9):Pore-shoulder
+T043,omega-agatoxin IIIB (omega-agatoxin-Aa3b),Undefined/other,C — functional mechanism; site unresolved,5,1,0,0,1,Cav1.1:unconv(10):VSD-II | Cav1.2:0ret:Intracellular | Cav1.3:0ret:Pore-shoulder/VSD-IV | Cav1.4:unconv(7):Pore-shoulder | Cav2.2:CONV:VSD-II
+T049,SNX-482 (omega-theraphotoxin-Hg1a),VSD,B — CaV site mapping,3,1,0,0,1,Cav2.1:CONV:Pore | Cav2.2:unconv(19):Pore-shoulder | Cav2.3:unconv(11):Pore-shoulder
+T070,omega-segestritoxin-Sf1a (SNX-325),Undefined/other,"E — unresolved, mixed, or indirect",3,1,0,0,1,Cav1.2:0ret:Pore | Cav2.1:unconv(2):Pore | Cav2.2:CONV:Pore
+T071,omega-oxotoxin-Ot1a / Ol1a (identical mature peptide; oxytoxin-1),Undefined/other,"E — unresolved, mixed, or indirect",2,1,0,0,0,Cav1.2:unconv(10):Pore-shoulder | Cav2.2:CONV:Pore-shoulder
+T072,omega-phylotoxin-To1a (omega-Tbo-IT1),Undefined/other,"E — unresolved, mixed, or indirect",3,1,0,0,1,Cav2.1:unconv(19):Pore | Cav2.2:CONV:Pore | Cav2.3:unconv(6):Pore
+T080,omega-lycotoxin-Am1a (Lsp-IA),Undefined/other,"E — unresolved, mixed, or indirect",3,1,0,0,1,Cav1.2:unconv(19):VSD-IV | Cav2.2:CONV:Pore | Cav3.1:unconv(10):Pore-shoulder
+T084,GTx1-15 (= GpTx-1; Grammostola porteri/rosea/Paraphysa scrofa),VSD,D — educated inference/model/analogy,4,1,0,0,1,Cav1.2:unconv(10):Pore | Cav2.1:unconv(19):VSD-II | Cav3.1:CONV:Pore | Cav3.2:unconv(18):Pore-shoulder
+T088,"Df1a (mu-TRTX-Df1a, Davus fasciatus)",Undefined/other,"E — unresolved, mixed, or indirect",3,1,0,0,1,Cav3.1:CONV:VSD-I | Cav3.2:unconv(14):VSD-I | Cav3.3:unconv(18):VSD-I
+T096,Kurtoxin-like peptide (P0C5F0; I/II assignment unresolved),VSD,C — functional mechanism; site unresolved,2,1,0,0,0,Cav3.1:unconv(13):VSD-III | Cav3.3:CONV:Pore
+T104,Omega-scoloptoxin(10)-Ssd1b (P0DPV0),Undefined/other,"E — unresolved, mixed, or indirect",2,1,0,0,0,Cav2.2:0ret:Pore-shoulder/VSD-III | Cav3.1:CONV:Pore
+T124,Hainantoxin-IV / HNTX-IV / mu-theraphotoxin-Hhn1b,Undefined/other,"E — unresolved, mixed, or indirect",4,1,0,0,1,Cav2.2:unconv(3):Pore | Cav3.1:CONV:VSD-I | Cav3.2:unconv(6):VSD-I | Cav3.3:unconv(15):Pore
+T129,GsAF-II (kappa-TRTX-Gr2c / GTx2-1-1; Grammostola rosea),VSD,C — functional mechanism; site unresolved,2,1,0,0,1,Cav1.2:unconv(20):VSD-III | Cav3.1:CONV:VSD-III
+T172,nan,Undefined/other,nan,3,1,0,0,1,Cav2.1:CONV:VSD-II | Cav2.2:unconv(6):Pore | Cav2.3:unconv(8):Pore
+T201,nan,Undefined/other,nan,3,1,0,0,0,Cav3.1:CONV:Pore-shoulder | Cav3.2:0ret:Intracellular | Cav3.3:0ret:Intracellular
+T002,FS2 (FS-2),Allosteric,D — educated inference/model/analogy,2,0,0,0,0,Cav1.1:unconv(20):Pore | Cav1.2:unconv(19):Pore
+T003,S4C8,Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav1.2:unconv(5):Pore | Cav1.3:unconv(5):Pore
+T005,Calcicludine,Pore,B — CaV site mapping,2,0,0,0,0,Cav1.2:unconv(14):Pore-shoulder | Cav2.1:0ret:Pore
+T011,U1-poneritoxin-Ae1a (Ae1a; sometimes mislabelled poneratoxin),Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav1.2:unconv(4):Pore | Cav1.3:unconv(2):Pore
+T042,omega-agatoxin IIIA (omega-agatoxin-Aa3a),Undefined/other,C — functional mechanism; site unresolved,3,0,0,0,0,Cav1.2:unconv(6):VSD-III | Cav2.1:unconv(10):Pore-shoulder | Cav2.2:0ret:Pore
+T044,omega-agatoxin IIIC (Aa3c; sequence partly unresolved),Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav1.2:unconv(3):VSD-I | Cav2.2:0ret:VSD-II
+T045,omega-agatoxin IIID (Aa3d; sequence partly unresolved),Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav1.2:unconv(3):Pore-shoulder | Cav2.2:0ret:Intracellular
+T046,omega-agatoxin IA (Aa1a; P15969),Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav1.2:0ret:VSD-I | Cav2.2:unconv(20):Pore-shoulder
+T048,omega-agatoxin IIA (Aa2a; P15971),Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav1.2:unconv(5):VSD-IV | Cav2.2:0ret:Pore-shoulder/VSD-II
+T050,"omega-grammotoxin SIA (GrTx SIA, omega-theraphotoxin-Gr1a)",VSD,C — functional mechanism; site unresolved,2,0,0,0,0,Cav2.1:unconv(9):VSD-I | Cav2.2:unconv(18):VSD-IV
+T058,omega-ctenitoxin-Pn3a / PnTx3-4 / omega-phonetoxin-IIA (P81790; historical relationship disputed),Undefined/other,"E — unresolved, mixed, or indirect",3,0,0,0,0,Cav2.1:unconv(8):Pore-shoulder | Cav2.2:0ret:Pore-shoulder/VSD-II | Cav2.3:0ret:VSD-IV
+T064,omega-theraphotoxin-Avsp1a,VSD,B — CaV site mapping,4,0,0,0,0,Cav2.2:unconv(20):Pore-shoulder | Cav3.1:unconv(11):Pore-shoulder | Cav3.2:unconv(2):Pore-shoulder | Cav3.3:unconv(9):Pore-shoulder
+T069,omega-filistatoxin-Kh1a (DW13.3),Pore,C — functional mechanism; site unresolved,4,0,0,0,0,Cav1.2:0ret:Intracellular | Cav2.1:unconv(9):Pore-shoulder | Cav2.2:0ret:Pore-shoulder/VSD-II | Cav2.3:0ret:Pore-shoulder/VSD-IV
+T074,Ado1 (P58608),Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav2.1:unconv(3):Pore-shoulder | Cav2.2:unconv(2):Pore-shoulder
+T075,Iob1 (P58609),Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav2.1:0ret:Intracellular | Cav2.2:0ret:VSD-II
+T077,omega-sparatoxin-Hv1b (AU5B; P61790),Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav2.2:unconv(3):Pore-shoulder | Cav3.1:unconv(2):Pore-shoulder
+T094,"Hs1a (huwentoxin-I, HWTX-I; mu/omega-TRTX-Hs1a)",Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav2.2:unconv(8):Pore | Cav3.1:unconv(29):Pore-shoulder
+T097,BmCa-1 (Mesobuthus martensii),Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav1.2:0ret:Intracellular | Cav2.2:unconv(5):Pore
+T101,Omega-scoloptoxin(13)-Ssm2a (Scolopendra mutilans),Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav2.2:0ret:VSD-II | Cav3.1:unconv(4):Pore
+T102,Omega-scoloptoxin(05)-Ssm1a (Scolopendra mutilans) - ACTIVATOR,Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav1.2:unconv(2):VSD-IV | Cav2.2:unconv(11):Pore-shoulder
+T103,Omega-scoloptoxin(15)-Ssd3c (P0DPT6),Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav2.2:unconv(18):VSD-IV | Cav3.1:unconv(20):Pore-shoulder
+T107,omega-buthitoxin-Hf1a (Hf1a; Hottentotta franzwerneri),Undefined/other,"E — unresolved, mixed, or indirect",3,0,0,0,0,Cav3.1:unconv(8):Pore | Cav3.2:unconv(16):Pore | Cav3.3:unconv(17):Pore
+T114,conotoxin Vr3a (Vr3a),Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav1.2:0ret:Pore-shoulder/VSD-II | Cav2.2:0ret:Pore-shoulder/VSD-II
+T115,omega-ctenitoxin-Pr1a (PRTx3-7; Tx3-7; PRTx17C3),VSD,C — functional mechanism; site unresolved,4,0,0,0,0,Cav1.2:unconv(11):Pore-shoulder | Cav2.1:unconv(8):Pore-shoulder | Cav2.2:unconv(15):Pore-shoulder | Cav2.3:unconv(4):Pore-shoulder
+T116,omega-ctenitoxin-Pn1a (legacy synonym: Tx3-2; PnTx3-2),Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav1.2:unconv(25):Pore-shoulder | Cav1.3:0ret:Intracellular
+T119,CSTX-1 (omega-ctenitoxin-Cs1a),Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav1.2:unconv(9):VSD-I | Cav1.3:0ret:VSD-IV
+T120,kappa-LhTx-1 (k-LhTx-1),Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav1.2:unconv(9):Pore-shoulder | Cav1.3:0ret:Pore-shoulder/VSD-II
+T125,HN-O38 (Haplopelma hainanum screen peptide; sequence pending),Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav2.2:unconv(3):Pore | Cav3.1:unconv(8):Pore
+T155,Omega-agatoxin-Aa5a (P0DL48),Undefined/other,"E — unresolved, mixed, or indirect",2,0,0,0,0,Cav2.1:unconv(18):Pore-shoulder | Cav2.2:unconv(14):VSD-IV
+T158,O1-conotoxin Tx6.7 (Conus textile),Pore,C — functional mechanism; site unresolved,2,0,0,0,0,Cav1.2:unconv(15):VSD-IV | Cav2.2:0ret:Pore-shoulder/VSD-II
+T199,nan,Undefined/other,nan,2,0,0,0,0,Cav2.1:0ret:Pore | Cav2.3:0ret:Pore
