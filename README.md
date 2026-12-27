@@ -1,6 +1,14 @@
 # CaV_Toxins — Structural Modeling & Selectivity Atlas of CaV–Peptide Toxin Complexes
 
-End-to-end, reproducible computational pipeline for curating mammalian voltage-gated calcium channel (`CaV1.1–1.4`, `CaV2.1–2.3`, `CaV3.1–3.3`) peptide toxins, modeling channel–toxin complexes with **Boltz-2**, refining converged representatives with **OpenMM + Rosetta FlexPepDock**, and analyzing binding-site selectivity and toxin-family genealogy.
+<img align="right" src="colab/assets/cav12-cas-logo.png" alt="CaV_Toxins logo" width="165" />
+
+End-to-end, reproducible computational pipeline for curating mammalian & insect voltage-gated calcium channel (`CaV1.1–1.4`, `CaV2.1–2.3`, `CaV3.1–3.3`, `DmCa1A`, `DmCa1G`) peptide toxins, modeling channel–toxin complexes with **Boltz-2**, refining converged representatives with **OpenMM + Rosetta FlexPepDock**, and analyzing binding-site selectivity and toxin-family genealogy.
+
+- **10 Human CaV isoforms** (`CaV1.1–1.4`, `CaV2.1–2.3`, `CaV3.1–3.3`) + **2 Insect CaV channels** (`DmCa1A`, `DmCa1G`) + **Custom Channel** mode
+- Pre-built `tmCore + fullA2D` scaffolds, extracellular disulfides, `NAG` glycans, and curated venom peptide PTMs
+- Interactive **Google Colab** notebooks for complex modeling, toxin-only template prep, and CPU-only ensemble analysis
+
+<br clear="right" />
 
 ## Run in Google Colab (Interactive Boltz-2 & v5 Analysis)
 

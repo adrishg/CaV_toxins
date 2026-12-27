@@ -9,6 +9,7 @@ __pycache__/
 outputs/v5/04_representatives/*.pdb
 outputs/v5/04_representatives/*.cif
 outputs/v5/05_figures/*.png
+!outputs/v5/05_figures/CaV_Peptide_Toxins_Method_and_Troubleshooting_Flowchart.png
 outputs/v5/05_figures/*.pdf
 outputs/v5/05_figures/*.svg
 outputs/v5/08_flexpepdock/figures/*.png
